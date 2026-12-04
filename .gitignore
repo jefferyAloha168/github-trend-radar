@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+radar/logs/
+radar/tools/work/
+radar/share/*.html
+radar/share/*.zip
+radar/share/*_additions.json

@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 趨勢雷達</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛰️</text></svg>">
+<style>
+  :root {
+    color-scheme: light;
+    --page:        #f9f9f7;
+    --surface:     #fcfcfb;
+    --ink:         #0b0b0b;
+    --ink-2:       #52514e;
+    --muted:       #898781;
+    --hairline:    #e1e0d9;
+    --border:      rgba(11,11,11,0.10);
+    --accent:      #2a78d6;
+    --accent-deep: #256abf;
+    --accent-tint: rgba(42,120,214,0.10);
+    --good:        #006300;
+    --good-tint:   rgba(0,99,0,0.08);
+    --warn:        #fab219;
+    --warn-tint:   rgba(250,178,25,0.10);
+    --glass:       rgba(252,252,251,0.85);
+    --heart:       #d03b3b;
+    --shadow:      0 1px 2px rgba(11,11,11,0.04), 0 4px 14px rgba(11,11,11,0.05);
+    --ease-out:    cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) {
+      color-scheme: dark;
+      --page:        #0d0d0d;
+      --surface:     #1a1a19;
+      --ink:         #ffffff;
+      --ink-2:       #c3c2b7;
+      --muted:       #898781;
+      --hairline:    #2c2c2a;
+      --border:      rgba(255,255,255,0.10);
+      --accent:      #3987e5;
+      --accent-deep: #5598e7;
+      --accent-tint: rgba(57,135,229,0.16);
+      --good:        #0ca30c;
+      --good-tint:   rgba(12,163,12,0.14);
+      --warn-tint:   rgba(250,178,25,0.12);
+      --glass:       rgba(26,26,25,0.86);
+      --heart:       #d03b3b;
+      --shadow:      0 1px 2px rgba(0,0,0,0.4), 0 4px 14px rgba(0,0,0,0.35);
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --page:        #0d0d0d;
+    --surface:     #1a1a19;
+    --ink:         #ffffff;
+    --ink-2:       #c3c2b7;
+    --muted:       #898781;
+    --hairline:    #2c2c2a;
+    --border:      rgba(255,255,255,0.10);
+    --accent:      #3987e5;
+    --accent-deep: #5598e7;
+    --accent-tint: rgba(57,135,229,0.16);
+    --good:        #0ca30c;
+    --good-tint:   rgba(12,163,12,0.14);
+    --warn-tint:   rgba(250,178,25,0.12);
+    --shadow:      0 1px 2px rgba(0,0,0,0.4), 0 4px 14px rgba(0,0,0,0.35);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 22px 60px; }
+
+  /* ---------- 頁首 ---------- */
+  header.top { display: flex; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+  .title-block { flex: 1 1 auto; min-width: 260px; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: .5px; }
+  .subtitle { color: var(--ink-2); margin-top: 4px; font-size: 14px; }
+  .meta-line { color: var(--muted); font-size: 12.5px; margin-top: 8px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .meta-line b { color: var(--ink-2); font-weight: 600; }
+  .top-actions { display: flex; gap: 8px; flex: none; }
+  #themeBtn, #favOpen {
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink-2);
+    border-radius: 10px; padding: 8px 14px; font-size: 13.5px; cursor: pointer;
+    box-shadow: var(--shadow); font-family: inherit;
+  }
+  #themeBtn:hover { color: var(--ink); border-color: var(--accent); }
+  #favOpen:hover { color: var(--heart); border-color: var(--heart); }
+  #favCount { font-variant-numeric: tabular-nums; }
+
+  /* ---------- KPI ---------- */
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 22px; }
+  .tile {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+    padding: 14px 16px 12px; box-shadow: var(--shadow);
+  }
+  .tile .label { font-size: 12.5px; color: var(--ink-2); font-weight: 600; }
+  .tile .value { font-size: 30px; font-weight: 700; margin-top: 2px; line-height: 1.15; }
+  .tile .value.small { font-size: 20px; padding: 5px 0; }
+  .tile .cap { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+  /* ---------- GitHub 即時搜尋 ---------- */
+  .ghs-box { display: flex; flex: none; }
+  .ghs-box input {
+    background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+    border-right: none; border-radius: 10px 0 0 10px; padding: 8px 12px;
+    font-size: 13.5px; font-family: inherit; width: 215px; box-shadow: var(--shadow);
+  }
+  .ghs-box input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .ghs-box button {
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink-2);
+    border-radius: 0 10px 10px 0; padding: 8px 12px; cursor: pointer;
+    font-size: 13.5px; font-family: inherit; box-shadow: var(--shadow);
+    transition: color 150ms ease, border-color 150ms ease, transform 120ms var(--ease-out);
+  }
+  .ghs-box button:hover { color: var(--ink); border-color: var(--accent); }
+  .ghs-box button:active { transform: scale(0.96); }
+  .ghs-list { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+  .srow {
+    position: relative; display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 10px 14px; box-shadow: var(--shadow);
+  }
+  .srow .mono { width: 30px; height: 30px; font-size: 14px; border-radius: 8px; }
+  .srow .names { flex: 0 1 auto; min-width: 190px; }
+  .srow .owner { font-size: 12px; }
+  .srow .repo { font-size: 15px; line-height: 1.25; }
+  .srow .sdesc-wrap { flex: 2 1 300px; min-width: 220px; }
+  .srow .sdesc, .srow .sdesc-zh {
+    margin: 0; color: var(--ink-2); font-size: 13.5px;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .srow .sdesc-zh { margin-top: 3px; }
+  .srow .sdesc-zh::before { content: "中譯｜"; color: var(--muted); font-size: 12px; }
+  .srow .sdesc-zh[hidden] { display: none; }
+  .srow .smeta {
+    flex: none; display: flex; gap: 10px; align-items: center; margin-left: auto;
+    color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; white-space: nowrap;
+  }
+  .srow .stags { flex: 1 1 100%; display: flex; gap: 5px; flex-wrap: wrap; }
+  .ghs-msg {
+    color: var(--ink-2); background: var(--surface); border: 1px dashed var(--hairline);
+    border-radius: 12px; padding: 20px; text-align: center; font-size: 14px; margin-top: 10px;
+  }
+  @media (max-width: 640px) {
+    .ghs-box { width: 100%; }
+    .ghs-box input { width: 100%; flex: 1; }
+    .srow .smeta { margin-left: 0; }
+  }
+
+  /* ---------- 分頁切換 ---------- */
+  .tabs {
+    display: flex; gap: 6px; margin-top: 24px;
+    border-bottom: 2px solid var(--hairline);
+  }
+  .tab {
+    appearance: none; background: none; border: none; font-family: inherit;
+    font-size: 15.5px; font-weight: 700; color: var(--ink-2);
+    padding: 10px 16px 9px; cursor: pointer; border-radius: 10px 10px 0 0;
+    border-bottom: 3px solid transparent; margin-bottom: -2px;
+    transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+  }
+  .tab:hover { color: var(--ink); background: var(--accent-tint); }
+  .tab[aria-selected="true"] { color: var(--accent-deep); border-bottom-color: var(--accent); }
+  .tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .tab .tc { margin-left: 7px; font-size: 12.5px; color: var(--muted); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+  /* ---------- 區塊標題 ---------- */
+  html { scroll-behavior: smooth; }
+  .block-head {
+    display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap;
+    margin: 32px 2px 10px; padding-bottom: 9px; border-bottom: 1px solid var(--hairline);
+  }
+  .block-head h2 { margin: 0; font-size: 19px; }
+  .block-sub { color: var(--muted); font-size: 12.5px; }
+  .block-count { color: var(--ink-2); font-size: 12.5px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .jump { margin-left: auto; color: var(--accent-deep); font-size: 12.5px; text-decoration: none; white-space: nowrap; }
+  .jump:hover { text-decoration: underline; }
+
+  /* ---------- 篩選列 ---------- */
+  .filter-row { display: flex; gap: 10px; align-items: flex-start; flex-wrap: wrap; margin-top: 12px; }
+  .frow-label { flex: none; font-size: 12.5px; color: var(--muted); font-weight: 600; padding-top: 6px; min-width: 46px; }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; flex: 1 1 420px; }
+  .chip {
+    border: 1px solid var(--border); background: var(--surface); color: var(--ink-2);
+    border-radius: 999px; padding: 4px 12px; font-size: 13px; cursor: pointer; font-family: inherit;
+  }
+  .chip:hover { border-color: var(--accent); color: var(--ink); }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .chip .c { opacity: .75; font-size: 11.5px; margin-left: 3px; }
+  .chip:disabled { opacity: .38; cursor: default; }
+  .chip:disabled:hover { border-color: var(--border); color: var(--ink-2); }
+  .search-sort { display: flex; gap: 8px; margin-left: auto; }
+  #q, #sort {
+    background: var(--surface); color: var(--ink); border: 1px solid var(--border);
+    border-radius: 10px; padding: 7px 12px; font-size: 13.5px; font-family: inherit;
+  }
+  #q { width: 190px; } #q:focus, #sort:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  /* ---------- 提示橫幅 ---------- */
+  .banner {
+    margin-top: 16px; border: 1px solid var(--border); border-left: 4px solid var(--warn);
+    background: var(--warn-tint); border-radius: 10px; padding: 10px 14px; font-size: 13.5px; color: var(--ink-2);
+  }
+  .banner b { color: var(--ink); }
+  .banner ul { margin: 6px 0 0; padding-left: 20px; }
+
+  .result-line { color: var(--muted); font-size: 12.5px; margin: 14px 2px 0; }
+
+  /* ---------- 卡片 ---------- */
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 12px; margin-top: 10px; }
+  .card {
+    position: relative; cursor: pointer;
+    display: flex; flex-direction: column; gap: 8px; text-decoration: none; color: inherit;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+    padding: 14px 16px; box-shadow: var(--shadow);
+    transition: transform 160ms var(--ease-out), border-color 150ms ease, box-shadow 200ms ease;
+  }
+  a.names { text-decoration: none; color: inherit; }
+  @media (hover: hover) and (pointer: fine) {
+    .names:hover .repo { color: var(--accent-deep); text-decoration: underline; }
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .card:hover {
+      transform: translateY(-2px); border-color: var(--accent);
+      box-shadow: 0 2px 4px rgba(11,11,11,0.05), 0 10px 26px rgba(11,11,11,0.10);
+    }
+  }
+  .card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .card-top { display: flex; align-items: flex-start; gap: 10px; }
+  .mono {
+    position: relative;
+    flex: none; width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--hairline);
+    background: var(--accent-tint); color: var(--accent-deep); font-weight: 700; font-size: 16.5px;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .rank {
+    position: absolute; top: -8px; left: -8px;
+    background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+    border-radius: 999px; padding: 2.5px 6px; line-height: 1;
+    font-size: 10.5px; font-weight: 700; font-variant-numeric: tabular-nums;
+    box-shadow: var(--shadow);
+  }
+  .rank.top3 { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .names { min-width: 0; flex: 1 1 auto; }
+  .owner { color: var(--muted); font-size: 13.5px; display: block; overflow-wrap: anywhere; }
+  .repo  { font-weight: 700; font-size: 17px; line-height: 1.3; display: block; overflow-wrap: anywhere; }
+  .badge {
+    flex: none; font-size: 13.5px; font-weight: 700; border-radius: 999px; padding: 3.5px 11px;
+    font-variant-numeric: tabular-nums; align-self: center;
+  }
+  .badge.gain { color: var(--good); background: var(--good-tint); }
+  .badge.stars { color: var(--accent-deep); background: var(--accent-tint); }
+  .desc {
+    margin: 0; color: var(--ink-2); font-size: 15px; min-height: 2.9em;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .desc-zh {
+    margin: 0; color: var(--ink-2); font-size: 15px;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .desc-zh::before { content: "中譯｜"; color: var(--muted); font-size: 12.5px; }
+  .usage { margin: 0; color: var(--ink-2); font-size: 13px; }
+  .usage::before { content: "用法｜"; color: var(--muted); font-size: 12px; }
+  .card.expanded .desc, .card.expanded .desc-zh { -webkit-line-clamp: 12; }
+  .card.expanded { border-color: var(--accent); }
+  .exp-hint { margin-left: auto; color: var(--muted); flex: none; }
+  .exp-hint::after { content: "展開 ▾"; }
+  .card.expanded .exp-hint::after { content: "收合 ▴"; }
+  .gh-link { color: var(--accent-deep); text-decoration: none; flex: none; }
+  .gh-link:hover { text-decoration: underline; }
+  .tag.topic.extra { display: none; }
+  .card.expanded .tag.topic.extra { display: inline-block; }
+  .meta-row { display: flex; gap: 12px; flex-wrap: wrap; color: var(--muted); font-size: 13.5px; font-variant-numeric: tabular-nums; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; border: 1px solid var(--border); vertical-align: -0.5px; }
+  .tags { display: flex; gap: 5px; flex-wrap: wrap; }
+  .tag { font-size: 12.5px; border-radius: 6px; padding: 2px 8px; background: var(--accent-tint); color: var(--accent-deep); font-weight: 600; }
+  .tag.topic { background: transparent; border: 1px solid var(--hairline); color: var(--muted); font-weight: 500; }
+  .tag.cat { background: transparent; border: 1px solid var(--border); color: var(--ink-2); font-weight: 600; }
+  .tag.maint { background: var(--warn-tint); color: var(--ink-2); border: 1px solid var(--border); }
+
+  .empty {
+    grid-column: 1 / -1; text-align: center; color: var(--ink-2); background: var(--surface);
+    border: 1px dashed var(--hairline); border-radius: 14px; padding: 44px 20px; font-size: 15px;
+  }
+  .empty .big { font-size: 34px; }
+
+  /* ---------- 我的最愛 ---------- */
+  .heart {
+    flex: none; align-self: center; appearance: none; background: none; border: none;
+    font-size: 19px; line-height: 1; cursor: pointer; padding: 4px 3px;
+    color: var(--muted); font-family: inherit;
+    transition: transform 120ms var(--ease-out), color 120ms ease;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .heart:hover { transform: scale(1.2); color: var(--heart); }
+  }
+  .heart:active { transform: scale(0.85); }
+  .heart[aria-pressed="true"] { color: var(--heart); }
+  .fav-hover {
+    position: absolute; left: 14px; right: 14px; bottom: 12px;
+    display: flex; justify-content: center;
+    opacity: 0; transform: translateY(4px); pointer-events: none;
+    transition: opacity 160ms var(--ease-out), transform 160ms var(--ease-out);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .card:hover .fav-hover { opacity: 1; transform: translateY(0); pointer-events: auto; }
+  }
+  .card:focus-within .fav-hover { opacity: 1; transform: translateY(0); pointer-events: auto; }
+  .fav-btn {
+    background: var(--glass); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    border: 1px solid var(--border); border-radius: 999px; padding: 8px 18px;
+    font-size: 13.5px; font-weight: 600; color: var(--ink); cursor: pointer;
+    box-shadow: var(--shadow); font-family: inherit;
+    transition: color 150ms ease, border-color 150ms ease, transform 120ms var(--ease-out);
+  }
+  .fav-btn:hover { border-color: var(--heart); color: var(--heart); }
+  .fav-btn:active { transform: scale(0.96); }
+  .fav-drawer {
+    position: fixed; top: 0; right: 0; bottom: 0; width: min(360px, 92vw); z-index: 60;
+    background: var(--surface); border-left: 1px solid var(--border);
+    box-shadow: -10px 0 34px rgba(0,0,0,0.18);
+    transform: translateX(105%); transition: transform 320ms var(--ease-drawer);
+    display: flex; flex-direction: column;
+  }
+  .fav-drawer.open { transform: translateX(0); }
+  .fav-head {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 14px 18px; border-bottom: 1px solid var(--hairline);
+  }
+  .fav-head h3 { margin: 0; font-size: 16px; }
+  #favClose {
+    background: none; border: none; font-size: 16px; cursor: pointer;
+    color: var(--ink-2); padding: 6px 9px; font-family: inherit; border-radius: 8px;
+  }
+  #favClose:hover { color: var(--ink); background: var(--accent-tint); }
+  .fav-list { overflow-y: auto; padding: 10px 14px 20px; flex: 1; }
+  .fav-item { display: flex; align-items: center; gap: 8px; padding: 10px 6px; border-bottom: 1px solid var(--hairline); }
+  .fav-item a {
+    color: var(--ink); text-decoration: none; font-size: 13.5px; font-weight: 600;
+    flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .fav-item a:hover { color: var(--accent-deep); }
+  .fav-item .stars { color: var(--muted); font-size: 12.5px; flex: none; font-variant-numeric: tabular-nums; }
+  .fav-remove {
+    background: none; border: none; font-size: 17px; line-height: 1; cursor: pointer;
+    padding: 4px 6px; color: var(--heart); font-family: inherit;
+    transition: transform 120ms var(--ease-out);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .fav-remove:hover { transform: scale(1.15); }
+  }
+  .fav-remove:active { transform: scale(0.85); }
+  .fav-empty { color: var(--muted); font-size: 13.5px; text-align: center; padding: 34px 12px; line-height: 2; }
+  .fav-scrim {
+    position: fixed; inset: 0; background: rgba(0,0,0,0.28); z-index: 55;
+    opacity: 0; pointer-events: none; transition: opacity 200ms ease;
+  }
+  .fav-scrim.open { opacity: 1; pointer-events: auto; }
+
+  /* ---------- 微互動與無障礙打磨 ---------- */
+  .chip, #themeBtn, #favOpen, #favClose {
+    transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease,
+                transform 120ms var(--ease-out);
+  }
+  .chip:active, #themeBtn:active, #favOpen:active, #favClose:active { transform: scale(0.96); }
+  .chip:focus-visible, #themeBtn:focus-visible, #favOpen:focus-visible, #favClose:focus-visible,
+  .heart:focus-visible, .fav-btn:focus-visible, .fav-remove:focus-visible, .jump:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px;
+  }
+  .fav-item { transition: background-color 150ms ease; border-radius: 8px; }
+  @media (hover: hover) and (pointer: fine) {
+    .fav-item:hover { background: var(--accent-tint); }
+  }
+  .fav-list { scrollbar-width: thin; scrollbar-color: var(--hairline) transparent; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .card, .card:hover, .heart, .heart:active, .fav-remove, .fav-remove:active,
+    .chip:active, #themeBtn:active, #favOpen:active, #favClose:active, .fav-btn:active { transform: none; }
+    .fav-hover { transform: none; transition: opacity 150ms ease; }
+    .fav-drawer { transition: none; }
+  }
+
+  /* ---------- 頁尾 ---------- */
+  footer { margin-top: 34px; color: var(--muted); font-size: 12.5px; }
+  footer details {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px;
+  }
+  footer summary { cursor: pointer; color: var(--ink-2); font-weight: 600; font-size: 13.5px; }
+  footer table { border-collapse: collapse; margin-top: 10px; width: 100%; font-size: 12.5px; }
+  footer td, footer th { border: 1px solid var(--hairline); padding: 6px 10px; text-align: left; color: var(--ink-2); }
+  footer th { color: var(--ink); background: var(--page); }
+  footer code { background: var(--page); border: 1px solid var(--hairline); border-radius: 5px; padding: 1px 5px; font-size: 12px; }
+  .foot-line { margin-top: 12px; text-align: center; }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 20px 14px 50px; }
+    #q { width: 100%; }
+    .search-sort { width: 100%; margin-left: 0; }
+    .search-sort > * { flex: 1; }
+  }
+
+  /* 中文優先，保留原文供核對；窄螢幕不橫向溢出。 */
+  .grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr)); }
+  .top-actions { flex-wrap: wrap; max-width: 100%; }
+  .reading-tools { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-top:18px; color:var(--ink-2); }
+  .reading-tools label { display:flex; align-items:center; gap:6px; cursor:pointer; }
+  #clearFilters { border:1px solid var(--border); background:var(--surface); color:var(--ink); border-radius:8px; padding:8px 12px; cursor:pointer; }
+  .card .desc-zh { font-size:16px; line-height:1.75; color:var(--ink); -webkit-line-clamp:4; }
+  .desc-zh::before { content:"白話介紹｜"; }
+  .usage { padding:10px 12px; background:var(--accent-tint); border-radius:8px; line-height:1.7; font-size:14px; }
+  .usage::before { content:"怎麼開始｜"; }
+  .card.has-zh .desc { display:none; }
+  .show-original .card.has-zh .desc, .card.has-zh.expanded .desc { display:-webkit-box; font-size:13px; }
+  .card.expanded .desc, .card.expanded .desc-zh { display:block; overflow:visible; }
+  .card { align-self:start; }
+  .card-top { display:grid; grid-template-columns:32px minmax(0,1fr) 36px; gap:8px; }
+  .card-top .mono { width:32px; height:32px; grid-column:1; grid-row:1; }
+  .card-top .names { grid-column:2; grid-row:1; }
+  .card-top .heart { grid-column:3; grid-row:1; }
+  .card-top .badge { grid-column:2 / 4; grid-row:2; justify-self:start; }
+  .meta-row { margin-top:auto; }
+  .fav-hover { display:none; } /* 常駐愛心已可收藏，避免浮動按鈕遮住文字。 */
+  .heart { min-width:36px; min-height:36px; }
+  #ghsInfo { overflow-wrap:anywhere; }
+  @media(max-width:640px) { .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; } .tile {padding:12px;} .tile .value {font-size:25px;} .tile .value.small {font-size:19px;} .tile .cap {font-size:11px;} .tabs { flex-wrap:wrap; } .tab { font-size:14px; padding:10px; } .search-sort { flex-wrap:wrap; } .title-block { min-width:0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="title-block">
+      <h1>🛰️ GitHub 趨勢雷達</h1>
+      <div class="subtitle">AI・Claude・行銷・理財 相關開源專案週報</div>
+      <div class="meta-line" id="metaLine"></div>
+    </div>
+    <div class="top-actions">
+      <div class="ghs-box">
+        <input id="ghsInput" type="search" placeholder="搜 GitHub 相關專案（Enter）" aria-label="GitHub 即時搜尋">
+        <button id="ghsBtn" title="搜尋 GitHub 上的相關專案（自動擴展中英文相關詞，只列 500 星以上）" aria-label="執行 GitHub 搜尋">🔍</button>
+      </div>
+      <button id="favOpen" aria-label="開啟我的最愛清單">♥ 我的最愛<span id="favCount"></span></button>
+      <button id="themeBtn" aria-label="切換深淺色主題">🌗 深淺色</button>
+    </div>
+  </header>
+
+  <section id="ghsPanel" hidden>
+    <div class="block-head">
+      <h2>🔍 GitHub 即時搜尋</h2>
+      <span class="block-sub" id="ghsInfo"></span>
+      <span class="block-count" id="ghsCount" role="status" aria-live="polite"></span>
+      <a class="jump" href="#" id="ghsClose">✕ 關閉結果</a>
+    </div>
+    <div id="ghsList" class="ghs-list"></div>
+  </section>
+
+  <section class="kpis" id="kpis" aria-label="總覽統計"></section>
+
+  <nav class="tabs" role="tablist" aria-label="清單分頁">
+    <button class="tab" id="tabFast" role="tab" aria-selected="true" aria-controls="blockFast">🚀 過去一週快速增長<span class="tc" id="tabCntFast"></span></button>
+    <button class="tab" id="tabEst" role="tab" aria-selected="false" aria-controls="blockEst">⭐ 綜合累積千星專案<span class="tc" id="tabCntEst"></span></button>
+  </nav>
+
+  <div class="filter-row" id="catRow">
+    <span class="frow-label">分類</span>
+    <div class="chips" id="catChips" aria-label="內容分類篩選"></div>
+  </div>
+  <div class="filter-row">
+    <span class="frow-label">關鍵字</span>
+    <div class="chips" id="chips" aria-label="關鍵字篩選"></div>
+    <div class="search-sort">
+      <input id="q" type="search" placeholder="搜尋專案名稱／描述…" aria-label="搜尋">
+      <select id="sort" aria-label="排序方式">
+        <option value="gain">週增星數 高→低</option>
+        <option value="stars">總星數 高→低</option>
+        <option value="pushed">最近更新 新→舊</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="reading-tools" aria-label="閱讀與篩選設定">
+    <label><input type="checkbox" id="showOriginal"> 顯示原文</label>
+    <label><input type="checkbox" id="onlyFavs"> 只看已收藏</label>
+    <label><input type="checkbox" id="showReview"> 顯示來源待查證</label>
+    <button id="clearFilters" type="button">清除篩選</button>
+  </div>
+  <div id="banners"></div>
+  <div class="result-line" id="resultLine" role="status" aria-live="polite"></div>
+
+  <section id="blockFast" role="tabpanel" aria-labelledby="tabFast">
+    <div class="block-head">
+      <h2>🚀 過去一週快速增長</h2>
+      <span class="block-sub">近 7 天 +100 ★ 以上・近一個月有維護</span>
+      <span class="block-count" id="countFast"></span>
+    </div>
+    <div class="grid" id="gridFast"></div>
+  </section>
+
+  <section id="blockEst" role="tabpanel" aria-labelledby="tabEst" hidden>
+    <div class="block-head">
+      <h2>⭐ 綜合累積千星專案</h2>
+      <span class="block-sub">累積 ≥ 1,000 ★・近 3 個月有維護・非本週爆紅</span>
+      <span class="block-count" id="countEst"></span>
+    </div>
+    <div class="grid" id="gridEst"></div>
+  </section>
+
+  <aside id="favDrawer" class="fav-drawer" aria-hidden="true" inert aria-label="我的最愛清單">
+    <div class="fav-head">
+      <h3>♥ 我的最愛</h3>
+      <button id="favClose" aria-label="關閉清單">✕ 關閉</button>
+    </div>
+    <div class="fav-list" id="favList"></div>
+  </aside>
+  <div id="favScrim" class="fav-scrim"></div>
+
+  <footer>
+    <details>
+      <summary>📖 資料說明（來源、篩選規則與限制）</summary>
+      <table>
+        <tr><th>分類</th><th>規則</th></tr>
+        <tr><td>🚀 本週爆紅</td><td>過去一週星星增加 ≥ 100，且近一個月內有維護（commit／push）</td></tr>
+        <tr><td>⭐ 千星專案</td><td>非本週爆紅、累積星星 ≥ 1,000，且近三個月內有維護（2026-07 起放寬）</td></tr>
+        <tr><td>🎯 關鍵字</td><td>專案名稱／描述／topics 至少命中一個追蹤關鍵字（不需同時具備；繁中／簡中／英文同義詞皆算命中，如 行銷=营销=marketing）</td></tr>
+      </table>
+      <p>資料來源：GitHub Trending 週榜、GitHub Search API、每週星數快照比對。週增星數只使用相隔 7 天的快照，缺少時採用 Trending 週榜或最近 7 天成立專案的累積星數；無可靠週增量者不列入爆紅榜。搜尋每個查詢取星數前 40 筆，並非 GitHub 全量清單。</p>
+      <p>每週一 13:30（台北時間）開始更新，完成後在原網址檢視。頁首顯示實際資料時間；若更新失敗，保留上一份結果並回報原因。收藏儲存在目前瀏覽器，不會跨裝置同步。</p>
+      <p>「來源待查證」依重複下載文案、下載標籤或近期建立等訊號標示，預設先隱藏；可勾選查看。這不是惡意程式判定，也不表示其他專案都經過安全驗證。</p>
+      <p id="capNote"></p>
+    </details>
+    <div class="foot-line" id="footLine"></div>
+  </footer>
+</div>
+
+<!-- DATA-LOADER-START（分享版產生器會把這段換成內嵌資料，勿改動註解標記） -->
+<script>
+// 動態載入資料檔並帶時間戳記，避免瀏覽器用快取的舊資料
+(function () {
+  var s = document.createElement("script");
+  s.src = "data.js?v=" + Date.now();
+  s.onload = s.onerror = function () { window.__radarInit(); };
+  document.head.appendChild(s);
+})();
+</script>
+<!-- DATA-LOADER-END -->
+<script>
+window.__radarInit = function () {
+  "use strict";
+
+  /* ---------- 主題切換（跟隨系統，手動切換後記住） ---------- */
+  var root = document.documentElement;
+  var savedTheme = null;
+  try { savedTheme = localStorage.getItem("radar-theme"); } catch (e) {}
+  if (savedTheme === "dark" || savedTheme === "light") root.dataset.theme = savedTheme;
+  function currentTheme() {
+    if (root.dataset.theme) return root.dataset.theme;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+  document.getElementById("themeBtn").addEventListener("click", function () {
+    var next = currentTheme() === "dark" ? "light" : "dark";
+    root.dataset.theme = next;
+    try { localStorage.setItem("radar-theme", next); } catch (e) {}
+  });
+
+  var D = window.RADAR_DATA;
+  if (!D || !D.repos) {
+    document.getElementById("gridFast").innerHTML =
+      '<div class="empty"><div class="big">📭</div>尚未產生資料。<br>請稍後重新整理，或查看本週更新通知。</div>';
+    document.getElementById("blockEst").style.display = "none";
+    return;
+  }
+  var M = D.meta, R = D.repos;
+
+  /* ---------- 小工具 ---------- */
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  var nf = new Intl.NumberFormat("zh-TW");
+  function relTime(iso) {
+    if (!iso) return "—";
+    var d = (Date.now() - new Date(iso).getTime()) / 86400000;
+    if (d < 1) return "今天";
+    if (d < 2) return "昨天";
+    if (d < 14) return Math.floor(d) + " 天前";
+    if (d < 60) return Math.floor(d / 7) + " 週前";
+    return Math.floor(d / 30) + " 個月前";
+  }
+  var LANG_COLORS = {
+    "Python": "#3572A5", "TypeScript": "#3178c6", "JavaScript": "#f1e05a", "Go": "#00ADD8",
+    "Rust": "#dea584", "C++": "#f34b7d", "C": "#555555", "Java": "#b07219",
+    "Jupyter Notebook": "#DA5B0B", "HTML": "#e34c26", "CSS": "#563d7c", "Shell": "#89e051",
+    "Swift": "#F05138", "Kotlin": "#A97BFF", "Ruby": "#701516", "PHP": "#4F5D95",
+    "C#": "#178600", "Dart": "#00B4AB", "Vue": "#41b883", "Svelte": "#ff3e00", "MDX": "#fcb32c"
+  };
+
+  /* ---------- 頁首 meta ---------- */
+  var gen = new Date(M.generated_at);
+  var staleDays = Math.floor((Date.now() - gen.getTime()) / 86400000);
+  document.getElementById("metaLine").innerHTML =
+    "<span>資料更新：<b>" + gen.toLocaleString("zh-TW", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Taipei" }) + "</b></span>" +
+    "<span>統計區間：<b>" + esc(M.window_from) + " ～ " + esc(M.window_to) + "</b></span>" +
+    "<span>🗓️ " + esc(M.schedule) + "</span>";
+
+  /* ---------- KPI ---------- */
+  var srcState = (M.warnings && M.warnings.length) ? "部分降級" : "正常";
+  document.getElementById("kpis").innerHTML =
+    tile("🚀 本週爆紅", nf.format(M.totals.fast), "近 7 天 +" + M.rules.min_weekly_gain + " ★ 以上") +
+    tile("⭐ 千星專案", nf.format(M.totals.established), "累積 ≥ " + nf.format(M.rules.min_established_stars) + " ★・近 3 個月有維護") +
+    tile("🎯 命中關鍵字", M.keywords_hit.length + " / " + M.keywords.length, "追蹤中：" + M.keywords.length + " 個關鍵字") +
+    tile("📡 資料狀態", srcState, "來源：Trending＋API＋快照", srcState !== "正常");
+  function tile(label, value, cap, small) {
+    return '<div class="tile"><div class="label">' + esc(label) + '</div>' +
+      '<div class="value' + (isNaN(parseFloat(value)) || small ? " small" : "") + '">' + esc(value) + "</div>" +
+      '<div class="cap">' + esc(cap) + "</div></div>";
+  }
+
+  /* ---------- 橫幅提示 ---------- */
+  var banners = [];
+  if (staleDays >= 8) {
+    banners.push("<b>⚠️ 資料已 " + staleDays + " 天未更新。</b>這是上一份已完成的結果，請查看 ChatGPT 更新通知或請 Codex 檢查更新狀態。");
+  }
+  if (M.first_run) {
+    banners.push("<b>ℹ️ 這是首次建立的資料。</b>「週增星數」目前以 GitHub Trending 榜與新專案推算；自下週排程起會改用前後兩週快照比對，涵蓋面與精確度都會提升。");
+  }
+  if (M.warnings && M.warnings.length) {
+    banners.push("<b>⚠️ 本次更新有部分來源降級：</b><ul>" + M.warnings.slice(0, 5).map(function (w) { return "<li>" + esc(w) + "</li>"; }).join("") + "</ul>");
+  }
+  document.getElementById("banners").innerHTML = banners.map(function (b) { return '<div class="banner">' + b + "</div>"; }).join("");
+
+  /* ---------- 狀態（分類／關鍵字／搜尋同時套用到兩個分頁） ---------- */
+  var state = { tab: "fast", kws: {}, cats: {}, q: "", sort: "gain", onlyFavs: false, showReview: false };
+  try { if (localStorage.getItem("radar-tab") === "established") state.tab = "established"; } catch (e) {}
+  var elQ = document.getElementById("q"), elSort = document.getElementById("sort");
+  var showOriginal = document.getElementById("showOriginal");
+  try { showOriginal.checked = localStorage.getItem("radar-original") === "true"; } catch(e) {}
+  document.body.classList.toggle("show-original", showOriginal.checked);
+  showOriginal.addEventListener("change", function () {
+    document.body.classList.toggle("show-original", this.checked);
+    try { localStorage.setItem("radar-original", String(this.checked)); } catch(e) {}
+  });
+  document.getElementById("showReview").addEventListener("change", function () { state.showReview=this.checked; render(); });
+  document.getElementById("onlyFavs").addEventListener("change", function () { state.onlyFavs=this.checked; render(); });
+  document.getElementById("clearFilters").addEventListener("click", function () {
+    state.kws={}; state.cats={}; state.q=""; state.onlyFavs=false; state.showReview=false; document.getElementById("showReview").checked=false;
+    elQ.value=""; document.getElementById("onlyFavs").checked=false; render();
+  });
+  elQ.addEventListener("input", function () { state.q = elQ.value.trim().toLowerCase(); render(); });
+  elSort.addEventListener("change", function () { state.sort = elSort.value; render(); });
+
+  /* ---------- 分頁切換（各分頁有自己的預設排序：爆紅→週增星數、千星→總星數） ---------- */
+  function setTab(sec) {
+    if (state.tab === sec) return;
+    state.tab = sec;
+    state.sort = (sec === "fast") ? "gain" : "stars";
+    elSort.value = state.sort;
+    try { localStorage.setItem("radar-tab", sec); } catch (e) {}
+    render();
+  }
+  document.getElementById("tabFast").addEventListener("click", function () { setTab("fast"); });
+  document.getElementById("tabEst").addEventListener("click", function () { setTab("established"); });
+  if (state.tab === "established") { state.sort = "stars"; elSort.value = "stars"; }
+
+  /* ---------- 篩選 chips（分類列＋關鍵字列共用同一套邏輯） ---------- */
+  var CATS = M.categories || [];
+  var CAT_LABELS = {};
+  CATS.forEach(function (c) { CAT_LABELS[c.id] = c.label; });
+  function catLabel(id) { return CAT_LABELS[id] || "🗂️ 其他"; }
+
+  var chipsEl = document.getElementById("chips");
+  var catChipsEl = document.getElementById("catChips");
+  if (!CATS.length) document.getElementById("catRow").style.display = "none"; // 舊資料相容
+
+  function buildChipRow(el, defs, selMap) {
+    var anyOn = Object.keys(selMap).some(function (k) { return selMap[k]; });
+    var htmlStr = '<button class="chip" aria-pressed="' + (!anyOn) + '" data-key="__all__">全部</button>';
+    defs.forEach(function (d) {
+      htmlStr += '<button class="chip" aria-pressed="' + (!!selMap[d.key]) + '" data-key="' + esc(d.key) + '"' +
+        (d.count === 0 ? " disabled" : "") + ">" + esc(d.label) + '<span class="c">' + d.count + "</span></button>";
+    });
+    el.innerHTML = htmlStr;
+  }
+  function buildChips() {
+    var kwCounts = {}, catCounts = {};
+    R.forEach(function (r) {
+      if (r.section !== state.tab) return; // 數量只統計目前分頁
+      r.keywords.forEach(function (k) { kwCounts[k] = (kwCounts[k] || 0) + 1; });
+      var c = r.category || "other";
+      catCounts[c] = (catCounts[c] || 0) + 1;
+    });
+    buildChipRow(chipsEl, M.keywords.map(function (k) {
+      return { key: k, label: k, count: kwCounts[k] || 0 };
+    }), state.kws);
+    if (CATS.length) {
+      buildChipRow(catChipsEl, CATS.map(function (c) {
+        return { key: c.id, label: c.label, count: catCounts[c.id] || 0 };
+      }), state.cats);
+    }
+  }
+  function chipHandler(selName) {
+    return function (ev) {
+      var b = ev.target.closest(".chip");
+      if (!b || b.disabled) return;
+      var key = b.dataset.key;
+      if (key === "__all__") { state[selName] = {}; }
+      else { state[selName][key] = !state[selName][key]; }
+      render();
+    };
+  }
+  chipsEl.addEventListener("click", chipHandler("kws"));
+  catChipsEl.addEventListener("click", chipHandler("cats"));
+
+  /* ---------- 卡片渲染 ---------- */
+  function gainBadge(r) {
+    if (r.gain == null) return "";
+    var span = (r.gain_days === 7 || r.gain_days == null) ? "週" : r.gain_days + " 天";
+    var t = { snapshot: "由前後兩週快照比對", trending: "來自 GitHub Trending 週榜", "new": "新專案（建立 " + r.gain_days + " 天內）" }[r.gain_source] || "";
+    return '<span class="badge gain" title="' + esc(t) + '">+' + nf.format(r.gain) + " ★／" + span + "</span>";
+  }
+  function card(r, rank) {
+    var parts = r.full_name.split("/");
+    var rankHtml = rank
+      ? '<span class="rank' + (rank <= 3 ? " top3" : "") + '" title="目前排序／篩選條件下的名次">' + rank + "</span>"
+      : "";
+    var badge = (r.section === "fast") ? gainBadge(r) : '<span class="badge stars">★ ' + nf.format(r.stars) + "</span>";
+    var langDot = r.lang
+      ? '<span><span class="dot" style="background:' + (LANG_COLORS[r.lang] || "#898781") + '"></span>' + esc(r.lang) + "</span>"
+      : "";
+    var extra = (r.section === "fast")
+      ? "<span>★ " + nf.format(r.stars) + "</span>"
+      : (r.gain != null && r.gain > 0 ? '<span>本週 +' + nf.format(r.gain) + "</span>" : "");
+    var tags = '<span class="tag cat">' + esc(catLabel(r.category)) + "</span>";
+    tags += r.keywords.map(function (k) { return '<span class="tag">' + esc(k) + "</span>"; }).join("");
+    (r.topics || []).forEach(function (t, i) {
+      tags += '<span class="tag topic' + (i >= 3 ? " extra" : "") + '">#' + esc(t) + "</span>";
+    });
+    if (r.review_required) tags += '<span class="tag maint">⚠ ' + esc(r.review_required) + "</span>";
+    if (r.maint_unknown) tags += '<span class="tag maint">⚠ 維護狀態待確認</span>';
+    var fav = isFav(r.full_name);
+    return '<div class="card' + (r.desc_zh ? " has-zh" : "") + (fav ? " faved" : "") + '" data-repo="' + esc(r.full_name) + '" tabindex="0" role="button" aria-expanded="false" title="點擊展開／收合完整介紹">' +
+      '<div class="card-top">' +
+        '<div class="mono">' + esc((parts[1] || "?").charAt(0).toUpperCase()) + rankHtml + "</div>" +
+        '<a class="names" href="' + esc(r.url) + '" target="_blank" rel="noopener" title="開啟 GitHub 專案頁">' +
+          '<span class="owner">' + esc(parts[0]) + ' /</span><span class="repo">' + esc(parts[1]) + "</span></a>" +
+        badge +
+        '<button class="heart fav-toggle" data-repo="' + esc(r.full_name) + '" aria-pressed="' + fav + '" title="' +
+          (fav ? "從我的最愛移除" : "加入我的最愛") + '">' + (fav ? "♥" : "♡") + "</button>" +
+      "</div>" +
+      '<p class="desc">' + esc(r.desc || "（沒有描述）") + "</p>" +
+      (r.desc_zh ? '<p class="desc-zh">' + esc(r.desc_zh) + "</p>" : "") +
+      (r.usage ? '<div class="usage">' + esc(r.usage) + "</div>" : "") +
+      '<div class="meta-row">' + langDot + extra + "<span>🕒 更新於 " + relTime(r.pushed_at) + "</span>" +
+        '<a class="gh-link" href="' + esc(r.url) + '" target="_blank" rel="noopener">GitHub ↗</a>' +
+        '<span class="exp-hint"></span></div>' +
+      '<div class="tags">' + tags + "</div>" +
+      '<div class="fav-hover"><button class="fav-btn fav-toggle" data-repo="' + esc(r.full_name) + '">' +
+        (fav ? "♥ 已收藏｜點擊移除" : "♡ 先加入我的最愛，稍後再看") + "</button></div>" +
+    "</div>";
+  }
+
+  function filteredList(section, activeCats, active) {
+    var list = R.filter(function (r) {
+      if (r.section !== section) return false;
+      if (state.onlyFavs && !isFav(r.full_name)) return false;
+      if (!state.showReview && r.review_required) return false;
+      if (activeCats.length && activeCats.indexOf(r.category || "other") < 0) return false;
+      if (active.length && !r.keywords.some(function (k) { return active.indexOf(k) >= 0; })) return false;
+      if (state.q) {
+        var hay = (r.full_name + " " + (r.desc || "") + " " + (r.desc_zh || "") + " " +
+                   (r.usage || "") + " " + (r.topics || []).join(" ")).toLowerCase();
+        if (hay.indexOf(state.q) < 0) return false;
+      }
+      return true;
+    });
+    list.sort(function (a, b) {
+      if (state.sort === "gain") return (b.gain || 0) - (a.gain || 0) || b.stars - a.stars;
+      if (state.sort === "stars") return b.stars - a.stars;
+      return new Date(b.pushed_at || 0) - new Date(a.pushed_at || 0);
+    });
+    return list;
+  }
+
+  function paintBlock(gridId, list, emptyHint) {
+    var el = document.getElementById(gridId);
+    if (!list.length) {
+      el.innerHTML = '<div class="empty"><div class="big">💤</div>目前的篩選條件下沒有專案。<br>' + esc(emptyHint) + "</div>";
+      return;
+    }
+    el.innerHTML = list.map(function (r, i) { return card(r, i + 1); }).join("");
+  }
+
+  function render() {
+    buildChips();
+    var active = Object.keys(state.kws).filter(function (k) { return state.kws[k]; });
+    var activeCats = Object.keys(state.cats).filter(function (k) { return state.cats[k]; });
+    var lf = filteredList("fast", activeCats, active);
+    var le = filteredList("established", activeCats, active);
+    var isFast = state.tab !== "established";
+    document.getElementById("tabFast").setAttribute("aria-selected", String(isFast));
+    document.getElementById("tabEst").setAttribute("aria-selected", String(!isFast));
+    document.getElementById("blockFast").hidden = !isFast;
+    document.getElementById("blockEst").hidden = isFast;
+    document.getElementById("tabCntFast").textContent = lf.length;
+    document.getElementById("tabCntEst").textContent = le.length;
+    document.getElementById("countFast").textContent = "顯示 " + lf.length + "／收錄 " + M.counts.fast + " 筆";
+    document.getElementById("countEst").textContent = "顯示 " + le.length + "／收錄 " + M.counts.established + " 筆";
+    paintBlock("gridFast", lf, M.first_run
+      ? "首次執行的爆紅清單以 Trending 榜為主、數量較少；下週快照比對啟用後會更完整。"
+      : "試著清除搜尋文字或篩選條件。");
+    paintBlock("gridEst", le, "試著清除搜尋文字或篩選條件。");
+    var conds = [];
+    var reviewCount=R.filter(function(r){return !!r.review_required;}).length;
+    if(!state.showReview && reviewCount) conds.push("已隱藏 " + reviewCount + " 筆下載宣傳，來源與授權待查證（可勾選查看）");
+    if (state.onlyFavs) conds.push("已收藏");
+    if (activeCats.length) conds.push("分類：" + activeCats.map(catLabel).join("、"));
+    if (active.length) conds.push("關鍵字：" + active.join("、"));
+    if (state.q) conds.push("搜尋：" + state.q);
+    document.getElementById("resultLine").textContent =
+      conds.length ? "目前篩選（兩個分頁同時套用）— " + conds.join("｜") : "可先選分類縮小範圍，再閱讀白話介紹與使用方式；點卡片可展開全文。";
+  }
+
+  /* ---------- 我的最愛（localStorage 保存，跨週更新仍保留） ---------- */
+  var FAVS = {};
+  try { FAVS = JSON.parse(localStorage.getItem("radar-favs") || "{}") || {}; } catch (e) { FAVS = {}; }
+  function isFav(fn) { return Object.prototype.hasOwnProperty.call(FAVS, fn); }
+  function saveFavs() { try { localStorage.setItem("radar-favs", JSON.stringify(FAVS)); } catch (e) {} }
+  var BYNAME = {};
+  R.forEach(function (r) { BYNAME[r.full_name] = r; });
+
+  var favDrawer = document.getElementById("favDrawer");
+  var favScrim = document.getElementById("favScrim");
+
+  function updateFavCount() {
+    var n = Object.keys(FAVS).length;
+    document.getElementById("favCount").textContent = n ? "・" + n : "";
+  }
+  function renderFavList() {
+    var el = document.getElementById("favList");
+    var names = Object.keys(FAVS).sort(function (a, b) {
+      return (FAVS[b].added || "").localeCompare(FAVS[a].added || "");
+    });
+    if (!names.length) {
+      el.innerHTML = '<div class="fav-empty">💤 目前沒有收藏。<br>把滑鼠移到任一張專案卡片上，<br>點「♡ 先加入我的最愛」即可收藏。</div>';
+      return;
+    }
+    el.innerHTML = names.map(function (fn) {
+      var f = FAVS[fn];
+      return '<div class="fav-item">' +
+        '<a href="' + esc(f.url) + '" target="_blank" rel="noopener" title="' + esc(fn) + '">' + esc(fn) + "</a>" +
+        (f.stars ? '<span class="stars">★ ' + nf.format(f.stars) + "</span>" : "") +
+        '<button class="fav-remove fav-toggle" data-repo="' + esc(fn) + '" title="取消最愛" aria-label="從清單移除 ' + esc(fn) + '">♥</button>' +
+      "</div>";
+    }).join("");
+  }
+  function refreshCardFavState(fn) {
+    var fav = isFav(fn);
+    document.querySelectorAll(".card, .srow").forEach(function (c) {
+      if (c.dataset.repo !== fn) return;
+      c.classList.toggle("faved", fav);
+      var h = c.querySelector(".heart");
+      if (h) {
+        h.textContent = fav ? "♥" : "♡";
+        h.setAttribute("aria-pressed", String(fav));
+        h.title = fav ? "從我的最愛移除" : "加入我的最愛";
+      }
+      var b = c.querySelector(".fav-btn");
+      if (b) b.textContent = fav ? "♥ 已收藏｜點擊移除" : "♡ 先加入我的最愛，稍後再看";
+    });
+  }
+  function toggleFav(fn) {
+    if (!fn) return;
+    if (isFav(fn)) {
+      delete FAVS[fn];
+    } else {
+      var r = BYNAME[fn] || {};
+      FAVS[fn] = { url: r.url || "https://github.com/" + fn, stars: r.stars || null, added: new Date().toISOString() };
+    }
+    saveFavs(); updateFavCount(); renderFavList(); refreshCardFavState(fn);
+    if(state.onlyFavs) render();
+  }
+  document.addEventListener("click", function (ev) {
+    var t = ev.target.closest(".fav-toggle");
+    if (t) { ev.preventDefault(); ev.stopPropagation(); toggleFav(t.dataset.repo); }
+  });
+
+  /* ---------- 點卡片展開／收合完整介紹（連結與愛心不觸發） ---------- */
+  function toggleExpand(card) {
+    card.classList.toggle("expanded");
+    card.setAttribute("aria-expanded", String(card.classList.contains("expanded")));
+  }
+  document.addEventListener("click", function (ev) {
+    var card = ev.target.closest(".card");
+    if (!card) return;
+    if (ev.target.closest("a") || ev.target.closest(".fav-toggle")) return;
+    toggleExpand(card);
+  });
+  document.addEventListener("keydown", function (ev) {
+    if ((ev.key === "Enter" || ev.key === " ") && ev.target.classList &&
+        ev.target.classList.contains("card")) {
+      ev.preventDefault();
+      toggleExpand(ev.target);
+    }
+  });
+  function setDrawer(open) {
+    favDrawer.inert = !open;
+    favDrawer.classList.toggle("open", open);
+    favDrawer.setAttribute("aria-hidden", String(!open));
+    favScrim.classList.toggle("open", open);
+    if(open) document.getElementById("favClose").focus();
+    else if(favDrawer.contains(document.activeElement)) document.getElementById("favOpen").focus();
+  }
+  document.getElementById("favOpen").addEventListener("click", function () { setDrawer(true); });
+  document.getElementById("favClose").addEventListener("click", function () { setDrawer(false); });
+  favScrim.addEventListener("click", function () { setDrawer(false); });
+  document.addEventListener("keydown", function (ev) { if (ev.key === "Escape") setDrawer(false); });
+  updateFavCount(); renderFavList();
+
+  /* ---------- GitHub 即時搜尋（主題群集擴展：每主題中英文各 10 個相關詞，只列 500★ 以上） ---------- */
+  var GHS_CLUSTERS = {
+    marketing: {
+      zh: ["行銷", "品牌", "社群行銷", "內容行銷", "數位行銷", "行銷自動化", "成長駭客", "廣告投放", "市場分析", "行銷漏斗"],
+      en: ["marketing", "martech", "brand", "social-media-marketing", "content-marketing", "digital-marketing", "marketing-automation", "growth-hacking", "advertising", "seo"]
+    },
+    social: {
+      zh: ["社群", "社群媒體", "社群行銷", "貼文排程", "社群經營", "短影音", "自媒體", "社群分析", "內容創作", "粉絲互動"],
+      en: ["social-media", "social-network", "community", "instagram", "facebook", "tiktok", "twitter", "scheduler", "social-media-marketing", "creator"]
+    },
+    kol: {
+      zh: ["網紅", "網紅行銷", "創作者", "直播主", "業配", "自媒體", "社群", "聯盟行銷", "粉絲經營", "口碑行銷"],
+      en: ["influencer", "influencer-marketing", "creator", "creator-economy", "kol", "affiliate", "affiliate-marketing", "youtube", "social-media", "brand-collaboration"]
+    },
+    ads: {
+      zh: ["廣告", "廣告投放", "程序化廣告", "廣告技術", "關鍵字廣告", "成效追蹤", "廣告素材", "再行銷", "歸因分析", "廣告數據"],
+      en: ["advertising", "ads", "adtech", "google-ads", "facebook-ads", "ppc", "programmatic", "ad-tracking", "attribution", "retargeting"]
+    },
+    copywriting: {
+      zh: ["文案", "內容行銷", "寫作", "部落格", "文章生成", "內容創作", "標題", "社群貼文", "SEO文章", "腳本"],
+      en: ["copywriting", "content-marketing", "content-creation", "writing", "blog", "newsletter", "storytelling", "ai-writing", "headline", "content-generator"]
+    },
+    seo: {
+      zh: ["搜尋引擎優化", "關鍵字研究", "排名", "網站分析", "反向連結", "結構化資料", "內容優化", "流量", "AI搜尋", "站內優化"],
+      en: ["seo", "geo", "search-engine-optimization", "keyword-research", "serp", "backlink", "sitemap", "llms-txt", "seo-tools", "search-ranking"]
+    },
+    ecommerce: {
+      zh: ["電商", "網路商店", "購物車", "訂單管理", "商城", "零售", "金流", "物流", "商品管理", "跨境電商"],
+      en: ["ecommerce", "e-commerce", "shop", "storefront", "shopping-cart", "shopify", "marketplace", "checkout", "payments", "retail"]
+    },
+    finance: {
+      zh: ["理財", "記帳", "個人理財", "預算", "資產管理", "淨資產", "財務報表", "訂閱管理", "投資組合", "財富管理"],
+      en: ["personal-finance", "finance", "budget", "budgeting", "expense-tracker", "accounting", "wealth-management", "portfolio", "money-management", "bookkeeping"]
+    },
+    stock: {
+      zh: ["股票", "量化交易", "回測", "期貨", "選擇權", "加密貨幣", "技術分析", "自動交易", "行情數據", "投資策略"],
+      en: ["stock", "trading", "quant", "quantitative-finance", "backtesting", "algorithmic-trading", "crypto", "futures", "market-data", "technical-analysis"]
+    },
+    data: {
+      zh: ["數據分析", "儀表板", "資料視覺化", "商業智慧", "報表", "統計", "指標", "資料庫", "大數據", "資料工程"],
+      en: ["analytics", "data-analysis", "dashboard", "data-visualization", "business-intelligence", "bi", "statistics", "metrics", "data-science", "reporting"]
+    },
+    ai: {
+      zh: ["人工智慧", "大型語言模型", "機器學習", "深度學習", "生成式AI", "模型訓練", "多模態", "語音辨識", "影像辨識", "AI應用"],
+      en: ["ai", "llm", "machine-learning", "deep-learning", "generative-ai", "gpt", "transformer", "neural-network", "nlp", "computer-vision"]
+    },
+    agent: {
+      zh: ["AI代理", "智能體", "多代理", "代理框架", "工作流程", "任務編排", "代理技能", "自主代理", "編碼代理", "自動化"],
+      en: ["agent", "ai-agent", "agents", "multi-agent", "agentic", "autonomous-agent", "agent-framework", "orchestration", "coding-agent", "agent-skills"]
+    },
+    claude: {
+      zh: ["代理技能", "提示詞", "編碼助手", "AI助手", "外掛", "工作流程", "自動化", "技能包", "指令", "整合工具"],
+      en: ["claude", "claude-code", "anthropic", "claude-skills", "mcp", "agent-skills", "ai-assistant", "coding-assistant", "plugin", "llm-tools"]
+    },
+    mcp: {
+      zh: ["工具串接", "外掛", "整合", "代理工具", "擴充", "連接器", "自動化", "資料源", "伺服器", "協定"],
+      en: ["mcp", "mcp-server", "model-context-protocol", "claude", "tools", "integrations", "api", "connector", "plugin", "automation"]
+    },
+    rag: {
+      zh: ["檢索增強生成", "知識庫", "向量資料庫", "語意搜尋", "文件問答", "嵌入", "索引", "資料檢索", "企業搜尋", "問答系統"],
+      en: ["rag", "retrieval-augmented-generation", "vector-database", "embeddings", "semantic-search", "knowledge-base", "llamaindex", "langchain", "document-qa", "search"]
+    },
+    email: {
+      zh: ["電子報", "郵件行銷", "電子郵件", "發信系統", "名單管理", "自動回覆", "郵件模板", "開信率", "行銷自動化", "冷郵件"],
+      en: ["email", "email-marketing", "newsletter", "smtp", "mailing-list", "transactional-email", "email-templates", "drip-campaign", "cold-email", "mailer"]
+    },
+    video: {
+      zh: ["影片", "影片剪輯", "影片生成", "短影音", "字幕", "直播", "串流", "轉檔", "配音", "動畫"],
+      en: ["video", "video-editing", "video-generation", "ffmpeg", "subtitles", "streaming", "live-streaming", "text-to-video", "animation", "transcoding"]
+    },
+    automation: {
+      zh: ["自動化", "工作流程", "排程", "批次處理", "機器人流程", "任務管理", "系統整合", "無程式碼", "低程式碼", "觸發器"],
+      en: ["automation", "workflow", "rpa", "no-code", "low-code", "scheduler", "cron", "integration", "zapier-alternative", "pipeline"]
+    },
+    chatbot: {
+      zh: ["聊天機器人", "客服", "即時聊天", "對話系統", "問答", "知識庫", "工單系統", "客戶支援", "語音助理", "對話式AI"],
+      en: ["chatbot", "customer-support", "live-chat", "helpdesk", "conversational-ai", "faq", "ticketing", "voice-assistant", "assistant", "support-bot"]
+    },
+    crawler: {
+      zh: ["爬蟲", "網頁抓取", "資料擷取", "自動化瀏覽器", "反爬蟲", "資料收集", "網站監控", "網頁解析", "批次下載", "資料清理"],
+      en: ["crawler", "scraper", "web-scraping", "web-crawler", "data-extraction", "headless-browser", "playwright", "puppeteer", "spider", "html-parsing"]
+    },
+    prompt: {
+      zh: ["提示詞", "提示工程", "提示詞庫", "系統提示", "角色設定", "範本", "對話設計", "指令設計", "少樣本", "思維鏈"],
+      en: ["prompt", "prompt-engineering", "prompts", "system-prompt", "few-shot", "chain-of-thought", "prompt-library", "prompt-template", "llm-prompts", "prompt-tuning"]
+    },
+    skill: {
+      zh: ["代理技能", "技能包", "外掛", "插件", "擴充功能", "工作流程", "範本", "指令集", "工具箱", "整合"],
+      en: ["skills", "agent-skills", "claude-skills", "plugin", "extension", "addon", "toolkit", "workflow", "commands", "integrations"]
+    },
+    brand: {
+      zh: ["品牌", "品牌設計", "品牌識別", "設計系統", "標誌", "風格指南", "品牌行銷", "命名", "色彩", "字體"],
+      en: ["brand", "branding", "brand-identity", "design-system", "logo", "style-guide", "brand-guidelines", "visual-identity", "typography", "naming"]
+    },
+    presentation: {
+      zh: ["簡報", "投影片", "簡報生成", "圖表", "視覺化", "範本", "提案", "報告", "白板", "資訊圖表"],
+      en: ["presentation", "slides", "slideshow", "pptx", "powerpoint", "slide-generator", "deck", "reveal-js", "marp", "infographic"]
+    },
+    business: {
+      zh: ["客戶關係管理", "企業資源規劃", "業務管理", "銷售管道", "發票", "庫存管理", "專案管理", "人資", "報價", "營運"],
+      en: ["crm", "erp", "sales", "sales-pipeline", "invoicing", "inventory", "project-management", "hrm", "procurement", "business-management"]
+    },
+    image: {
+      zh: ["圖片生成", "影像處理", "設計工具", "去背", "圖片壓縮", "浮水印", "圖庫", "向量圖", "擴散模型", "UI設計"],
+      en: ["image", "image-generation", "image-processing", "design", "stable-diffusion", "background-removal", "image-editor", "svg", "icons", "ui-design"]
+    }
+  };
+  // 別名 → 主題群集（輸入命中任一別名，就展開該主題的中英文各 10 詞）
+  var GHS_ALIAS = {};
+  (function () {
+    var A = {
+      marketing: ["行銷", "营销", "行销", "marketing", "數位行銷", "digital marketing", "martech", "行銷理論", "growth"],
+      social: ["社群", "社群媒體", "社交", "social", "social media", "社群經營", "小編"],
+      kol: ["kol", "網紅", "网红", "influencer", "創作者", "creator", "業配", "直播主"],
+      ads: ["廣告", "广告", "ads", "advertising", "投放", "廣告投放", "ppc"],
+      copywriting: ["文案", "copywriting", "內容", "内容", "content", "寫作", "部落格", "blog"],
+      seo: ["seo", "搜尋優化", "搜尋引擎", "搜索引擎", "geo", "關鍵字", "关键词"],
+      ecommerce: ["電商", "电商", "ecommerce", "e-commerce", "網店", "商城", "購物", "零售"],
+      finance: ["理財", "理财", "finance", "個人理財", "記帳", "记账", "預算", "budget"],
+      stock: ["股票", "stock", "量化", "quant", "期貨", "期货", "trading", "交易", "投資", "投资", "加密貨幣", "crypto"],
+      data: ["數據", "数据", "分析", "analytics", "統計", "统计", "data", "儀表板", "仪表板", "dashboard", "視覺化", "可视化", "報表", "bi"],
+      ai: ["ai", "人工智慧", "人工智能", "llm", "大模型", "machine learning", "機器學習", "机器学习", "深度學習", "生成式"],
+      agent: ["agent", "agents", "代理", "智能體", "智能体", "ai-agent", "ai agent", "智慧體"],
+      claude: ["claude", "anthropic", "claude code", "claude-code"],
+      mcp: ["mcp", "model context protocol"],
+      rag: ["rag", "檢索", "知識庫", "知识库", "knowledge base", "向量"],
+      email: ["郵件", "邮件", "email", "電子報", "电子报", "newsletter", "edm", "電子郵件"],
+      video: ["影片", "视频", "video", "短影音", "剪輯", "剪辑", "youtube"],
+      automation: ["自動化", "自动化", "automation", "workflow", "工作流程", "排程", "rpa", "無程式碼", "no-code"],
+      chatbot: ["聊天機器人", "chatbot", "客服", "客服系統", "customer support", "對話"],
+      crawler: ["爬蟲", "爬虫", "crawler", "scraper", "抓取", "web scraping", "擷取"],
+      prompt: ["提示詞", "提示词", "prompt", "prompts", "提示工程"],
+      skill: ["技能", "skill", "skills", "agent skills", "外掛", "插件", "plugin"],
+      brand: ["品牌", "brand", "branding", "品牌設計"],
+      presentation: ["簡報", "简报", "presentation", "slides", "投影片", "ppt", "pptx", "powerpoint"],
+      business: ["crm", "erp", "客戶管理", "商業", "business", "業務", "銷售", "sales"],
+      image: ["圖片", "图片", "image", "設計", "设计", "design", "圖像", "繪圖", "midjourney"]
+    };
+    Object.keys(A).forEach(function (cid) {
+      A[cid].forEach(function (alias) { GHS_ALIAS[alias.toLowerCase()] = cid; });
+    });
+  })();
+  function ghsExpand(qRaw) {
+    var q = qRaw.trim();
+    var low = q.toLowerCase();
+    var terms = [q];
+    function add(t) {
+      var has = terms.some(function (x) { return x.toLowerCase() === t.toLowerCase(); });
+      if (!has) terms.push(t);
+    }
+    var cid = GHS_ALIAS[low];
+    if (!cid) { // 完全比對沒中 → 找輸入字串中包含的最長別名
+      var best = "";
+      Object.keys(GHS_ALIAS).forEach(function (a) {
+        if (a.length >= 2 && low.indexOf(a) >= 0 && a.length > best.length) best = a;
+      });
+      if (best) cid = GHS_ALIAS[best];
+    }
+    if (cid) {
+      GHS_CLUSTERS[cid].zh.forEach(add);
+      GHS_CLUSTERS[cid].en.forEach(add);
+    }
+    return terms.slice(0, 24);
+  }
+  function srowHtml(item, rank) {
+    var parts = item.full_name.split("/");
+    var fav = isFav(item.full_name);
+    var langDot = item.language
+      ? '<span><span class="dot" style="background:' + (LANG_COLORS[item.language] || "#898781") + '"></span>' + esc(item.language) + "</span>"
+      : "";
+    var tags = (/awesome/i.test(item.full_name) ? '<span class="tag">📚 awesome 清單</span>' : "") +
+      (item.topics || []).slice(0, 4).map(function (t) {
+        return '<span class="tag topic">#' + esc(t) + "</span>";
+      }).join("");
+    return '<div class="srow" data-repo="' + esc(item.full_name) + '">' +
+      '<div class="mono">' + esc((parts[1] || "?").charAt(0).toUpperCase()) +
+        '<span class="rank' + (rank <= 3 ? " top3" : "") + '">' + rank + "</span></div>" +
+      '<a class="names" href="' + esc(item.html_url) + '" target="_blank" rel="noopener" title="開啟 GitHub 專案頁">' +
+        '<span class="owner">' + esc(parts[0]) + ' /</span><span class="repo">' + esc(parts[1]) + "</span></a>" +
+      '<div class="sdesc-wrap"><p class="sdesc">' + esc(item.description || "（沒有描述）") + "</p>" +
+        '<p class="sdesc-zh" hidden></p></div>' +
+      '<div class="smeta">' + langDot +
+        '<span class="badge stars">★ ' + nf.format(item.stargazers_count) + "</span>" +
+        "<span>🕒 " + relTime(item.pushed_at) + "</span>" +
+        '<a class="gh-link" href="' + esc(item.html_url) + '" target="_blank" rel="noopener">GitHub ↗</a>' +
+        '<button class="heart fav-toggle" data-repo="' + esc(item.full_name) + '" aria-pressed="' + fav + '" title="' +
+          (fav ? "從我的最愛移除" : "加入我的最愛") + '">' + (fav ? "♥" : "♡") + "</button>" +
+      "</div>" +
+      (tags ? '<div class="stags">' + tags + "</div>" : "") +
+    "</div>";
+  }
+  var ghsPanel = document.getElementById("ghsPanel");
+  var ghsList = document.getElementById("ghsList");
+  var ghsInfo = document.getElementById("ghsInfo");
+  var ghsCountEl = document.getElementById("ghsCount");
+  var ghsBusy = false;
+  var ghsCache = {};
+
+  /* 中譯：優先用雷達已有的白話譯文，其次即時機器翻譯（失敗就只顯示原文，不影響清單） */
+  var GHS_TR_CACHE = {};
+  function gtxTranslate(text) {
+    if (GHS_TR_CACHE[text]) return Promise.resolve(GHS_TR_CACHE[text]);
+    var u = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-TW&dt=t&q=" +
+            encodeURIComponent(text.slice(0, 400));
+    return fetch(u).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (j) {
+        var zh = (j && j[0] ? j[0] : []).map(function (seg) { return seg && seg[0] ? seg[0] : ""; }).join("").trim();
+        if (zh && zh !== text) { GHS_TR_CACHE[text] = zh; return zh; }
+        return null;
+      })
+      .catch(function () { return null; });
+  }
+  function ghsFillZh(items) {
+    var queue = items.slice();
+    function next() {
+      var batch = queue.splice(0, 8); // 每批 8 筆翻譯，避免瞬間打爆翻譯服務
+      if (!batch.length) return;
+      Promise.all(batch.map(function (it) {
+        var row = ghsList.querySelector('.srow[data-repo="' + it.full_name + '"]');
+        if (!row) return null;
+        var el = row.querySelector(".sdesc-zh");
+        var radar = BYNAME[it.full_name];
+        if (radar && radar.desc_zh && radar.desc === it.description) { el.textContent = radar.desc_zh; el.hidden = false; return null; }
+        var d = (it.description || "").trim();
+        if (!d || /[一-鿿]/.test(d)) return null; // 空白或原文已是中文 → 不必翻
+        return gtxTranslate(d).then(function (zh) {
+          if (zh) { el.textContent = zh; el.hidden = false; }
+        });
+      })).then(next);
+    }
+    next();
+  }
+  function runGhSearch() {
+    var qRaw = document.getElementById("ghsInput").value.trim();
+    if (!qRaw || ghsBusy) return;
+    ghsBusy = true;
+    var terms = ghsExpand(qRaw);
+    // GitHub 單次查詢最多 5 個 OR → 拆成每批 6 詞、最多 4 批並行查詢後合併
+    var queries = [];
+    for (var i = 0; i < terms.length && queries.length < 4; i += 6) {
+      queries.push(terms.slice(i, i + 6).map(function (t) {
+        return /\s/.test(t) ? '"' + t + '"' : t;
+      }).join(" OR ") + " stars:>500");
+    }
+    // awesome 保底查詢：名稱含 awesome 的清單型專案必列入清單
+    var awTerm = /^[\x00-\x7F]+$/.test(qRaw) ? qRaw
+      : terms.filter(function (t) { return /^[\x00-\x7F]+$/.test(t); })[0];
+    if (awTerm) queries.push("awesome " + awTerm + " in:name stars:>500");
+    ghsPanel.hidden = false;
+    ghsInfo.textContent = "已擴展 " + terms.length + " 個中英文相關詞：" + terms.join("、") +
+      "・只列 500★ 以上・同次瀏覽快取 5 分鐘" + (awTerm ? "・awesome 清單必列" : "");
+    ghsCountEl.textContent = "";
+    ghsList.innerHTML = '<div class="ghs-msg">🛰️ 搜尋 GitHub 中（' + queries.length + " 批查詢並行）…</div>";
+    ghsPanel.scrollIntoView({ behavior: "smooth", block: "start" });
+    function fetchQuery(q) {
+      var cached = ghsCache[q];
+      if (cached && Date.now() - cached.at < 300000) return Promise.resolve(cached.data);
+      return fetch("https://api.github.com/search/repositories?q=" + encodeURIComponent(q) +
+            "&sort=stars&order=desc&per_page=30",
+            { headers: { "Accept": "application/vnd.github+json" }, signal: AbortSignal.timeout(20000) })
+        .then(function (res) {
+          if (res.status === 403 || res.status === 429) throw new Error("rate");
+          if (!res.ok) throw new Error("http" + res.status);
+          return res.json();
+        }).then(function (data) {
+          if (!data.incomplete_results) ghsCache[q] = {at: Date.now(), data: data};
+          return data;
+        })
+        .catch(function (e) { return { __error: e.message }; });
+    }
+    Promise.all(queries.map(fetchQuery)).then(function (results) {
+      var rateHit = false, partial = false, okCnt = 0, byName = {}, totalApprox = 0;
+      results.forEach(function (r, idx) {
+        if (r && r.__error) { partial = true; if (r.__error === "rate") rateHit = true; return; }
+        okCnt++;
+        if(r.incomplete_results) partial = true;
+        if (!awTerm || idx < queries.length - 1) totalApprox += (r.total_count || 0);
+        (r.items || []).forEach(function (it) {
+          if (!byName[it.full_name]) byName[it.full_name] = it;
+        });
+      });
+      if (!okCnt) {
+        ghsList.innerHTML = '<div class="ghs-msg">' + (rateHit
+          ? "⏳ GitHub 匿名搜尋額度暫時用完（約每分鐘 10 次查詢），請等 1 分鐘後再試。"
+          : "⚠️ 搜尋失敗（可能是網路或 GitHub 服務問題），請稍後再試。") + "</div>";
+        return;
+      }
+      function byStars(a, b) { return b.stargazers_count - a.stargazers_count; }
+      var all = Object.keys(byName).map(function (k) { return byName[k]; });
+      var awesome = all.filter(function (it) { return /awesome/i.test(it.full_name); }).sort(byStars);
+      var rest = all.filter(function (it) { return !/awesome/i.test(it.full_name); }).sort(byStars);
+      // awesome 全數保留，其餘依星數補到至少 30 筆，最後整體再依星數排序
+      var items = awesome.concat(rest.slice(0, Math.max(0, 30 - awesome.length))).sort(byStars);
+      var note = partial ? "（部分查詢失敗或逾時，結果不完整；請稍後重試）" : "";
+      ghsCountEl.textContent = "去除重複後列出 " + items.length +
+        " 名（含 awesome 清單 " + awesome.length + " 筆）" + note;
+      if (!items.length) {
+        ghsList.innerHTML = '<div class="ghs-msg">💤 找不到 500★ 以上的相關專案，換個字詞試試。</div>';
+        return;
+      }
+      items.forEach(function (it) { // 讓愛心收藏能記錄星數與連結
+        BYNAME[it.full_name] = BYNAME[it.full_name] || { url: it.html_url, stars: it.stargazers_count };
+      });
+      ghsList.innerHTML = items.map(function (it, i) { return srowHtml(it, i + 1); }).join("");
+      ghsFillZh(items); // 非同步補上中文翻譯（雷達譯文優先，其次機器翻譯）
+    }).catch(function () {
+      ghsList.innerHTML = '<div class="ghs-msg">搜尋未完成，請稍後重試。</div>';
+    }).finally(function () { ghsBusy = false; });
+  }
+  document.getElementById("ghsBtn").addEventListener("click", runGhSearch);
+  document.getElementById("ghsInput").addEventListener("keydown", function (ev) {
+    if (ev.key === "Enter") { ev.preventDefault(); runGhSearch(); }
+  });
+  document.getElementById("ghsClose").addEventListener("click", function (ev) {
+    ev.preventDefault();
+    ghsPanel.hidden = true;
+    ghsList.innerHTML = "";
+  });
+
+  /* ---------- 頁尾 ---------- */
+  var capMsgs = [];
+  if (M.totals.fast > M.counts.fast) capMsgs.push("本週爆紅共 " + M.totals.fast + " 筆，僅顯示週增星數前 " + M.counts.fast + " 名");
+  if (M.totals.established > M.counts.established) capMsgs.push("千星專案共 " + M.totals.established + " 筆，僅顯示總星數前 " + M.counts.established + " 名");
+  document.getElementById("capNote").textContent = capMsgs.length ? ("顯示上限：" + capMsgs.join("；") + "。") : "";
+  document.getElementById("footLine").textContent =
+    "GitHub 趨勢雷達・資料產生於 " + gen.toLocaleString("zh-TW", {timeZone:"Asia/Taipei"}) + (M.token_used ? "・已使用 GitHub Token" : "・匿名模式");
+
+  render();
+};
+</script>
+</body>
+</html>
