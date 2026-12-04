@@ -76,7 +76,7 @@
     font-size: 15px;
     line-height: 1.55;
   }
-  .wrap { max-width: 1180px; margin: 0 auto; padding: 28px 22px 60px; }
+  .wrap { max-width: 1840px; margin: 0 auto; padding: 28px 22px 60px; }
 
   /* ---------- 頁首 ---------- */
   header.top { display: flex; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
@@ -431,6 +431,16 @@
   .heart { min-width:36px; min-height:36px; }
   #ghsInfo { overflow-wrap:anywhere; }
   @media(max-width:640px) { .kpis { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; } .tile {padding:12px;} .tile .value {font-size:25px;} .tile .value.small {font-size:19px;} .tile .cap {font-size:11px;} .tabs { flex-wrap:wrap; } .tab { font-size:14px; padding:10px; } .search-sort { flex-wrap:wrap; } .title-block { min-width:0; } }
+  @media (min-width: 1600px) { .grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+  .pagination { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:16px 0; scroll-margin-top:16px; }
+  .pagination[hidden] { display:none; }
+  .pagination .page-range { color:var(--ink-2); font-size:13px; margin-right:auto; }
+  .pagination button, .pagination select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:8px 12px; min-height:44px; }
+  .pagination button { cursor:pointer; }
+  .pagination button:disabled { opacity:.4; cursor:default; }
+  .pagination label { display:flex; align-items:center; gap:6px; font-size:13px; }
+  .pagination button:focus-visible, .pagination select:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+  @media(max-width:640px) { .pagination { gap:8px; } .pagination .page-range { flex-basis:100%; } .pagination button, .pagination select { padding:8px; } }
 </style>
 </head>
 <body>
@@ -37930,6 +37940,8 @@ window.__radarInit = function () {
   document.getElementById("banners").innerHTML = banners.map(function (b) { return '<div class="banner">' + b + "</div>"; }).join("");
 
   /* ---------- 狀態（分類／關鍵字／搜尋同時套用到三個分頁） ---------- */
+  var PAGE_SIZE = 100;
+  var pages = {gridFast:1, gridEst:1, gridLeg:1};
   var state = { tab: "fast", kws: {}, cats: {}, q: "", sort: "gain", onlyFavs: false, showReview: false };
   try { if (["established", "legends"].includes(localStorage.getItem("radar-tab"))) state.tab = localStorage.getItem("radar-tab"); } catch (e) {}
   var elQ = document.getElementById("q"), elSort = document.getElementById("sort");
@@ -37940,14 +37952,14 @@ window.__radarInit = function () {
     document.body.classList.toggle("show-original", this.checked);
     try { localStorage.setItem("radar-original", String(this.checked)); } catch(e) {}
   });
-  document.getElementById("showReview").addEventListener("change", function () { state.showReview=this.checked; render(); });
-  document.getElementById("onlyFavs").addEventListener("change", function () { state.onlyFavs=this.checked; render(); });
+  document.getElementById("showReview").addEventListener("change", function () { state.showReview=this.checked; render(true); });
+  document.getElementById("onlyFavs").addEventListener("change", function () { state.onlyFavs=this.checked; render(true); });
   document.getElementById("clearFilters").addEventListener("click", function () {
     state.kws={}; state.cats={}; state.q=""; state.onlyFavs=false; state.showReview=false; document.getElementById("showReview").checked=false;
-    elQ.value=""; document.getElementById("onlyFavs").checked=false; render();
+    elQ.value=""; document.getElementById("onlyFavs").checked=false; render(true);
   });
-  elQ.addEventListener("input", function () { state.q = elQ.value.trim().toLowerCase(); render(); });
-  elSort.addEventListener("change", function () { state.sort = elSort.value; render(); });
+  elQ.addEventListener("input", function () { state.q = elQ.value.trim().toLowerCase(); render(true); });
+  elSort.addEventListener("change", function () { state.sort = elSort.value; render(true); });
 
   /* ---------- 分頁切換（各分頁有自己的預設排序：爆紅→週增星數、千星→總星數） ---------- */
   function setTab(sec) {
@@ -38006,7 +38018,7 @@ window.__radarInit = function () {
       var key = b.dataset.key;
       if (key === "__all__") { state[selName] = {}; }
       else { state[selName][key] = !state[selName][key]; }
-      render();
+      render(true);
     };
   }
   chipsEl.addEventListener("click", chipHandler("kws"));
@@ -38086,14 +38098,53 @@ window.__radarInit = function () {
 
   function paintBlock(gridId, list, emptyHint) {
     var el = document.getElementById(gridId);
+    var totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    pages[gridId] = Math.max(1, Math.min(pages[gridId], totalPages));
+    var page = pages[gridId], start = (page - 1) * PAGE_SIZE;
+    if (!document.getElementById(gridId + "Top")) {
+      el.insertAdjacentHTML("beforebegin", '<nav class="pagination" id="' + gridId + 'Top" data-grid="' + gridId + '" aria-label="清單上方頁碼"></nav>');
+      el.insertAdjacentHTML("afterend", '<nav class="pagination" id="' + gridId + 'Bottom" data-grid="' + gridId + '" aria-label="清單下方頁碼"></nav>');
+    }
+    var options = "";
+    for (var n = 1; n <= totalPages; n++) options += '<option value="' + n + '"' + (n === page ? " selected" : "") + '>' + n + '</option>';
+    ["Top", "Bottom"].forEach(function(position) {
+      var nav = document.getElementById(gridId + position);
+      nav.hidden = !list.length;
+      nav.innerHTML = '<span class="page-range"' + (position === "Top" ? ' role="status"' : '') + '>第 ' + (start+1) + '–' + Math.min(start+PAGE_SIZE, list.length) + ' 項，共 ' + list.length + ' 項・每頁 100 項</span>' +
+        '<button type="button" data-step="-1"' + (page === 1 ? ' disabled' : '') + '>上一頁</button>' +
+        '<label>前往第 <select aria-label="選擇頁數">' + options + '</select> 頁／共 ' + totalPages + ' 頁</label>' +
+        '<button type="button" data-step="1"' + (page === totalPages ? ' disabled' : '') + '>下一頁</button>';
+    });
     if (!list.length) {
       el.innerHTML = '<div class="empty"><div class="big">💤</div>目前的篩選條件下沒有專案。<br>' + esc(emptyHint) + "</div>";
       return;
     }
-    el.innerHTML = list.map(function (r, i) { return card(r, i + 1); }).join("");
+    el.innerHTML = list.slice(start, start + PAGE_SIZE).map(function (r, i) { return card(r, start + i + 1); }).join("");
   }
 
-  function render() {
+  function changePage(nav, page, step) {
+    var gridId = nav.dataset.grid;
+    pages[gridId] = page;
+    render();
+    var top = document.getElementById(gridId + "Top");
+    var control = step ? top.querySelector('button[data-step="' + step + '"]') : top.querySelector("select");
+    if (control.disabled) control = top.querySelector("select");
+    control.focus({preventScroll:true});
+    top.scrollIntoView({block:"start"});
+  }
+  document.addEventListener("click", function(ev) {
+    var button = ev.target.closest(".pagination button[data-step]");
+    if (!button || button.disabled) return;
+    var nav = button.closest(".pagination"), step = Number(button.dataset.step);
+    changePage(nav, pages[nav.dataset.grid] + step, step);
+  });
+  document.addEventListener("change", function(ev) {
+    if (!ev.target.matches(".pagination select")) return;
+    changePage(ev.target.closest(".pagination"), Number(ev.target.value));
+  });
+
+  function render(resetPages) {
+    if (resetPages) Object.keys(pages).forEach(function(key) { pages[key] = 1; });
     buildChips();
     var active = Object.keys(state.kws).filter(function (k) { return state.kws[k]; });
     var activeCats = Object.keys(state.cats).filter(function (k) { return state.cats[k]; });
@@ -38105,12 +38156,12 @@ window.__radarInit = function () {
       document.getElementById("block"+pair[1]).hidden = state.tab !== pair[0];
     });
     document.getElementById("tabCntLeg").textContent = ll.length;
-    document.getElementById("countLeg").textContent = "顯示 " + ll.length + "／永久收錄 " + (M.counts.legends || 0) + " 筆";
+    document.getElementById("countLeg").textContent = "符合 " + ll.length + "／永久收錄 " + (M.counts.legends || 0) + " 筆";
     paintBlock("gridLeg", ll, "試著清除搜尋文字或篩選條件。");
     document.getElementById("tabCntFast").textContent = lf.length;
     document.getElementById("tabCntEst").textContent = le.length;
-    document.getElementById("countFast").textContent = "顯示 " + lf.length + "／收錄 " + M.counts.fast + " 筆";
-    document.getElementById("countEst").textContent = "顯示 " + le.length + "／收錄 " + M.counts.established + " 筆";
+    document.getElementById("countFast").textContent = "符合 " + lf.length + "／收錄 " + M.counts.fast + " 筆";
+    document.getElementById("countEst").textContent = "符合 " + le.length + "／收錄 " + M.counts.established + " 筆";
     paintBlock("gridFast", lf, M.first_run
       ? "首次執行的爆紅清單以 Trending 榜為主、數量較少；下週快照比對啟用後會更完整。"
       : "試著清除搜尋文字或篩選條件。");
