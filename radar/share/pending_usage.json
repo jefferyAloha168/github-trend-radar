@@ -1,4 +1,1205 @@
 {
- "generated_at": "2026-12-04T11:21:49+08:00",
- "items": []
+ "generated_at": "2026-12-04T11:51:23+08:00",
+ "items": [
+  {
+   "key": "60745dde834b8729",
+   "repo": "BasedHardware/omi",
+   "url": "https://github.com/BasedHardware/omi",
+   "desc": "AI that sees your screen, listens to your conversations and tells you what to do"
+  },
+  {
+   "key": "848fc2fe18b5821b",
+   "repo": "YaoFANGUK/video-subtitle-remover",
+   "url": "https://github.com/YaoFANGUK/video-subtitle-remover",
+   "desc": "基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures."
+  },
+  {
+   "key": "c0ca6c17d4b64921",
+   "repo": "chthollyphile/folia-major",
+   "url": "https://github.com/chthollyphile/folia-major",
+   "desc": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics."
+  },
+  {
+   "key": "73ee84bd4747df07",
+   "repo": "ytisf/theZoo",
+   "url": "https://github.com/ytisf/theZoo",
+   "desc": "A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public."
+  },
+  {
+   "key": "c859d5f1860aa957",
+   "repo": "plasma-umass/scalene",
+   "url": "https://github.com/plasma-umass/scalene",
+   "desc": "Scalene: a high-performance, high-precision CPU, GPU, and memory profiler for Python with AI-powered optimization proposals"
+  },
+  {
+   "key": "c48dad5d98405586",
+   "repo": "keplergl/kepler.gl",
+   "url": "https://github.com/keplergl/kepler.gl",
+   "desc": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets."
+  },
+  {
+   "key": "235626b93bda874f",
+   "repo": "cytoscape/cytoscape.js",
+   "url": "https://github.com/cytoscape/cytoscape.js",
+   "desc": "Graph theory (network) library for visualisation and analysis"
+  },
+  {
+   "key": "ee97ea5d77f18afe",
+   "repo": "leeoniya/uPlot",
+   "url": "https://github.com/leeoniya/uPlot",
+   "desc": "📈 A small, fast chart for time series, lines, areas, ohlc & bars"
+  },
+  {
+   "key": "20c5c8ceb6cd2183",
+   "repo": "fossasia/visdom",
+   "url": "https://github.com/fossasia/visdom",
+   "desc": "Tool for real-time visualization, monitoring and collaborative analysis of AI/ML experiments and live data. Supports Python, PyTorch/Torch, NumPy, TensorFlow/Keras https://visdom.dev"
+  },
+  {
+   "key": "e2150cd1a6c765b9",
+   "repo": "stanfordnlp/CoreNLP",
+   "url": "https://github.com/stanfordnlp/CoreNLP",
+   "desc": "CoreNLP: A Java suite of core NLP tools for tokenization, sentence segmentation, NER, parsing, coreference, sentiment analysis, etc."
+  },
+  {
+   "key": "bdeff235b433a876",
+   "repo": "owasp-modsecurity/ModSecurity",
+   "url": "https://github.com/owasp-modsecurity/ModSecurity",
+   "desc": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range o"
+  },
+  {
+   "key": "fbb198a52536de6e",
+   "repo": "JerBouma/FinanceDatabase",
+   "url": "https://github.com/JerBouma/FinanceDatabase",
+   "desc": "This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Money Markets."
+  },
+  {
+   "key": "b00f6d532582f79e",
+   "repo": "aws-amplify/amplify-js",
+   "url": "https://github.com/aws-amplify/amplify-js",
+   "desc": "A declarative JavaScript library for application development using cloud services."
+  },
+  {
+   "key": "775cca83f4fdf998",
+   "repo": "sloria/TextBlob",
+   "url": "https://github.com/sloria/TextBlob",
+   "desc": "Simple, Pythonic, text processing--Sentiment analysis, part-of-speech tagging, noun phrase extraction, translation, and more."
+  },
+  {
+   "key": "1abc65f53adcc627",
+   "repo": "librosa/librosa",
+   "url": "https://github.com/librosa/librosa",
+   "desc": "Python library for audio and music analysis"
+  },
+  {
+   "key": "94a1c3397e537c7c",
+   "repo": "angr/angr",
+   "url": "https://github.com/angr/angr",
+   "desc": "A powerful and user-friendly binary analysis platform!"
+  },
+  {
+   "key": "db853907280cb70f",
+   "repo": "google/pprof",
+   "url": "https://github.com/google/pprof",
+   "desc": "pprof is a tool for visualization and analysis of profiling data"
+  },
+  {
+   "key": "5e554cb398c534f4",
+   "repo": "delta-io/delta",
+   "url": "https://github.com/delta-io/delta",
+   "desc": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs"
+  },
+  {
+   "key": "47e4d74ac8a60b6d",
+   "repo": "zeek/zeek",
+   "url": "https://github.com/zeek/zeek",
+   "desc": "Zeek is a powerful network analysis framework that is much different from the typical IDS you may know."
+  },
+  {
+   "key": "cea73c9828798867",
+   "repo": "ranaroussi/quantstats",
+   "url": "https://github.com/ranaroussi/quantstats",
+   "desc": "Portfolio analytics for quants, written in Python"
+  },
+  {
+   "key": "6c9d1f2a25bedda1",
+   "repo": "Openpanel-dev/openpanel",
+   "url": "https://github.com/Openpanel-dev/openpanel",
+   "desc": "OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting."
+  },
+  {
+   "key": "dcbd1943a7a5ac7d",
+   "repo": "miantiao-me/Sink",
+   "url": "https://github.com/miantiao-me/Sink",
+   "desc": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare."
+  },
+  {
+   "key": "7ee1fcf7daff85cf",
+   "repo": "presidentbeef/brakeman",
+   "url": "https://github.com/presidentbeef/brakeman",
+   "desc": "A static analysis security vulnerability scanner for Ruby on Rails applications"
+  },
+  {
+   "key": "c811850470616255",
+   "repo": "zizmorcore/zizmor",
+   "url": "https://github.com/zizmorcore/zizmor",
+   "desc": "Static analysis for GitHub Actions (and more)"
+  },
+  {
+   "key": "1cb124cb2f15c2d4",
+   "repo": "IAmTomShaw/f1-race-replay",
+   "url": "https://github.com/IAmTomShaw/f1-race-replay",
+   "desc": "An interactive Formula 1 race visualisation and data analysis tool built with Python! 🏎️"
+  },
+  {
+   "key": "c3135fb06b3bcc55",
+   "repo": "google/perfetto",
+   "url": "https://github.com/google/perfetto",
+   "desc": "Production-grade client-side tracing, profiling, and analysis for complex software systems."
+  },
+  {
+   "key": "254ceffaae66fd9a",
+   "repo": "cppcheck-opensource/cppcheck",
+   "url": "https://github.com/cppcheck-opensource/cppcheck",
+   "desc": "static analysis of C/C++ code"
+  },
+  {
+   "key": "6021ea410c1177b2",
+   "repo": "igorwojda/android-showcase",
+   "url": "https://github.com/igorwojda/android-showcase",
+   "desc": "💎 Android application following best practices:  Kotlin, Coroutines, JetPack, Clean Architecture, Feature Modules, Tests, MVVM, DI, Static Analysis..."
+  },
+  {
+   "key": "dcfcda7f6140b02b",
+   "repo": "zhongyang219/MusicPlayer2",
+   "url": "https://github.com/zhongyang219/MusicPlayer2",
+   "desc": "MusicPlayer2是一款功能强大的本地音乐播放软件，旨在为用户提供最佳的本地音乐播放体验。它支持歌词显示、歌词卡拉OK样式显示、歌词在线下载、歌词编辑、歌曲标签识别、专辑封面显示、专辑封面在线下载、频谱分析、音效设置、任务栏缩略图按钮、主题颜色、格式转换等功能，支持高度自定义的界面布局，支持多种播放内核（BASS和FFMpeg）。播放器支持大部分常见的音频格式。"
+  },
+  {
+   "key": "90dfefba113bc27e",
+   "repo": "larastan/larastan",
+   "url": "https://github.com/larastan/larastan",
+   "desc": "⚗️ Adds code analysis to Laravel improving developer productivity and code quality."
+  },
+  {
+   "key": "56dfa0015a19163d",
+   "repo": "bagisto/nextjs-commerce",
+   "url": "https://github.com/bagisto/nextjs-commerce",
+   "desc": "Open source headless commerce that’s fast, flexible, and built to scale,launch stunning storefronts that convert and grow your business without limits."
+  },
+  {
+   "key": "d77fcca30d0febaa",
+   "repo": "Tencent/lemon-cleaner",
+   "url": "https://github.com/Tencent/lemon-cleaner",
+   "desc": "腾讯柠檬清理是针对macOS系统专属制定的清理工具。主要功能包括重复文件和相似照片的识别、软件的定制化垃圾扫描、可视化的全盘空间分析、内存释放、浏览器隐私清理以及设备实时状态的监控等。重点聚焦清理功能，对上百款软件提供定制化的清理方案，提供专业的清理建议，帮助用户轻松完成一键式清理。"
+  },
+  {
+   "key": "d3a1a0ecd35a9ff0",
+   "repo": "Azure/Azure-Sentinel",
+   "url": "https://github.com/Azure/Azure-Sentinel",
+   "desc": "Cloud-native SIEM for intelligent security analytics for your entire enterprise."
+  },
+  {
+   "key": "10eea69e6c3c9abd",
+   "repo": "tyiannak/pyAudioAnalysis",
+   "url": "https://github.com/tyiannak/pyAudioAnalysis",
+   "desc": "Python Audio Analysis Library: Feature Extraction, Classification, Segmentation and Applications"
+  },
+  {
+   "key": "af4b854cf6d4085b",
+   "repo": "zerx-lab/FluxDown",
+   "url": "https://github.com/zerx-lab/FluxDown",
+   "desc": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。"
+  },
+  {
+   "key": "7c675a8b7738242f",
+   "repo": "dsherret/ts-morph",
+   "url": "https://github.com/dsherret/ts-morph",
+   "desc": "TypeScript Compiler API wrapper for static analysis and programmatic code changes."
+  },
+  {
+   "key": "6eec4523ebd8b235",
+   "repo": "arp242/goatcounter",
+   "url": "https://github.com/arp242/goatcounter",
+   "desc": "Easy web analytics. No tracking of personal data."
+  },
+  {
+   "key": "eeec981c683eb6f7",
+   "repo": "stdlib-js/stdlib",
+   "url": "https://github.com/stdlib-js/stdlib",
+   "desc": "✨ The fundamental numerical library for JavaScript and TypeScript. ✨                    ⭐️ Star to support our work!"
+  },
+  {
+   "key": "48c85d9616146820",
+   "repo": "youtube/api-samples",
+   "url": "https://github.com/youtube/api-samples",
+   "desc": "Code samples for YouTube APIs, including the YouTube Data API, YouTube Analytics API, and YouTube Live Streaming API. The repo contains language-specific directories that contain the samples."
+  },
+  {
+   "key": "36db38036fa8bdc7",
+   "repo": "alibaba/QLExpress",
+   "url": "https://github.com/alibaba/QLExpress",
+   "desc": "QLExpress is a powerful, lightweight, dynamic language for the Java platform aimed at improving developers’ productivity in different business scenes."
+  },
+  {
+   "key": "7fee61788ac877f7",
+   "repo": "deepseek-ai/chat-demo",
+   "url": "https://github.com/deepseek-ai/chat-demo",
+   "desc": "Chat Demo"
+  },
+  {
+   "key": "59034dbb6962c595",
+   "repo": "qor/qor",
+   "url": "https://github.com/qor/qor",
+   "desc": "QOR is a set of libraries written in Go that abstracts common features needed for business applications, CMSs, and E-commerce systems."
+  },
+  {
+   "key": "7206f14ea91a5700",
+   "repo": "gz-yami/mall4j",
+   "url": "https://github.com/gz-yami/mall4j",
+   "desc": "⭐️⭐️⭐️ 电商商城 小程序电商商城系统 PC商城 H5商城 APP商城 Java商城 O2O商城 跨境商城"
+  },
+  {
+   "key": "c65e89d3b39ace62",
+   "repo": "solidusio/solidus",
+   "url": "https://github.com/solidusio/solidus",
+   "desc": "🛒 Solidus, the open-source eCommerce framework for industry trailblazers."
+  },
+  {
+   "key": "3a95ef17d6872eb5",
+   "repo": "a597873885/webfunny_monitor",
+   "url": "https://github.com/a597873885/webfunny_monitor",
+   "desc": "【免费社区版】【企业版】Webfunny是一款集全链路监控和用户行为分析（埋点）系统于一体的大数据分析系统，我们致力于解决线上的疑难杂症和精细化分析业务数据；监控系统面向技术、埋点系统面向业务，两者配合使用，相得益彰。"
+  },
+  {
+   "key": "d90c163980fd5a86",
+   "repo": "fecshop/yii2_fecshop",
+   "url": "https://github.com/fecshop/yii2_fecshop",
+   "desc": "yii2 ( PHP ) fecmall（fecshop） core code used for ecommerce shop 多语言多货币多入口的开源电商 B2C 商城，支持移动端vue, app, html5，微信小程序微店，微信小程序商城等"
+  },
+  {
+   "key": "050b6c95382648ad",
+   "repo": "woijfwefw/Tai",
+   "url": "https://github.com/woijfwefw/Tai",
+   "desc": "👻 在Windows上统计软件使用时长和网站浏览时长"
+  },
+  {
+   "key": "59dc1d7ae4883d38",
+   "repo": "palxiao/poster-design",
+   "url": "https://github.com/palxiao/poster-design",
+   "desc": "迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various scenarios like generate posters, making design easier!"
+  },
+  {
+   "key": "356178731ecc26fa",
+   "repo": "Nixtla/statsforecast",
+   "url": "https://github.com/Nixtla/statsforecast",
+   "desc": "Lightning ⚡️ fast forecasting with statistical and econometric models."
+  },
+  {
+   "key": "748e7fe43c49b17f",
+   "repo": "effector/effector",
+   "url": "https://github.com/effector/effector",
+   "desc": "Business logic with ease ☄️"
+  },
+  {
+   "key": "b7e6ba22a61cf64c",
+   "repo": "ankane/blazer",
+   "url": "https://github.com/ankane/blazer",
+   "desc": "Business intelligence made simple"
+  },
+  {
+   "key": "919d7b6feae86877",
+   "repo": "Hithink-Tech-Org/Financial-API",
+   "url": "https://github.com/Hithink-Tech-Org/Financial-API",
+   "desc": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock mark"
+  },
+  {
+   "key": "73e4bd0bf7945713",
+   "repo": "aimeos/aimeos-core",
+   "url": "https://github.com/aimeos/aimeos-core",
+   "desc": "Aimeos PHP e-commerce framework for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce"
+  },
+  {
+   "key": "dc174c4c370cd033",
+   "repo": "LifeArchiveProject/WeChatDataAnalysis",
+   "url": "https://github.com/LifeArchiveProject/WeChatDataAnalysis",
+   "desc": "微信 4.x 数据库解密与分析，支持实时更新、聊天记录与朋友圈导出、年度总结。"
+  },
+  {
+   "key": "01937db03a80e1a3",
+   "repo": "tensorflow/probability",
+   "url": "https://github.com/tensorflow/probability",
+   "desc": "Probabilistic reasoning and statistical analysis in TensorFlow"
+  },
+  {
+   "key": "f47de0040d58a071",
+   "repo": "simplcommerce/SimplCommerce",
+   "url": "https://github.com/simplcommerce/SimplCommerce",
+   "desc": "A simple, cross platform, modulith ecommerce system built on .NET"
+  },
+  {
+   "key": "10935af9d0bbb40e",
+   "repo": "adlered/CSDNGreener",
+   "url": "https://github.com/adlered/CSDNGreener",
+   "desc": "《专 业 团 队》🕺🏿 🕺🏿 🕺🏿 🕺🏿 ⚰️🕺🏿 🕺🏿 🕺🏿 🕺🏿 | 专治 CSDN 广告与各种灵魂打击 | 🐵 油猴脚本 | TamperMonkey | Chrome | FireFox | CSDN 页面浮窗广告完全过滤净化 | 国服最强 CSDN 绿化脚本"
+  },
+  {
+   "key": "0544d6107b036b1a",
+   "repo": "AllenDowney/ThinkStats2",
+   "url": "https://github.com/AllenDowney/ThinkStats2",
+   "desc": "Text and supporting code for Think Stats, 2nd Edition"
+  },
+  {
+   "key": "b958482bef738288",
+   "repo": "corda/corda",
+   "url": "https://github.com/corda/corda",
+   "desc": "Corda is an open source blockchain project, designed for business from the start. Only Corda allows you to build interoperable blockchain networks that transact in strict privacy. Corda's smart contra"
+  },
+  {
+   "key": "76e5ad818acfd443",
+   "repo": "omkarcloud/google-maps-scraper",
+   "url": "https://github.com/omkarcloud/google-maps-scraper",
+   "desc": "Google Maps Scraper & Lead Generation Tool. Extract 50+ data points including business emails, phone numbers, and social profiles. Includes enrichment features, API access, and a generous free plan wi"
+  },
+  {
+   "key": "f9504113fe9fdfc9",
+   "repo": "yuka-friends/Windrecorder",
+   "url": "https://github.com/yuka-friends/Windrecorder",
+   "desc": "Windrecorder is a memory search app by records everything on your screen in small size, to let you rewind what you have seen, query through OCR text or image description, and get activity statistics, "
+  },
+  {
+   "key": "bd89c46004625bd0",
+   "repo": "Jon-Becker/prediction-market-analysis",
+   "url": "https://github.com/Jon-Becker/prediction-market-analysis",
+   "desc": "A framework for collecting and analyzing prediction market data, including the largest publicly available dataset of Polymarket and Kalshi market and trade data."
+  },
+  {
+   "key": "58e9d7d1f10bfaa2",
+   "repo": "nvdv/vprof",
+   "url": "https://github.com/nvdv/vprof",
+   "desc": "Visual profiler for Python"
+  },
+  {
+   "key": "fa0f35287a768d77",
+   "repo": "dathere/qsv",
+   "url": "https://github.com/dathere/qsv",
+   "desc": "Blazing-fast, Neuro-symbolic Data-Wrangling toolkit"
+  },
+  {
+   "key": "f9e655f6793259b2",
+   "repo": "swar/nba_api",
+   "url": "https://github.com/swar/nba_api",
+   "desc": "An API Client package to access the APIs for NBA.com"
+  },
+  {
+   "key": "692c5d445cd1d5d7",
+   "repo": "pimcore/pimcore",
+   "url": "https://github.com/pimcore/pimcore",
+   "desc": "Core Framework for the Open Core Data & Experience Management Platform (PIM, MDM, CDP, DAM, DXP/CMS & Digital Commerce)"
+  },
+  {
+   "key": "871532a39ac38081",
+   "repo": "gaboolic/rime-frost",
+   "url": "https://github.com/gaboolic/rime-frost",
+   "desc": "白霜拼音：蒹葭苍苍，白露为霜。白霜拼音使用高质量语料，进行分词，重新统计字频、词频，归一化，打造纯净、词频准确、智能的词库。白霜词库是目前rime方案下最好的开源词库，经评测准确性已经不输于商业输入法。在墨奇输入法内置，欢迎使用。"
+  },
+  {
+   "key": "6c232f9322c2cf1e",
+   "repo": "fasiondog/hikyuu",
+   "url": "https://github.com/fasiondog/hikyuu",
+   "desc": "An open-source, high-performance quantitative trading framework in C++/Python focused on strategy analysis and backtesting Trading model R&D · Ultra-fast engine · Efficient backtesting"
+  },
+  {
+   "key": "b1159601760131b3",
+   "repo": "lunarphp/lunar",
+   "url": "https://github.com/lunarphp/lunar",
+   "desc": "An open-source package that brings the power of modern headless e-commerce functionality to Laravel."
+  },
+  {
+   "key": "a957d4f88c4880ff",
+   "repo": "GuoXiCheng/SKIP",
+   "url": "https://github.com/GuoXiCheng/SKIP",
+   "desc": "自动跳过APP开屏广告"
+  },
+  {
+   "key": "444d0c5d87013955",
+   "repo": "jtablesaw/tablesaw",
+   "url": "https://github.com/jtablesaw/tablesaw",
+   "desc": "Java dataframe and visualization library"
+  },
+  {
+   "key": "f598afef8ad621be",
+   "repo": "arl/statsviz",
+   "url": "https://github.com/arl/statsviz",
+   "desc": "Visualise Go runtime metrics in real time"
+  },
+  {
+   "key": "74d48f6766dfcd2f",
+   "repo": "mne-tools/mne-python",
+   "url": "https://github.com/mne-tools/mne-python",
+   "desc": "MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python"
+  },
+  {
+   "key": "fdbd04c8305e6ec3",
+   "repo": "limbopro/Profiles4limbo",
+   "url": "https://github.com/limbopro/Profiles4limbo",
+   "desc": "毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。"
+  },
+  {
+   "key": "42c18ec0d4a2353a",
+   "repo": "simple-statistics/simple-statistics",
+   "url": "https://github.com/simple-statistics/simple-statistics",
+   "desc": "simple statistics for node & browser javascript"
+  },
+  {
+   "key": "c0e7470a639ae289",
+   "repo": "shopware/shopware",
+   "url": "https://github.com/shopware/shopware",
+   "desc": "Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions"
+  },
+  {
+   "key": "dd7d9fa0b99d5f3c",
+   "repo": "trailblazer/trailblazer",
+   "url": "https://github.com/trailblazer/trailblazer",
+   "desc": "The advanced business logic framework for Ruby."
+  },
+  {
+   "key": "dc4061d1f5dbed5e",
+   "repo": "microweber/microweber",
+   "url": "https://github.com/microweber/microweber",
+   "desc": "Drag and Drop Website Builder and CMS with E-commerce"
+  },
+  {
+   "key": "97df6ef707f0a58f",
+   "repo": "root-project/root",
+   "url": "https://github.com/root-project/root",
+   "desc": "The official repository for ROOT: analyzing, storing and visualizing big data, scientifically"
+  },
+  {
+   "key": "53e2a6f7e52c14a8",
+   "repo": "tradytics/eiten",
+   "url": "https://github.com/tradytics/eiten",
+   "desc": "Statistical and Algorithmic Investing Strategies for Everyone"
+  },
+  {
+   "key": "f333f489e9d6da64",
+   "repo": "awesto/django-shop",
+   "url": "https://github.com/awesto/django-shop",
+   "desc": "A Django based shop system"
+  },
+  {
+   "key": "00059f1851492fc5",
+   "repo": "spatie/laravel-analytics",
+   "url": "https://github.com/spatie/laravel-analytics",
+   "desc": "A Laravel package to retrieve pageviews and other data from Google Analytics"
+  },
+  {
+   "key": "184c37b923810b11",
+   "repo": "hello245m/free-stockdb",
+   "url": "https://github.com/hello245m/free-stockdb",
+   "desc": "面向 A 股日K、分钟K与ETF分钟数据的本地量化引擎，集成增量同步、本地缓存、复权、批量查询、回测与指标计算。"
+  },
+  {
+   "key": "604513dffe21ad35",
+   "repo": "Immortal-Protocols/lastbook",
+   "url": "https://github.com/Immortal-Protocols/lastbook",
+   "desc": "Offline knowledge AI, maps and videos for survival and rebuilding"
+  },
+  {
+   "key": "3ec5547d43e1595a",
+   "repo": "ONLYOFFICE/CommunityServer",
+   "url": "https://github.com/ONLYOFFICE/CommunityServer",
+   "desc": "Free open source office suite with business productivity tools: document and project management, CRM, mail aggregator."
+  },
+  {
+   "key": "b741194c3a1af022",
+   "repo": "shorebirdtech/shorebird",
+   "url": "https://github.com/shorebirdtech/shorebird",
+   "desc": "Code Push for Flutter and other tools for Flutter businesses."
+  },
+  {
+   "key": "733b94cf8a194487",
+   "repo": "montanaflynn/stats",
+   "url": "https://github.com/montanaflynn/stats",
+   "desc": "A well tested and comprehensive Golang statistics library package with no dependencies."
+  },
+  {
+   "key": "4d517ea13bc4d2c0",
+   "repo": "winshining/nginx-http-flv-module",
+   "url": "https://github.com/winshining/nginx-http-flv-module",
+   "desc": "A media streaming server based on nginx-rtmp-module. In addtion to the features nginx-rtmp-module provides, HTTP-FLV, GOP cache, VHosts (one IP for multi domain names) and JSON style statistics are su"
+  },
+  {
+   "key": "d12ddc7c70d94842",
+   "repo": "Gedsh/InviZible",
+   "url": "https://github.com/Gedsh/InviZible",
+   "desc": "Android application for online privacy and security"
+  },
+  {
+   "key": "e28c06265458eeff",
+   "repo": "arkivanov/Decompose",
+   "url": "https://github.com/arkivanov/Decompose",
+   "desc": "Kotlin Multiplatform lifecycle-aware business logic components (aka BLoCs) with routing (navigation) and pluggable UI (Jetpack Compose, SwiftUI, JS React, etc.)"
+  },
+  {
+   "key": "674ee324b0edf57c",
+   "repo": "Paymenter/Paymenter",
+   "url": "https://github.com/Paymenter/Paymenter",
+   "desc": "Free and open-source webshop solution for hostings"
+  },
+  {
+   "key": "c41367da807fb311",
+   "repo": "handsontable/hyperformula",
+   "url": "https://github.com/handsontable/hyperformula",
+   "desc": "HyperFormula is a headless spreadsheet for business web apps. It comes with over 400 formulas, CRUD operations, undo-redo, clipboard support, and sorting."
+  },
+  {
+   "key": "3123c6cc6ff4a1d3",
+   "repo": "LUC4N3X/Levyra-deepsound",
+   "url": "https://github.com/LUC4N3X/Levyra-deepsound",
+   "desc": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, j"
+  },
+  {
+   "key": "e8da3b7546170780",
+   "repo": "vuestorefront/storefront-ui",
+   "url": "https://github.com/vuestorefront/storefront-ui",
+   "desc": "A frontend library for React and Vue that helps developers quickly build fast, accessible, and beautiful storefronts. Made with 💚 by Vue Storefront team and contributors."
+  },
+  {
+   "key": "6c7a967f40ce1716",
+   "repo": "MLNLP-World/Top-AI-Conferences-Paper-with-Code",
+   "url": "https://github.com/MLNLP-World/Top-AI-Conferences-Paper-with-Code",
+   "desc": "MLNLP：本仓库整理人工智能会议（如 ACL、EMNLP、NAACL、COLING、AAAI、IJCAI、ICLR、NeurIPS、ICML 等）中开源代码的论文。"
+  },
+  {
+   "key": "7b64745c1cbc0989",
+   "repo": "shundhammer/qdirstat",
+   "url": "https://github.com/shundhammer/qdirstat",
+   "desc": "QDirStat - Qt-based directory statistics (KDirStat without any KDE - from the original KDirStat author)"
+  },
+  {
+   "key": "07838bd95d30a1f1",
+   "repo": "Ocyss/boss-helper",
+   "url": "https://github.com/Ocyss/boss-helper",
+   "desc": "Boss直聘助手-优化UI去除广告,批量投递简历,高级筛选,GPT自动打招呼,多账号管理..."
+  },
+  {
+   "key": "993c276a5963ba34",
+   "repo": "margelo/react-native-graph",
+   "url": "https://github.com/margelo/react-native-graph",
+   "desc": "📈 Beautiful, high-performance Graphs and Charts for React Native built with Skia"
+  },
+  {
+   "key": "682cc16cb86b85cd",
+   "repo": "pi-hole/web",
+   "url": "https://github.com/pi-hole/web",
+   "desc": "Pi-hole Dashboard for stats and more"
+  },
+  {
+   "key": "882f73f3cb767c6c",
+   "repo": "rbonghi/jetson_stats",
+   "url": "https://github.com/rbonghi/jetson_stats",
+   "desc": "📊 Simple package for monitoring and control your NVIDIA Jetson [Orin, Xavier, Nano, TX] series"
+  },
+  {
+   "key": "66d8a9ea5f146e2a",
+   "repo": "aimeos/aimeos-headless",
+   "url": "https://github.com/aimeos/aimeos-headless",
+   "desc": "Aimeos cloud-native, API-first ecommerce headless distribution based on Laravel for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce"
+  },
+  {
+   "key": "1976654e8af2774b",
+   "repo": "oneclickvirt/ecs",
+   "url": "https://github.com/oneclickvirt/ecs",
+   "desc": "VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchmarking project, built in Go with zero external dependencies.  VPS 融合怪服务器测评项目 · Go 版本 致力于成为"
+  },
+  {
+   "key": "7e5519b6dd9627be",
+   "repo": "CyferShepard/Jellystat",
+   "url": "https://github.com/CyferShepard/Jellystat",
+   "desc": "Jellystat is a free and open source Statistics App for Jellyfin"
+  },
+  {
+   "key": "5e0ea9c9eff0d400",
+   "repo": "Vespa314/chan.py",
+   "url": "https://github.com/Vespa314/chan.py",
+   "desc": "开放式的缠论python实现框架，支持形态学/动力学买卖点分析计算，多级别K线联立，区间套策略，可视化绘图，多种数据接入，策略开发，交易系统对接；"
+  },
+  {
+   "key": "0a29114576990f12",
+   "repo": "xaboy/form-create-designer",
+   "url": "https://github.com/xaboy/form-create-designer",
+   "desc": "好用的Vue低代码可视化 AI 表单设计器，可以通过拖拽的方式快速创建表单，提高开发者对表单的开发效率。支持PC端和移动端，目前在政务系统、OA系统、ERP系统、电商系统、流程管理等系统中已稳定应用。"
+  },
+  {
+   "key": "090497760f935572",
+   "repo": "Ashutosh00710/github-readme-activity-graph",
+   "url": "https://github.com/Ashutosh00710/github-readme-activity-graph",
+   "desc": "A dynamically generated activity graph to show your GitHub activities of last 31 days."
+  },
+  {
+   "key": "d580c2f7e52db2fd",
+   "repo": "humblemuzzu/dumbtv",
+   "url": "https://github.com/humblemuzzu/dumbtv",
+   "desc": "Take the ads, tracking and clutter out of your Fire TV over ADB, no root. Every step can be undone. Comes with its own open-source home screen."
+  },
+  {
+   "key": "c12245c6d1798db2",
+   "repo": "Jakeschincariol/trader-skill",
+   "url": "https://github.com/Jakeschincariol/trader-skill",
+   "desc": "11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without your yes."
+  },
+  {
+   "key": "5cd5c3c4827fc81a",
+   "repo": "zhaoolee/ins",
+   "url": "https://github.com/zhaoolee/ins",
+   "desc": "🍭互联网从业者的灵感数据库，无广告，Github Actions自动检测网站访问速度"
+  },
+  {
+   "key": "a0dabe6474b7a399",
+   "repo": "kitsumed/ShizuCallRecorder",
+   "url": "https://github.com/kitsumed/ShizuCallRecorder",
+   "desc": "ShizuCallRecorder empowers ADB through Shizuku to record phone calls on non-rooted device! Free, no ads or telemetry."
+  },
+  {
+   "key": "e2ef57a20999aca5",
+   "repo": "mop-tracker/mop",
+   "url": "https://github.com/mop-tracker/mop",
+   "desc": "Stock market tracker for hackers."
+  },
+  {
+   "key": "80364c2cb79b15ed",
+   "repo": "NeoFreeBird/app",
+   "url": "https://github.com/NeoFreeBird/app",
+   "desc": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications."
+  },
+  {
+   "key": "a35792df75524723",
+   "repo": "yuanzl77/IPTV",
+   "url": "https://github.com/yuanzl77/IPTV",
+   "desc": "每天自动更新IPTV直播源，支持IPV4/IPV6双栈访问！自定义频道，高质量直播源，❌不含有广告。Automatically update IPTV live streaming sources every day, supporting IPV4/IPV6 dual stack access! Custom channels, high-quality live streaming sourc"
+  },
+  {
+   "key": "061c4ed7371317d5",
+   "repo": "oficcejo/aiagents-stock",
+   "url": "https://github.com/oficcejo/aiagents-stock",
+   "desc": "复合多AI智能体股票团队分析盯盘系统，基于多个ai智能体，模拟证券分析师团队分析过程，提供全方位的股票投资分析和决策建议，新增游资龙虎榜跟踪分析、板块预警轮动分析，支持批量多线程分析，支持实时监测关键点位，发送警报信息，预留miniqmt接口，支持量化交易，真正做到了ai帮你来炒股，适合大陆A股。下方测试网站请填入deepseek临时key，测试完请删除，否则有泄露风险。注：测试云服务访问过多，数"
+  },
+  {
+   "key": "bbf7a964f1069a02",
+   "repo": "kejichangqing/QingMusic",
+   "url": "https://github.com/kejichangqing/QingMusic",
+   "desc": "青听音乐-一款免费无广告的本地音乐播放器。"
+  },
+  {
+   "key": "50f5f80703950297",
+   "repo": "prometheus-community/elasticsearch_exporter",
+   "url": "https://github.com/prometheus-community/elasticsearch_exporter",
+   "desc": "Elasticsearch stats exporter for Prometheus"
+  },
+  {
+   "key": "8ea2c08fdefe31a2",
+   "repo": "oxylabs/how-to-scrape-amazon-prices",
+   "url": "https://github.com/oxylabs/how-to-scrape-amazon-prices",
+   "desc": "A code for extracting best-selling items, search results, and currently available deals from Amazon using Python and Oxylabs E-Commerce Scraper API."
+  },
+  {
+   "key": "dab261914be0501a",
+   "repo": "Jasonzhu1207/ZenConverter",
+   "url": "https://github.com/Jasonzhu1207/ZenConverter",
+   "desc": "Local Android file converter built with Kotlin and Jetpack Compose. Convert files on device, with no ads, accounts, or upload-based fallback."
+  },
+  {
+   "key": "0f809185963ca43c",
+   "repo": "jsdecena/laracom",
+   "url": "https://github.com/jsdecena/laracom",
+   "desc": "Laravel FREE E-Commerce Software"
+  },
+  {
+   "key": "2306ced560b437be",
+   "repo": "chengzuopeng/stock-sdk",
+   "url": "https://github.com/chengzuopeng/stock-sdk",
+   "desc": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。"
+  },
+  {
+   "key": "407daf5660d679fd",
+   "repo": "zhangxiangliang/stock-api",
+   "url": "https://github.com/zhangxiangliang/stock-api",
+   "desc": "查询 A 股、美股、港股与场内基金行情，并通过 Node.js、浏览器、CLI 或 MCP 快速接入。"
+  },
+  {
+   "key": "a68e86b31f9b69e5",
+   "repo": "hectorm/hblock",
+   "url": "https://github.com/hectorm/hblock",
+   "desc": "Improve your security and privacy by blocking ads, tracking and malware domains."
+  },
+  {
+   "key": "1102891306acb212",
+   "repo": "surjithctly/astroship",
+   "url": "https://github.com/surjithctly/astroship",
+   "desc": "Astroship is a starter template for startups, marketing websites, landing pages & blog. Built with Astro & TailwindCSS"
+  },
+  {
+   "key": "faf9aa5a69160c8e",
+   "repo": "beikeshop/beikeshop",
+   "url": "https://github.com/beikeshop/beikeshop",
+   "desc": "Free and Open-Source, Easy-to-Use Laravel eCommerce Platform,It supports multiple languages and currencies, Integrates AI agents and MCP.The platform features customizable visual design and a rich plu"
+  },
+  {
+   "key": "b8640d9fb995f75a",
+   "repo": "wiedehopf/tar1090",
+   "url": "https://github.com/wiedehopf/tar1090",
+   "desc": "Provides an improved webinterface for use with ADS-B decoders readsb / dump1090-fa"
+  },
+  {
+   "key": "1f0f475555e37d43",
+   "repo": "8680/GOODBYEADS",
+   "url": "https://github.com/8680/GOODBYEADS",
+   "desc": "适用于AdGuard、Quantumult X、SmartDNS的去广告规则，合并优质上游规则并去重整理排列。"
+  },
+  {
+   "key": "a30039dcfc80a985",
+   "repo": "sganggs/Stronghold-Protocol",
+   "url": "https://github.com/sganggs/Stronghold-Protocol",
+   "desc": "明日方舟「卫戍协议：盟约」非官方同人复刻：浏览器自走棋塔防，单人或 1–4 人联机合作（非商业）"
+  },
+  {
+   "key": "90992eea16185ed7",
+   "repo": "BroadleafCommerce/BroadleafCommerce",
+   "url": "https://github.com/BroadleafCommerce/BroadleafCommerce",
+   "desc": "Broadleaf Commerce CE - an eCommerce framework based on Java and Spring"
+  },
+  {
+   "key": "6798dab26989856e",
+   "repo": "mercurjs/mercur",
+   "url": "https://github.com/mercurjs/mercur",
+   "desc": "The complete open source platform to run your entire marketplace. Storefront, vendor panel, admin console, and integrations in one enterprise-grade platform you own."
+  },
+  {
+   "key": "60f0ea4c9e1341c9",
+   "repo": "abc123info/BlueTeamTools",
+   "url": "https://github.com/abc123info/BlueTeamTools",
+   "desc": "蓝队分析研判工具箱，功能包括内存马反编译分析、各种代码格式化、网空资产测绘功能、溯源辅助、解密冰蝎流量、解密哥斯拉流量、解密Shiro/CAS/Log4j2的攻击payload、IP/端口连接分析、各种编码/解码功能、蓝队分析常用网址、java反序列化数据包分析、Java类名搜索、Fofa搜索、Hunter搜索等。"
+  },
+  {
+   "key": "b7caa8fc9a3fe04b",
+   "repo": "FossifyOrg/File-Manager",
+   "url": "https://github.com/FossifyOrg/File-Manager",
+   "desc": "Easy app for managing your files without ads, respecting your privacy & security"
+  },
+  {
+   "key": "b1232959a27fbfc3",
+   "repo": "joyce677/TrendRadar",
+   "url": "https://github.com/joyce677/TrendRadar",
+   "desc": "一键监控今日头条、百度热搜、微博、抖音、知乎、B站等35个平台，智能关键词筛选，自动生成热点分析报告。支持企业微信、飞书、钉钉、Telegram推送，30秒网页部署，1分钟手机通知，无需编程基础。还有文字和图片版api可调用"
+  },
+  {
+   "key": "552ff6ae6467d869",
+   "repo": "mumuy/browser",
+   "url": "https://github.com/mumuy/browser",
+   "desc": "浏览器检测 - Useragent分析/浏览器识别/浏览器判断/用户代理信息/浏览器指纹/Useragent analysis tool/Browser detection"
+  },
+  {
+   "key": "5b17c8d1ab1623dd",
+   "repo": "fudiwei/DotNetCore.SKIT.FlurlHttpClient.Wechat",
+   "url": "https://github.com/fudiwei/DotNetCore.SKIT.FlurlHttpClient.Wechat",
+   "desc": "可能是全网最完整的 C# 版微信 SDK，封装全部已知的微信 OpenAPI，包含微信公众平台（订阅号+服务号+小程序+小游戏+小商店+视频号）、微信开放平台、微信商户平台（微信支付+微企付）、企业微信、微信广告平台、微信智能对话开放平台等模块，可跨平台。持续随官方更新，欢迎 Star/Fork/PR。QQ 交流群 875580418【满】、930461548【满】、611974621。"
+  },
+  {
+   "key": "b98e469cbfe3bf61",
+   "repo": "tradytics/surpriver",
+   "url": "https://github.com/tradytics/surpriver",
+   "desc": "Find big moving stocks before they move using machine learning and anomaly detection"
+  },
+  {
+   "key": "23d95517b0c18b84",
+   "repo": "tanrax/maza-ad-blocking",
+   "url": "https://github.com/tanrax/maza-ad-blocking",
+   "desc": "Simple, native and efficient local ad blocker. Only Bash."
+  },
+  {
+   "key": "379c918baecc816f",
+   "repo": "ever-co/ever-demand",
+   "url": "https://github.com/ever-co/ever-demand",
+   "desc": "Ever® Demand™ - Open Commerce Platform - https://everdemand.co"
+  },
+  {
+   "key": "f11009ded9fc4592",
+   "repo": "Automattic/jetpack",
+   "url": "https://github.com/Automattic/jetpack",
+   "desc": "Security, performance, marketing, and design tools — Jetpack is made by WordPress experts to make WP sites safer and faster, and help you grow your traffic."
+  },
+  {
+   "key": "096b4464db207dd8",
+   "repo": "woniuniuniu/dsh-media-desk",
+   "url": "https://github.com/woniuniuniu/dsh-media-desk",
+   "desc": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜"
+  },
+  {
+   "key": "ce8c6d12b0d02703",
+   "repo": "itswadesh/svelte-commerce",
+   "url": "https://github.com/itswadesh/svelte-commerce",
+   "desc": "Open-source headless SvelteKit storefront for 26 commerce backends — Medusa, Shopify, Saleor, Vendure, WooCommerce, Litekart and more — plus GoCommerce via an early connector."
+  },
+  {
+   "key": "42d19147a538c589",
+   "repo": "fushengqian/fuint",
+   "url": "https://github.com/fushengqian/fuint",
+   "desc": "fuint会员营销系统是基于Java开发，集线上商城、线下门店收银管理与会员营销的系统，整合 POS 收银、二级分销、线上积分商城、会员营销能力，支持小程序H5商城。具有会员分享奖励、优惠券、预存卡、实体卡、次卡、储值卡、电子券、会员积分、会员等级、员工提成、分销裂变等完整营销工具。系统采用SpringBoot3、Vue3、Uniapp主流技术栈，支持微信小程序、H5端、后台管理端。适用生鲜、零售"
+  },
+  {
+   "key": "e1664e79048d922f",
+   "repo": "adsbypasser/adsbypasser",
+   "url": "https://github.com/adsbypasser/adsbypasser",
+   "desc": "Bypass ad counter if possible."
+  },
+  {
+   "key": "e31fe4e08d7f881a",
+   "repo": "apache/plc4x",
+   "url": "https://github.com/apache/plc4x",
+   "desc": "PLC4X The Industrial IoT adapter"
+  },
+  {
+   "key": "8b55ad7304cddd9c",
+   "repo": "chillzhuang/blade-tool",
+   "url": "https://github.com/chillzhuang/blade-tool",
+   "desc": "SpringBlade 5.0 架构核心工具包，SpringBlade 是一个由商业级项目升级优化而来的微服务架构，采用Spring Boot 4 、Spring Cloud 2025 等核心技术构建，完全遵循阿里巴巴编码规范。提供基于React和Vue的两个前端框架用于快速搭建企业级的SaaS多租户微服务平台。  官网：https://bladex.cn"
+  },
+  {
+   "key": "0afd96f105c7381b",
+   "repo": "elvisun/newsjack",
+   "url": "https://github.com/elvisun/newsjack",
+   "desc": "The open-source skills that turn your agent into a full PR team."
+  },
+  {
+   "key": "60217b3ed5423be1",
+   "repo": "smartstore/Smartstore",
+   "url": "https://github.com/smartstore/Smartstore",
+   "desc": "A modular, scalable and ultra-fast open-source all-in-one eCommerce platform built on ASP.NET Core 10"
+  },
+  {
+   "key": "aec1c773e9c8b69a",
+   "repo": "stefanzweifel/laravel-stats",
+   "url": "https://github.com/stefanzweifel/laravel-stats",
+   "desc": "📈 Get insights about your Laravel or Lumen Project"
+  },
+  {
+   "key": "73fd8df0fb512641",
+   "repo": "khscience/OSkhQuant",
+   "url": "https://github.com/khscience/OSkhQuant",
+   "desc": "看海量化回测平台 khQuant 开源版 V2.2：免费开源的 A 股量化回测桌面软件。不用开户、不用装 QMT，BaoStock / Tushare 下载数据到本地 DuckDB，Python 写策略，一键出回测报告。"
+  },
+  {
+   "key": "89fcefeddac74643",
+   "repo": "sorenlouv/fb-sleep-stats",
+   "url": "https://github.com/sorenlouv/fb-sleep-stats",
+   "desc": "Use Facebook to track your friends’ sleeping habits"
+  },
+  {
+   "key": "70e3787a2b6b1ae6",
+   "repo": "C0nw0nk/Nginx-Lua-Anti-DDoS",
+   "url": "https://github.com/C0nw0nk/Nginx-Lua-Anti-DDoS",
+   "desc": "A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle inspired by Cloudflare I am under attack mode an Anti-DDoS authentication page protect your"
+  },
+  {
+   "key": "050848799af470fd",
+   "repo": "FossifyOrg/Messages",
+   "url": "https://github.com/FossifyOrg/Messages",
+   "desc": "An easy and quick way of managing SMS and MMS messages without ads."
+  },
+  {
+   "key": "0ea01c8724b860fa",
+   "repo": "sysgears/apollo-universal-starter-kit",
+   "url": "https://github.com/sysgears/apollo-universal-starter-kit",
+   "desc": "Apollo Universal Starter Kit is a SEO-friendly, fully-configured, modular starter application that helps developers to streamline web, server, and mobile development with cutting-edge technologies and"
+  },
+  {
+   "key": "823f322c66c928f8",
+   "repo": "saleor/storefront",
+   "url": "https://github.com/saleor/storefront",
+   "desc": "Saleor Storefront built using React, Next.js with App Router, TypeScript, GraphQL, and Tailwind CSS."
+  },
+  {
+   "key": "9dea89024d95bdaa",
+   "repo": "meta/facebook-python-business-sdk",
+   "url": "https://github.com/meta/facebook-python-business-sdk",
+   "desc": "Python SDK for Meta Marketing APIs"
+  },
+  {
+   "key": "dd17462c7c78cd80",
+   "repo": "feichanggege/ecommerce-visual-copywriting-skill",
+   "url": "https://github.com/feichanggege/ecommerce-visual-copywriting-skill",
+   "desc": "电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, "
+  },
+  {
+   "key": "b644c46490c22c87",
+   "repo": "prebid/Prebid.js",
+   "url": "https://github.com/prebid/Prebid.js",
+   "desc": "Setup and manage header bidding advertising partners without writing code or confusing line items. Prebid.js is open source and free."
+  },
+  {
+   "key": "fc42f119782e8a30",
+   "repo": "likeadmin-likeshop/likeshop",
+   "url": "https://github.com/likeadmin-likeshop/likeshop",
+   "desc": "🔥🔥🔥 likeshop开源免费商用电商系统，PC商城、H5商城、小程序商城、安卓APP商城、苹果APP商城，免费商用。场景：B2C商城，新零售商城，社交电商商城，分销系统商城，分销电商商城，小程序商城，商城源码，商城系统，单商户，多商户，电商系统，直播，uniapp，uni-app，B2B2C，B2B，O2O，ERP，Wechat，交易系统，内容系统，雷达，crm"
+  },
+  {
+   "key": "42541bdf1520c77c",
+   "repo": "nexscope-ai/eCommerce-Skills",
+   "url": "https://github.com/nexscope-ai/eCommerce-Skills",
+   "desc": "E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platfo"
+  },
+  {
+   "key": "dbc47761ffff37a7",
+   "repo": "vesaaa/vstv",
+   "url": "https://github.com/vesaaa/vstv",
+   "desc": "VsTV 让你在 智能电视、电视盒子、平板或手机 上收看直播频道，支持国产及常见品牌电视 / 盒子（如 TCL、海信、酷开、华为智慧屏、荣耀、小米电视等）"
+  },
+  {
+   "key": "823826e9baf6afdf",
+   "repo": "aimeos/aimeos-symfony",
+   "url": "https://github.com/aimeos/aimeos-symfony",
+   "desc": "Symfony e-commerce bundle for professional, ultra fast online shops, complex B2B applications and #gigacommerce"
+  },
+  {
+   "key": "81eace9bd479735d",
+   "repo": "jealous/stockstats",
+   "url": "https://github.com/jealous/stockstats",
+   "desc": "Supply a wrapper ``StockDataFrame`` based on the ``pandas.DataFrame`` with inline stock statistics/indicators support."
+  },
+  {
+   "key": "f9a38d6b283f843d",
+   "repo": "facebookexperimental/Robyn",
+   "url": "https://github.com/facebookexperimental/Robyn",
+   "desc": "Robyn is an experimental, AI/ML-powered and open sourced Marketing Mix Modeling (MMM) package from Meta Marketing Science. Our mission is to democratise modeling knowledge, inspire the industry throug"
+  },
+  {
+   "key": "6f5fa1bfe10133f5",
+   "repo": "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
+   "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
+   "desc": "AI 跨境电商运营智能体工具箱 · 把运营 SOP 拆成 7 个可复用的 AI Agent 工作流，含 Prompt、模板与真实案例"
+  },
+  {
+   "key": "9ca088954f757cd8",
+   "repo": "liquidmetal-dev/flintlock",
+   "url": "https://github.com/liquidmetal-dev/flintlock",
+   "desc": "Lock, Stock, and Two Smoking MicroVMs. Create and manage the lifecycle of MicroVMs backed by containerd."
+  },
+  {
+   "key": "675745534ca042a1",
+   "repo": "debugtheworldbot/keyStats",
+   "url": "https://github.com/debugtheworldbot/keyStats",
+   "desc": "Keyboard & Mouse Stats for macOS/Windows"
+  },
+  {
+   "key": "7c16535d2c67e121",
+   "repo": "sethblack/python-seo-analyzer",
+   "url": "https://github.com/sethblack/python-seo-analyzer",
+   "desc": "An SEO tool that analyzes the structure of a site, crawls the site, count words in the body of the site and warns of any technical SEO issues."
+  },
+  {
+   "key": "cb4bf80fe28c3e0a",
+   "repo": "aeon-toolkit/aeon",
+   "url": "https://github.com/aeon-toolkit/aeon",
+   "desc": "A toolkit for time series  machine learning and deep learning"
+  },
+  {
+   "key": "1c8643886cfcf884",
+   "repo": "harlan-zw/nuxt-seo",
+   "url": "https://github.com/harlan-zw/nuxt-seo",
+   "desc": "Fully equipped Technical SEO & AEO for busy Nuxters."
+  },
+  {
+   "key": "8d6f5e8aac0b5e40",
+   "repo": "zhaoolee/garss",
+   "url": "https://github.com/zhaoolee/garss",
+   "desc": "Github Actions采集RSS, 打造无广告内容优质的头版头条超赞宝藏页"
+  },
+  {
+   "key": "83afc90c35ca918e",
+   "repo": "jianweie/CoreShop",
+   "url": "https://github.com/jianweie/CoreShop",
+   "desc": "基于 Asp.Net Core 9.0、Uni-App开发，支持可视化布局的小程序商城系统，前后端分离，支持分布式部署，跨平台运行，拥有分销、代理、团购、拼团、秒杀、直播、优惠券、自定义表单等众多营销功能，拥有完整SKU、下单、售后、物流流程。支持一套代码编译发布微信小程序版、H5版、Android版、iOS版、支付宝小程序版、字节跳动小程序版、QQ小程序版等共10个平台。"
+  },
+  {
+   "key": "61a002cb77fe1818",
+   "repo": "kirilkirkov/Ecommerce-CodeIgniter-Bootstrap",
+   "url": "https://github.com/kirilkirkov/Ecommerce-CodeIgniter-Bootstrap",
+   "desc": "Responsive, Multi-Vendor, MultiLanguage Online Store Platform (shopping cart solution)"
+  },
+  {
+   "key": "0cf263cd23ee60c1",
+   "repo": "Auriti-Labs/geo-optimizer-skill",
+   "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
+   "desc": "Open-source GEO engine by Auriti Labs, behind GeoReady (geoready.dev): audits how ready a site is for AI answer engines (crawler access, structured data, content, discovery) and samples citations. CLI"
+  },
+  {
+   "key": "3ba2297631ab4dcf",
+   "repo": "pipeboard-co/meta-ads-mcp",
+   "url": "https://github.com/pipeboard-co/meta-ads-mcp",
+   "desc": "Meta Ads (Facebook/Instagram) MCP server for Claude, ChatGPT, Perplexity & Cursor — the Meta node of Pipeboard’s 5-platform family (+ Google, TikTok, Snap, Reddit). Hosted remote MCP, badged Meta Busi"
+  },
+  {
+   "key": "0da20df09a9eeb17",
+   "repo": "dansugc/reverse-engineer-marketing",
+   "url": "https://github.com/dansugc/reverse-engineer-marketing",
+   "desc": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Cod"
+  },
+  {
+   "key": "f0b2c5115bbceff7",
+   "repo": "oxylabs/how-to-scrape-google-finance",
+   "url": "https://github.com/oxylabs/how-to-scrape-google-finance",
+   "desc": "Use Web Scraper API to extract data from Google Finance, including stock titles, pricing, and price changes in percentages."
+  },
+  {
+   "key": "f6e6ae61509fedd2",
+   "repo": "onvoyage-ai/gtm-engineer-skills",
+   "url": "https://github.com/onvoyage-ai/gtm-engineer-skills",
+   "desc": "Claude Code skill for improving website AEO (AI Engine Optimization) and GEO (Generative Engine Optimization) scores — 16 foundational checks, 6 intelligence dimensions, framework-specific fixes"
+  },
+  {
+   "key": "2d069e80a8f01992",
+   "repo": "emexlab/Nyxian",
+   "url": "https://github.com/emexlab/Nyxian",
+   "desc": "IDE to develop native code iOS apps and utilities on stock iOS it self just via a certificate and a custom micro kernel for those apps."
+  },
+  {
+   "key": "416277c2c43841a9",
+   "repo": "neodevpro/neodevhost",
+   "url": "https://github.com/neodevpro/neodevhost",
+   "desc": "The Powerful Friendly Uptodate AD Blocking Hosts  最新强大而友善的去广告"
+  },
+  {
+   "key": "da55ffdec2bd8aca",
+   "repo": "getmoneynote/moneynote",
+   "url": "https://github.com/getmoneynote/moneynote",
+   "desc": "Personal Finance Tracker"
+  },
+  {
+   "key": "83532da0aa8d2330",
+   "repo": "liangdabiao/amazon-sorftime-research-MCP-skill",
+   "url": "https://github.com/liangdabiao/amazon-sorftime-research-MCP-skill",
+   "desc": "亚马逊选品 之 Listing全维度穿透分析报告  加上 全品类分析 ，关键词分析，差评分析 ，市场调研 等等。codex/claude code agent skill, amazon sorftime  MCP/西柚mcp/sif mcp/卖家精灵sellersprite 智能体skill.   亚马逊跨境电商skill工具集。"
+  },
+  {
+   "key": "91bf366523e4f351",
+   "repo": "ChatbotXIO/ChatbotX",
+   "url": "https://github.com/ChatbotXIO/ChatbotX",
+   "desc": "Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Telegram, Zalo, Email, API, and Webchat 🤖"
+  },
+  {
+   "key": "9f618d92c3134029",
+   "repo": "Helldez/BigMoeOnEdge",
+   "url": "https://github.com/Helldez/BigMoeOnEdge",
+   "desc": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behin"
+  },
+  {
+   "key": "bd6a25d53088a9e5",
+   "repo": "aimeos/aimeos-typo3-dist",
+   "url": "https://github.com/aimeos/aimeos-typo3-dist",
+   "desc": "TYPO3 e-commerce distribution for high performance web shops"
+  },
+  {
+   "key": "c01116e2f3a9bbed",
+   "repo": "pymc-labs/pymc-marketing",
+   "url": "https://github.com/pymc-labs/pymc-marketing",
+   "desc": "Bayesian marketing toolbox in PyMC. Media Mix (MMM), customer lifetime value (CLV), buy-till-you-die (BTYD) models and more."
+  },
+  {
+   "key": "d30aaf9d6ec9a40d",
+   "repo": "VirtoCommerce/vc-platform",
+   "url": "https://github.com/VirtoCommerce/vc-platform",
+   "desc": "Virto's Commerce Innovation Platform. Source-available, modular .NET commerce backend built on Virto Atomic Architecture™."
+  },
+  {
+   "key": "c99b9b7eb0aca811",
+   "repo": "ravikiranvm/aws-finops-dashboard",
+   "url": "https://github.com/ravikiranvm/aws-finops-dashboard",
+   "desc": "A terminal-based AWS cost and resource dashboard built with Python and the Rich library. It provides an overview of AWS spend by account, service-level breakdowns, budget tracking, and EC2 instance su"
+  },
+  {
+   "key": "d6ab502b34270689",
+   "repo": "shopperlabs/shopper",
+   "url": "https://github.com/shopperlabs/shopper",
+   "desc": "Headless e-commerce administration built with Laravel to create and manage online store."
+  },
+  {
+   "key": "1011ef38b3b33f99",
+   "repo": "borghei/Claude-Skills",
+   "url": "https://github.com/borghei/Claude-Skills",
+   "desc": "411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Install"
+  },
+  {
+   "key": "ed088319b36cc261",
+   "repo": "facioquo/stock-indicators-dotnet",
+   "url": "https://github.com/facioquo/stock-indicators-dotnet",
+   "desc": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical indicators and trading insights. You'll nee"
+  },
+  {
+   "key": "d539ac714cfbea85",
+   "repo": "loganmarchione/homelab-svg-assets",
+   "url": "https://github.com/loganmarchione/homelab-svg-assets",
+   "desc": "Full-color SVG icons of homelab-related software, products, and brands"
+  },
+  {
+   "key": "5c4985183d8ab45a",
+   "repo": "nmrugg/stockfish.js",
+   "url": "https://github.com/nmrugg/stockfish.js",
+   "desc": "The Stockfish chess engine for web browsers"
+  },
+  {
+   "key": "7f2209e60ed722f1",
+   "repo": "KwaiMmu/KwaiMind",
+   "url": "https://github.com/KwaiMmu/KwaiMind",
+   "desc": "KwaiMind, an image editing model for general-purpose and e-commerce editing."
+  },
+  {
+   "key": "2e38c581392da4dd",
+   "repo": "Artemis-RGB/Artemis",
+   "url": "https://github.com/Artemis-RGB/Artemis",
+   "desc": "Provides advanced unified lighting across many different brands RGB peripherals"
+  },
+  {
+   "key": "46cb3815d490806f",
+   "repo": "sbwml/halflife-list",
+   "url": "https://github.com/sbwml/halflife-list",
+   "desc": "ABP/ublock 广告过滤规则（每周一早上 8 点更新）"
+  },
+  {
+   "key": "138244d3869c339d",
+   "repo": "mars-tw/anti-gambling-trader-tw",
+   "url": "https://github.com/mars-tw/anti-gambling-trader-tw",
+   "desc": "免費開源的投資反詐、交易統計與自動化交易程式工具：預設 PaperBroker，提供 14 種券商／交易所選項；交易紀錄分析在本機執行。"
+  },
+  {
+   "key": "b07da9b84764f2b7",
+   "repo": "chr233/PureNGA",
+   "url": "https://github.com/chr233/PureNGA",
+   "desc": "NGA 去广告Xposed模块 支持 Lspatch"
+  },
+  {
+   "key": "442ecb7cec13a064",
+   "repo": "okou-ai/okou",
+   "url": "https://github.com/okou-ai/okou",
+   "desc": "Okou connects to the tools your team already uses and does the work — across marketing, sales, engineering, and operations, under your control."
+  },
+  {
+   "key": "a5725dbf2527525c",
+   "repo": "warmbly/warmbly",
+   "url": "https://github.com/warmbly/warmbly",
+   "desc": "The largest open-source B2B cold outreach and email warmup service."
+  },
+  {
+   "key": "d5232b9b2ea8495e",
+   "repo": "Yaozhil/mpv-Yaozhi",
+   "url": "https://github.com/Yaozhil/mpv-Yaozhi",
+   "desc": "mpv-Yaozhi 自制整合包 -重构mpv播放内核 - 自制 UI 优化、可视化配置脚本、弹幕、中文 stats"
+  },
+  {
+   "key": "906ffe9b1bc3a7b1",
+   "repo": "aimeos/ai-admin-jqadm",
+   "url": "https://github.com/aimeos/ai-admin-jqadm",
+   "desc": "Aimeos e-commerce Vue.js+Bootstrap based admin interface"
+  }
+ ]
 }

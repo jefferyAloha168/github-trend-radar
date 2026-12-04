@@ -133,8 +133,6 @@ MIN_ESTABLISHED_STARS = 1000  # 條件 3：累積星數門檻
 MAINTAINED_DAYS_FAST = 30  # 條件 2：爆紅專案需近一個月內有維護
 MAINTAINED_DAYS_ESTABLISHED = 90  # 千星專案放寬：近三個月內有維護即可
 MAX_FAST = 80              # 「本週爆紅」最多顯示筆數
-MAX_ESTABLISHED = 250      # 「千星專案」顯示筆數目標（軟上限，關鍵字保底可略超）
-ESTABLISHED_KW_FLOOR = 15  # 千星清單中每個關鍵字至少保留的名額
 ATOM_BACKFILL_CAP = 40     # 用 commits.atom 補查維護日期的上限（避免跑太久）
 
 BASE = Path(__file__).resolve().parent
@@ -147,6 +145,8 @@ SITE_HTML = BASE.parent / "index.html"
 # 原始資料與累積快取保存在同一個 GitHub 專案。
 HISTORY_DIR = BASE / "history"
 HISTORY_FILE = HISTORY_DIR / "star_history.json"
+LEGENDS_FILE = HISTORY_DIR / "legends.json"
+MIN_LEGEND_STARS = 15000
 PLAIN_FILE = HISTORY_DIR / "plain_zh.json"        # 白話化中譯覆寫（每週 Codex 排程工作維護）
 PENDING_PLAIN = SHARE_DIR / "pending_plain.json"  # 待白話化清單（給週報工作讀取）
 USAGE_FILE = HISTORY_DIR / "usage_zh.json"        # README 導讀覆寫：具體安裝／使用方式（每週 Codex 排程工作維護）
@@ -303,7 +303,7 @@ def search_repos(query: str) -> list[dict]:
 
 
 def run_searches() -> tuple[dict[str, dict], int, int]:
-    """對每個關鍵字跑兩種搜尋：千星維護中 / 近期新竄起。回傳 (結果, 成功數, 失敗數)。"""
+    """對每個關鍵字搜尋：千星維護中 / 萬五星發現 / 近期新竄起。回傳 (結果, 成功數, 失敗數)。"""
     pool: dict[str, dict] = {}
     est_cut = EST_CUT.date().isoformat()
     ok = fail = 0
@@ -314,7 +314,8 @@ def run_searches() -> tuple[dict[str, dict], int, int]:
         for alias in SEARCH_ALIASES.get(kw, [kw]):
             t = quote_kw(alias)
             jobs.append((kw, f"{t} in:name,description,topics archived:false "
-                             f"stars:>={MIN_ESTABLISHED_STARS} pushed:>={est_cut}", "千星"))
+                             f"stars:{MIN_ESTABLISHED_STARS}..14999 pushed:>={est_cut}", "千星"))
+            jobs.append((kw, f"{t} in:name,description,topics stars:>=15000", "萬五星發現"))
             jobs.append((kw, f"{t} in:name,description,topics archived:false "
                              f"stars:>=100 created:>={CREATED_CUT.isoformat()}", "新竄起"))
 
@@ -441,6 +442,34 @@ def load_history() -> dict:
         except (ValueError, OSError) as e:
             raise RuntimeError("歷史快照損壞，停止更新以保留資料") from e
     return {}
+
+
+def load_legends() -> dict:
+    if LEGENDS_FILE.exists():
+        try:
+            records = json.loads(LEGENDS_FILE.read_text(encoding="utf-8"))
+            if not isinstance(records, dict) or any(not isinstance(v, dict) or v.get("full_name") != k for k, v in records.items()):
+                raise ValueError("invalid archive")
+            return records
+        except (ValueError, OSError) as e:
+            raise RuntimeError("永久榜資料損壞，停止更新") from e
+    # 首次升級保留已公開且達標的項目。
+    if DATA_JS.exists():
+        data = json.loads(DATA_JS.read_text().split("=", 1)[1].strip().rstrip(";"))
+        return {r["full_name"]: {**r, "section": "legends", "qualified_at": data["meta"]["generated_at"],
+                "checked_at": data["meta"]["generated_at"], "gain": None, "gain_days": None, "gain_source": None} for r in data["repos"] if r["stars"] >= MIN_LEGEND_STARS}
+    return {}
+
+
+def retain_legend(archive: dict, item: dict) -> bool:
+    name = item["full_name"]
+    if item["stars"] < MIN_LEGEND_STARS and name not in archive:
+        return False
+    first = archive.get(name, {}).get("qualified_at", NOW.isoformat(timespec="seconds"))
+    archive[name] = {**item, "section": "legends", "qualified_at": first,
+                     "checked_at": NOW.isoformat(timespec="seconds"),
+                     "gain": None, "gain_days": None, "gain_source": None}
+    return True
 
 
 def baseline_from_history(hist: dict, full: str) -> tuple[int, int] | None:
@@ -572,7 +601,7 @@ def translate_descriptions(repos: list[dict]) -> None:
     SHARE_DIR.mkdir(exist_ok=True)
     PENDING_PLAIN.write_text(json.dumps(
         {"generated_at": NOW.isoformat(timespec="seconds"),
-         "items": pending[:400]}, ensure_ascii=False, indent=1),
+         "items": list({item["key"]: item for item in pending}.values())[:400]}, ensure_ascii=False, indent=1),
         encoding="utf-8")
     log(f"中文翻譯：新譯 {new_cnt} 筆、快取命中 {hit_cnt} 筆、"
         f"白話化 {plain_cnt} 筆、待白話化 {len(pending)} 筆")
@@ -629,7 +658,7 @@ def apply_usage_overrides(repos: list[dict]) -> None:
     SHARE_DIR.mkdir(exist_ok=True)
     PENDING_USAGE.write_text(json.dumps(
         {"generated_at": NOW.isoformat(timespec="seconds"),
-         "items": pending[:200]}, ensure_ascii=False, indent=1),
+         "items": list({item["key"]: item for item in pending}.values())[:200]}, ensure_ascii=False, indent=1),
         encoding="utf-8")
     log(f"README 導讀：套用 {applied} 筆、待補寫 {len(pending)} 筆")
 
@@ -670,7 +699,7 @@ def apply_plain_and_republish() -> None:
     SHARE_DIR.mkdir(exist_ok=True)
     PENDING_PLAIN.write_text(json.dumps(
         {"generated_at": NOW.isoformat(timespec="seconds"),
-         "items": pending[:400]}, ensure_ascii=False, indent=1),
+         "items": list({item["key"]: item for item in pending}.values())[:400]}, ensure_ascii=False, indent=1),
         encoding="utf-8")
     write_share_file()
     log(f"白話化套用完成：本次更新 {applied} 筆、剩餘待白話化 {len(pending)} 筆")
@@ -729,34 +758,6 @@ def merge_usage(path: str) -> None:
     apply_plain_and_republish()
 
 
-# ---------------------------------------------------------------- 千星清單取捨
-
-def select_established(items: list[dict]) -> list[dict]:
-    """千星清單超過顯示目標時的取捨：每個關鍵字先保底星數前 N 名，
-    其餘名額按總星數補滿——避免商業／分析這類廣義關鍵字把小眾關鍵字全擠掉。"""
-    if len(items) <= MAX_ESTABLISHED:
-        return items
-    picked: list[dict] = []
-    seen: set[str] = set()
-    for kw in KEYWORDS:  # 保底：各關鍵字星數前 N 名（items 已按星數排序）
-        n = 0
-        for r in items:
-            if n >= ESTABLISHED_KW_FLOOR:
-                break
-            if kw in r["keywords"] and r["full_name"] not in seen:
-                seen.add(r["full_name"])
-                picked.append(r)
-                n += 1
-    for r in items:  # 補滿：其餘按總星數
-        if len(picked) >= MAX_ESTABLISHED:
-            break
-        if r["full_name"] not in seen:
-            seen.add(r["full_name"])
-            picked.append(r)
-    picked.sort(key=lambda r: -r["stars"])
-    return picked
-
-
 # ---------------------------------------------------------------- 單檔分享版
 
 def write_share_file() -> None:
@@ -812,6 +813,8 @@ def main() -> int:
     if search_fail or not searched:
         log("❌ 搜尋未完整成功，保留既有資料與歷史快照不覆蓋")
         return 2
+
+    legends = load_legends()
 
     # 2. 合併（search 資料較完整，優先；trending 補週增量）
     pool: dict[str, dict] = {}
@@ -889,12 +892,11 @@ def main() -> int:
         if maintained_fast is None:
             item["maint_unknown"] = True
 
-        if gain is not None and gain >= MIN_WEEKLY_GAIN:
-            if maintained_fast is not True:
-                continue  # 爆紅專案維持嚴格條件：近一個月要有維護
+        is_legend = retain_legend(legends, item)
+        if gain is not None and gain >= MIN_WEEKLY_GAIN and maintained_fast is True:
             item["section"] = "fast"
             fast.append(item)
-        elif stars >= MIN_ESTABLISHED_STARS and maintained_est:
+        elif not is_legend and stars >= MIN_ESTABLISHED_STARS and maintained_est:
             item["section"] = "established"  # 千星專案放寬：近三個月有維護即可
             established.append(item)
         # 其餘（星數不足門檻）不顯示，但仍寫入快照供下週比對
@@ -903,11 +905,12 @@ def main() -> int:
     established.sort(key=lambda r: -r["stars"])
     total_fast, total_est = len(fast), len(established)
     fast = fast[:MAX_FAST]
-    established = select_established(established)
+    # 收錄全部已發現的合格候選，不再用軟上限裁切。
     log(f"分類結果：本週爆紅 {total_fast} 筆（顯示 {len(fast)}）、"
         f"千星專案 {total_est} 筆（顯示 {len(established)}）")
 
-    repos = fast + established
+    legend_rows = sorted(legends.values(), key=lambda r: -r["stars"])
+    repos = fast + established + legend_rows
     if not repos and DATA_JS.exists():
         log("❌ 本次結果為空，保留舊 data.js 不覆蓋")
         return 3
@@ -931,10 +934,11 @@ def main() -> int:
             "keywords": KEYWORDS,
             "keywords_hit": kw_hit,
             "categories": category_meta(),
-            "counts": {"fast": len(fast), "established": len(established)},
-            "totals": {"fast": total_fast, "established": total_est},
+            "counts": {"fast": len(fast), "established": len(established), "legends": len(legend_rows)},
+            "totals": {"fast": total_fast, "established": total_est, "legends": len(legend_rows)},
             "rules": {
                 "min_weekly_gain": MIN_WEEKLY_GAIN,
+                "min_legend_stars": MIN_LEGEND_STARS,
                 "min_established_stars": MIN_ESTABLISHED_STARS,
                 "maintained_days_fast": MAINTAINED_DAYS_FAST,
                 "maintained_days_established": MAINTAINED_DAYS_ESTABLISHED,
@@ -957,6 +961,7 @@ def main() -> int:
 
     # 7. 存快照（含未達顯示門檻的候選，讓下週能精確算週增量）
     save_history(history, matched)
+    LEGENDS_FILE.write_text(json.dumps({r["full_name"]: r for r in legend_rows}, ensure_ascii=False, indent=1), encoding="utf-8")
 
     log("=== 更新完成 ===")
     return 0

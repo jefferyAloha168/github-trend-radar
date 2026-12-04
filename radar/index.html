@@ -466,6 +466,7 @@
   <nav class="tabs" role="tablist" aria-label="清單分頁">
     <button class="tab" id="tabFast" role="tab" aria-selected="true" aria-controls="blockFast">🚀 過去一週快速增長<span class="tc" id="tabCntFast"></span></button>
     <button class="tab" id="tabEst" role="tab" aria-selected="false" aria-controls="blockEst">⭐ 綜合累積千星專案<span class="tc" id="tabCntEst"></span></button>
+    <button class="tab" id="tabLeg" role="tab" aria-selected="false" aria-controls="blockLeg">🏆 累積破1.5萬星專案<span class="tc" id="tabCntLeg"></span></button>
   </nav>
 
   <div class="filter-row" id="catRow">
@@ -497,7 +498,7 @@
   <section id="blockFast" role="tabpanel" aria-labelledby="tabFast">
     <div class="block-head">
       <h2>🚀 過去一週快速增長</h2>
-      <span class="block-sub">近 7 天 +100 ★ 以上・近一個月有維護</span>
+      <span class="block-sub">近 7 天 +100 ★ 以上・近一個月有維護・新成立者採成立至今星數</span>
       <span class="block-count" id="countFast"></span>
     </div>
     <div class="grid" id="gridFast"></div>
@@ -506,10 +507,18 @@
   <section id="blockEst" role="tabpanel" aria-labelledby="tabEst" hidden>
     <div class="block-head">
       <h2>⭐ 綜合累積千星專案</h2>
-      <span class="block-sub">累積 ≥ 1,000 ★・近 3 個月有維護・非本週爆紅</span>
+      <span class="block-sub">1,000 ≤ 累積星數 < 15,000 ★・近 3 個月有維護・非本週爆紅</span>
       <span class="block-count" id="countEst"></span>
     </div>
     <div class="grid" id="gridEst"></div>
+  </section>
+
+  <section id="blockLeg" role="tabpanel" aria-labelledby="tabLeg" hidden>
+    <div class="block-head"><h2>🏆 累積破1.5萬星專案</h2>
+      <span class="block-sub">曾達 15,000 ★ 即永久保留・星數以卡片核對日期為準</span>
+      <span class="block-count" id="countLeg"></span></div>
+    <p>限目前追蹤關鍵字範圍，並非全 GitHub 清單。沿用已收錄資料，每週搜尋補入新發現的達標專案；搜尋中再次遇到才更新星數，不逐一重抓。與千星榜不重複；仍可出現在本週快速增長榜。</p>
+    <div class="grid" id="gridLeg"></div>
   </section>
 
   <aside id="favDrawer" class="fav-drawer" aria-hidden="true" inert aria-label="我的最愛清單">
@@ -527,10 +536,10 @@
       <table>
         <tr><th>分類</th><th>規則</th></tr>
         <tr><td>🚀 本週爆紅</td><td>過去一週星星增加 ≥ 100，且近一個月內有維護（commit／push）</td></tr>
-        <tr><td>⭐ 千星專案</td><td>非本週爆紅、累積星星 ≥ 1,000，且近三個月內有維護（2026-07 起放寬）</td></tr>
+        <tr><td>⭐ 千星專案</td><td>非本週爆紅、1,000 ≤ 累積星星 < 15,000（永久榜項目除外），且近三個月內有維護（2026-07 起放寬）</td></tr>
         <tr><td>🎯 關鍵字</td><td>專案名稱／描述／topics 至少命中一個追蹤關鍵字（不需同時具備；繁中／簡中／英文同義詞皆算命中，如 行銷=营销=marketing）</td></tr>
       </table>
-      <p>資料來源：GitHub Trending 週榜、GitHub Search API、每週星數快照比對。週增星數只使用相隔 7 天的快照，缺少時採用 Trending 週榜或最近 7 天成立專案的累積星數；無可靠週增量者不列入爆紅榜。搜尋每個查詢取星數前 40 筆，並非 GitHub 全量清單。</p>
+      <p>資料來源：GitHub Trending 週榜、GitHub Search API、每週星數快照比對。週增星數只使用相隔 7 天的快照，缺少時採用 Trending 週榜或最近 7 天成立專案的累積星數；無可靠週增量者不列入爆紅榜。搜尋每個查詢取星數前 40 筆，並非 GitHub 全量清單。各頁筆數是本次搜尋收錄數，不能解讀成所有符合門檻的 GitHub 專案總數。千星候選已取消顯示上限；週增榜最多 80 筆。永久榜達標門檻為 ≥15,000 星，即使日後星數下降、停止維護或查不到，也會保留。</p>
       <p>每週一 13:30（台北時間）開始更新，完成後在原網址檢視。頁首顯示實際資料時間；若更新失敗，保留上一份結果並回報原因。收藏儲存在目前瀏覽器，不會跨裝置同步。</p>
       <p>「來源待查證」依重複下載文案、下載標籤或近期建立等訊號標示，預設先隱藏；可勾選查看。這不是惡意程式判定，也不表示其他專案都經過安全驗證。</p>
       <p id="capNote"></p>
@@ -614,8 +623,8 @@ window.__radarInit = function () {
   var srcState = (M.warnings && M.warnings.length) ? "部分降級" : "正常";
   document.getElementById("kpis").innerHTML =
     tile("🚀 本週爆紅", nf.format(M.totals.fast), "近 7 天 +" + M.rules.min_weekly_gain + " ★ 以上") +
-    tile("⭐ 千星專案", nf.format(M.totals.established), "累積 ≥ " + nf.format(M.rules.min_established_stars) + " ★・近 3 個月有維護") +
-    tile("🎯 命中關鍵字", M.keywords_hit.length + " / " + M.keywords.length, "追蹤中：" + M.keywords.length + " 個關鍵字") +
+    tile("⭐ 千星專案", nf.format(M.totals.established), "1,000–14,999 ★・本次搜尋收錄") +
+    tile("🏆 萬五星永久榜", nf.format(M.counts.legends || 0), "達標後保留・非即時星數") +
     tile("📡 資料狀態", srcState, "來源：Trending＋API＋快照", srcState !== "正常");
   function tile(label, value, cap, small) {
     return '<div class="tile"><div class="label">' + esc(label) + '</div>' +
@@ -636,9 +645,9 @@ window.__radarInit = function () {
   }
   document.getElementById("banners").innerHTML = banners.map(function (b) { return '<div class="banner">' + b + "</div>"; }).join("");
 
-  /* ---------- 狀態（分類／關鍵字／搜尋同時套用到兩個分頁） ---------- */
+  /* ---------- 狀態（分類／關鍵字／搜尋同時套用到三個分頁） ---------- */
   var state = { tab: "fast", kws: {}, cats: {}, q: "", sort: "gain", onlyFavs: false, showReview: false };
-  try { if (localStorage.getItem("radar-tab") === "established") state.tab = "established"; } catch (e) {}
+  try { if (["established", "legends"].includes(localStorage.getItem("radar-tab"))) state.tab = localStorage.getItem("radar-tab"); } catch (e) {}
   var elQ = document.getElementById("q"), elSort = document.getElementById("sort");
   var showOriginal = document.getElementById("showOriginal");
   try { showOriginal.checked = localStorage.getItem("radar-original") === "true"; } catch(e) {}
@@ -667,7 +676,8 @@ window.__radarInit = function () {
   }
   document.getElementById("tabFast").addEventListener("click", function () { setTab("fast"); });
   document.getElementById("tabEst").addEventListener("click", function () { setTab("established"); });
-  if (state.tab === "established") { state.sort = "stars"; elSort.value = "stars"; }
+  document.getElementById("tabLeg").addEventListener("click", function () { setTab("legends"); });
+  if (state.tab !== "fast") { state.sort = "stars"; elSort.value = "stars"; }
 
   /* ---------- 篩選 chips（分類列＋關鍵字列共用同一套邏輯） ---------- */
   var CATS = M.categories || [];
@@ -721,8 +731,8 @@ window.__radarInit = function () {
   /* ---------- 卡片渲染 ---------- */
   function gainBadge(r) {
     if (r.gain == null) return "";
-    var span = (r.gain_days === 7 || r.gain_days == null) ? "週" : r.gain_days + " 天";
-    var t = { snapshot: "由前後兩週快照比對", trending: "來自 GitHub Trending 週榜", "new": "新專案（建立 " + r.gain_days + " 天內）" }[r.gain_source] || "";
+    var span = r.gain_source === "new" ? "成立至今" : ((r.gain_days === 7 || r.gain_days == null) ? "週" : r.gain_days + " 天");
+    var t = { snapshot: "由前後兩週快照比對", trending: "來自 GitHub Trending 週榜", "new": "近 7 天新成立，建立日期：" + (r.created_at || "").slice(0,10) }[r.gain_source] || "";
     return '<span class="badge gain" title="' + esc(t) + '">+' + nf.format(r.gain) + " ★／" + span + "</span>";
   }
   function card(r, rank) {
@@ -742,8 +752,10 @@ window.__radarInit = function () {
     (r.topics || []).forEach(function (t, i) {
       tags += '<span class="tag topic' + (i >= 3 ? " extra" : "") + '">#' + esc(t) + "</span>";
     });
+    if (r.section === "fast") tags += '<span class="tag">' + esc({snapshot: "7 天快照差額", trending: "GitHub 官方週榜", new: "近 7 天新成立：成立至今星數"}[r.gain_source] || "來源待確認") + "</span>";
     if (r.review_required) tags += '<span class="tag maint">⚠ ' + esc(r.review_required) + "</span>";
     if (r.maint_unknown) tags += '<span class="tag maint">⚠ 維護狀態待確認</span>';
+    if (r.section === "legends") tags += '<span class="tag">星數核對：' + esc((r.checked_at || "").slice(0,10)) + "</span>";
     var fav = isFav(r.full_name);
     return '<div class="card' + (r.desc_zh ? " has-zh" : "") + (fav ? " faved" : "") + '" data-repo="' + esc(r.full_name) + '" tabindex="0" role="button" aria-expanded="false" title="點擊展開／收合完整介紹">' +
       '<div class="card-top">' +
@@ -803,11 +815,14 @@ window.__radarInit = function () {
     var activeCats = Object.keys(state.cats).filter(function (k) { return state.cats[k]; });
     var lf = filteredList("fast", activeCats, active);
     var le = filteredList("established", activeCats, active);
-    var isFast = state.tab !== "established";
-    document.getElementById("tabFast").setAttribute("aria-selected", String(isFast));
-    document.getElementById("tabEst").setAttribute("aria-selected", String(!isFast));
-    document.getElementById("blockFast").hidden = !isFast;
-    document.getElementById("blockEst").hidden = isFast;
+    var ll = filteredList("legends", activeCats, active);
+    [["fast", "Fast"], ["established", "Est"], ["legends", "Leg"]].forEach(function(pair) {
+      document.getElementById("tab"+pair[1]).setAttribute("aria-selected", String(state.tab === pair[0]));
+      document.getElementById("block"+pair[1]).hidden = state.tab !== pair[0];
+    });
+    document.getElementById("tabCntLeg").textContent = ll.length;
+    document.getElementById("countLeg").textContent = "顯示 " + ll.length + "／永久收錄 " + (M.counts.legends || 0) + " 筆";
+    paintBlock("gridLeg", ll, "試著清除搜尋文字或篩選條件。");
     document.getElementById("tabCntFast").textContent = lf.length;
     document.getElementById("tabCntEst").textContent = le.length;
     document.getElementById("countFast").textContent = "顯示 " + lf.length + "／收錄 " + M.counts.fast + " 筆";
@@ -817,14 +832,14 @@ window.__radarInit = function () {
       : "試著清除搜尋文字或篩選條件。");
     paintBlock("gridEst", le, "試著清除搜尋文字或篩選條件。");
     var conds = [];
-    var reviewCount=R.filter(function(r){return !!r.review_required;}).length;
+    var reviewCount=R.filter(function(r){return r.section === state.tab && !!r.review_required;}).length;
     if(!state.showReview && reviewCount) conds.push("已隱藏 " + reviewCount + " 筆下載宣傳，來源與授權待查證（可勾選查看）");
     if (state.onlyFavs) conds.push("已收藏");
     if (activeCats.length) conds.push("分類：" + activeCats.map(catLabel).join("、"));
     if (active.length) conds.push("關鍵字：" + active.join("、"));
     if (state.q) conds.push("搜尋：" + state.q);
     document.getElementById("resultLine").textContent =
-      conds.length ? "目前篩選（兩個分頁同時套用）— " + conds.join("｜") : "可先選分類縮小範圍，再閱讀白話介紹與使用方式；點卡片可展開全文。";
+      conds.length ? "目前篩選（三個分頁同時套用）— " + conds.join("｜") : "可先選分類縮小範圍，再閱讀白話介紹與使用方式；點卡片可展開全文。";
   }
 
   /* ---------- 我的最愛（localStorage 保存，跨週更新仍保留） ---------- */
@@ -1245,7 +1260,7 @@ window.__radarInit = function () {
   /* ---------- 頁尾 ---------- */
   var capMsgs = [];
   if (M.totals.fast > M.counts.fast) capMsgs.push("本週爆紅共 " + M.totals.fast + " 筆，僅顯示週增星數前 " + M.counts.fast + " 名");
-  if (M.totals.established > M.counts.established) capMsgs.push("千星專案共 " + M.totals.established + " 筆，僅顯示總星數前 " + M.counts.established + " 名");
+  if (M.totals.established > M.counts.established) capMsgs.push("本次搜尋找到千星候選 " + M.totals.established + " 筆，依關鍵字保底選入 " + M.counts.established + " 名");
   document.getElementById("capNote").textContent = capMsgs.length ? ("顯示上限：" + capMsgs.join("；") + "。") : "";
   document.getElementById("footLine").textContent =
     "GitHub 趨勢雷達・資料產生於 " + gen.toLocaleString("zh-TW", {timeZone:"Asia/Taipei"}) + (M.token_used ? "・已使用 GitHub Token" : "・匿名模式");

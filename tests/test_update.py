@@ -11,6 +11,60 @@ r = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(r)
 
 class UpdateTests(unittest.TestCase):
+    def test_permanent_membership_survives_drop_and_missing_search(self):
+        archive = {}
+        self.assertFalse(r.retain_legend(archive, {"full_name": "a/low", "stars":14999}))
+        self.assertTrue(r.retain_legend(archive, {"full_name": "a/top", "stars":15000}))
+        first = archive["a/top"]["qualified_at"]
+        self.assertTrue(r.retain_legend(archive, {"full_name": "a/top", "stars":14000}))
+        self.assertEqual(archive["a/top"]["qualified_at"], first)
+        self.assertEqual(archive["a/top"]["section"], "legends")
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d)/"legends.json"
+            f.write_text(json.dumps(archive))
+            with patch.object(r, "LEGENDS_FILE", f), patch.object(r, "http_get") as fetch:
+                loaded = r.load_legends()
+                self.assertIn("a/top", loaded)
+                fetch.assert_not_called()
+
+    def test_corrupt_permanent_list_is_not_silently_reset(self):
+        with tempfile.TemporaryDirectory() as d:
+            f=Path(d)/"legends.json"; f.write_text('[]')
+            with patch.object(r, "LEGENDS_FILE", f):
+                with self.assertRaises(RuntimeError): r.load_legends()
+
+    def test_three_lists_partition_without_truncation(self):
+        recent = r.NOW.isoformat()
+        def repo(stars):
+            return {"stars": stars, "found_by": {"AI"}, "description":"AI tool",
+                    "pushed_at": recent, "created_at": (r.NOW-timedelta(days=40)).isoformat(), "topics": []}
+        pool = {"x/mid"+str(i): repo(1000+i) for i in range(301)}
+        pool.update({"x/top":repo(15000), "x/growth":repo(20000), "x/small":repo(999)})
+        pool["x/older"] = {**repo(1400), "pushed_at": (r.NOW-timedelta(days=60)).isoformat()}
+        cached = {"full_name":"x/missing", "section":"legends", "stars":16000,
+                  "keywords":["AI"], "desc":"AI tool", "qualified_at":"2026-01-01",
+                  "checked_at":"2026-01-01", "url":"https://github.com/x/missing"}
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            with patch.multiple(r, DATA_JS=root/"data.js", DATA_PREV=root/"prev.js",
+                                LEGENDS_FILE=root/"legends.json", LOG_DIR=root), \
+                 patch.object(r, "load_history", return_value={}), \
+                 patch.object(r, "load_legends", return_value={"x/missing":cached}), \
+                 patch.object(r, "fetch_trending", return_value={"x/growth":{"trend_gain":150}, "x/older":{"trend_gain":150}}), \
+                 patch.object(r, "run_searches", return_value=(pool,177,0)), \
+                 patch.object(r, "translate_descriptions"), patch.object(r, "apply_usage_overrides"), \
+                 patch.object(r, "write_share_file"), patch.object(r, "save_history"):
+                self.assertEqual(r.main(),0)
+            payload=json.loads((root/"data.js").read_text().split("=",1)[1].strip().rstrip(";"))
+            self.assertEqual(payload["meta"]["counts"], {"fast":1,"established":302,"legends":3})
+            sections={k:{x["full_name"] for x in payload["repos"] if x["section"]==k}
+                      for k in ["fast","established","legends"]}
+            self.assertFalse(sections["established"] & sections["legends"])
+            self.assertEqual(sections["fast"] & sections["legends"], {"x/growth"})
+            self.assertIn("x/missing", sections["legends"])
+            saved=json.loads((root/"legends.json").read_text())
+            self.assertEqual(saved["x/missing"]["checked_at"], "2026-01-01")
+
     def test_only_seven_day_baseline(self):
         history = {'owner/repo': {(r.TODAY - timedelta(days=10)).isoformat(): 100,
                                    (r.TODAY - timedelta(days=5)).isoformat(): 200}}
