@@ -1,1104 +1,44 @@
 {
- "generated_at": "2026-12-04T11:51:23+08:00",
+ "generated_at": "2026-12-07T13:49:05+08:00",
  "items": [
   {
-   "key": "7d8537ae715b76db",
-   "desc": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.",
+   "key": "eaf97cd019da823a",
+   "desc": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
    "zh_machine": ""
   },
   {
-   "key": "e60d57f3c574580b",
-   "desc": "Graph-Native Semantic Layer for Trustworthy Enterprise AI",
+   "key": "77dfbc0fb7cfaf25",
+   "desc": "Agentic Development Environment based on OpenCode AI agent",
    "zh_machine": ""
   },
   {
-   "key": "b718c61760c24a8a",
-   "desc": "Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI). CloudCLI is a free open source webui/GUI that helps you manage your Claude Code session and projects remotely.",
+   "key": "7a0b68a45bf5dd45",
+   "desc": "Browser automation for testing, scraping, and stealth. Supports Selenium, Playwright, and CDP.",
    "zh_machine": ""
   },
   {
-   "key": "59ff5ca67a4afda7",
-   "desc": "这是一款提高ChatGPT的数据安全能力和效率的插件。并且免费共享大量创新功能，如：自动刷新、保持活跃、数据安全、取消审计、克隆对话、言无不尽、净化页面、展示大屏、拦截跟踪、日新月异、明察秋毫等。让我们的AI体验无比安全、顺畅、丝滑、高效、简洁。",
+   "key": "1902223ce51c560d",
+   "desc": "multiplayer coding agent workspace",
    "zh_machine": ""
   },
   {
-   "key": "97a007a4cd83b262",
-   "desc": "macOS video editor built for AI",
+   "key": "c98db8d5ed35fd28",
+   "desc": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
    "zh_machine": ""
   },
   {
-   "key": "53d83af6feca8cee",
-   "desc": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, files and downloads. Also a free, open source downloader for video, music, torrents and the courses you bought. Everything stays on your machine. Windows",
+   "key": "ca376d7d88b14b7c",
+   "desc": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
    "zh_machine": ""
   },
   {
-   "key": "93880ae08b3682d0",
-   "desc": "Unified framework for building enterprise RAG pipelines with small, specialized models",
+   "key": "712dfc210de80652",
+   "desc": "Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp.",
    "zh_machine": ""
   },
   {
-   "key": "916cceb927aaeef9",
-   "desc": "Open-source simulator for autonomous driving research.",
-   "zh_machine": ""
-  },
-  {
-   "key": "97cd3b1be846a3e0",
-   "desc": "A curated list of awesome big data frameworks, ressources and other awesomeness.",
-   "zh_machine": ""
-  },
-  {
-   "key": "6e1330a7e841a161",
-   "desc": "Desktop Companion for Hermes Agent",
-   "zh_machine": ""
-  },
-  {
-   "key": "9e86867edc7c5105",
-   "desc": "List of Permanent Free LLM API  (API Keys)",
-   "zh_machine": ""
-  },
-  {
-   "key": "04765be762c37bf7",
-   "desc": "Personal memory across agents",
-   "zh_machine": ""
-  },
-  {
-   "key": "47da5f06a3b43a88",
-   "desc": "🌐 The browser built for your agents!",
-   "zh_machine": ""
-  },
-  {
-   "key": "39e2fae3e8576164",
-   "desc": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
-   "zh_machine": ""
-  },
-  {
-   "key": "15c22661ae8bda6b",
-   "desc": "A toolkit for making real world machine learning and data analysis applications in C++",
-   "zh_machine": "用於使用 C++ 製作現實世界機器學習和資料分析應用程式的工具包"
-  },
-  {
-   "key": "79b275a6aa8e73f7",
-   "desc": "Open-source AI agent for web automation. Use your real, logged-in browser to automate daily tasks.",
-   "zh_machine": ""
-  },
-  {
-   "key": "fbdc15ee20ca453f",
-   "desc": "The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategies, factor discovery, backtesting, optimization, paper/live multi-asset execution, risk controls, monitoring, MCP, and multi-tenant SaaS in one auditable stack.",
-   "zh_machine": ""
-  },
-  {
-   "key": "65e9dc88479e04ff",
-   "desc": "💎 A collection of awesome Ruby libraries, tools, frameworks and software",
-   "zh_machine": ""
-  },
-  {
-   "key": "74bfbe916fe67189",
-   "desc": "PHP Static Analysis Tool - discover bugs in your code without running it!",
-   "zh_machine": "PHP 靜態分析工具 - 無需運行即可發現程式碼中的錯誤！"
-  },
-  {
-   "key": "7fa023ac7a23cb38",
-   "desc": "将博导十年科研经验炼化为可直接调用的 AI 技能。从 Idea 构思到论文投稿，你的 AI 科研副导师。",
-   "zh_machine": ""
-  },
-  {
-   "key": "9f3423102d1b745b",
-   "desc": "🐶 A curated list of Web Security materials and resources.",
-   "zh_machine": ""
-  },
-  {
-   "key": "1c66b3dbcd6db858",
-   "desc": "AI that sees your screen, listens to your conversations and tells you what to do",
-   "zh_machine": ""
-  },
-  {
-   "key": "0ad37c76135f4f0e",
-   "desc": "中国专利.skill：专利点挖掘与交底书（发明/实用/外观）编写，通俗解读专利，嗅探政策动向，辅助审查答复。",
-   "zh_machine": ""
-  },
-  {
-   "key": "509bb3459f9cc1fc",
-   "desc": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
-   "zh_machine": ""
-  },
-  {
-   "key": "77b1c1b91e7f4d58",
-   "desc": "Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support",
-   "zh_machine": "透過語言伺服器協定 (LSP) 支持，非同步檢查 Vim/Neovim 中的語法並修復文件"
-  },
-  {
-   "key": "c4d157bbf366ecf8",
-   "desc": "基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures.",
-   "zh_machine": ""
-  },
-  {
-   "key": "bd4660f243fb8b4b",
-   "desc": "专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navidrome, and online streaming services, featuring stunning animated lyrics.",
-   "zh_machine": ""
-  },
-  {
-   "key": "09ac51c34ee9e688",
-   "desc": "Build voice agents with open-source models",
-   "zh_machine": ""
-  },
-  {
-   "key": "87e1334291311985",
-   "desc": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
-   "zh_machine": ""
-  },
-  {
-   "key": "76986db24cbb0885",
-   "desc": "YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.",
-   "zh_machine": ""
-  },
-  {
-   "key": "b06947db000115b3",
-   "desc": "[MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
-   "zh_machine": ""
-  },
-  {
-   "key": "1317fd8643ead253",
-   "desc": "MiMo Code: Where Models and Agents Co-Evolve",
-   "zh_machine": ""
-  },
-  {
-   "key": "f5672d05d096edf2",
-   "desc": "The visual editor for React.",
-   "zh_machine": ""
-  },
-  {
-   "key": "2f59fd901197e8af",
-   "desc": "20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.",
-   "zh_machine": ""
-  },
-  {
-   "key": "533cfc58b2ffdc53",
-   "desc": "The ultimate LLM/AI application development framework in Go.",
-   "zh_machine": ""
-  },
-  {
-   "key": "b1d1f6e1dfc4a9f5",
-   "desc": "💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows",
-   "zh_machine": ""
-  },
-  {
-   "key": "c9ab8dd404c86dc6",
-   "desc": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-   "zh_machine": ""
-  },
-  {
-   "key": "c35126c155870231",
-   "desc": "🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more.",
-   "zh_machine": ""
-  },
-  {
-   "key": "7ebc34cf384e7d9e",
-   "desc": "AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.",
-   "zh_machine": ""
-  },
-  {
-   "key": "916eed90db358119",
-   "desc": "fay是一个帮助数字人（2.5d、3d、移动、pc、网页）或大语言模型（openai兼容、deepseek）连通业务系统的agent框架。",
-   "zh_machine": ""
-  },
-  {
-   "key": "fa5528aa3832860d",
-   "desc": "MeterSphere 是新一代的开源持续测试工具，内置 AI 助手，让软件测试工作更简单、更高效，不再成为持续交付的瓶颈。",
-   "zh_machine": ""
-  },
-  {
-   "key": "a237f10818b841aa",
-   "desc": "A repository of LIVE malwares for your own joy and pleasure. theZoo is a project created to make the possibility of malware analysis open and available to the public.",
-   "zh_machine": ""
-  },
-  {
-   "key": "0831b1083121eb9e",
-   "desc": ":octocat: Improve your README.md profile with these amazing badges.",
-   "zh_machine": ""
-  },
-  {
-   "key": "956955abbedd0976",
-   "desc": "✍ WeChat Markdown Editor | 一款高度简洁的微信 Markdown 编辑器：支持 Markdown 语法、自定义主题样式、内容管理、多图床、AI 助手等特性",
-   "zh_machine": ""
-  },
-  {
-   "key": "15a80f9cc328ca63",
-   "desc": "Scalene: a high-performance, high-precision CPU, GPU, and memory profiler for Python with AI-powered optimization proposals",
-   "zh_machine": ""
-  },
-  {
-   "key": "335c9679f9933368",
-   "desc": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
-   "zh_machine": "適用於 AI 代理的即時、並發、安全和輕量級沙箱。"
-  },
-  {
-   "key": "a21c97367863cae4",
-   "desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
-   "zh_machine": ""
-  },
-  {
-   "key": "e1e84fc10642ff60",
-   "desc": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
-   "zh_machine": ""
-  },
-  {
-   "key": "e034d7337bc66008",
-   "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
-   "zh_machine": ""
-  },
-  {
-   "key": "2fa9d735f9bd49d0",
-   "desc": "Typescript/React Library for AI Chat 💬🚀",
-   "zh_machine": ""
-  },
-  {
-   "key": "2f0517bb0c9e7aaf",
-   "desc": "A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API.",
-   "zh_machine": ""
-  },
-  {
-   "key": "0d3f5d9552181103",
-   "desc": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Jav",
-   "zh_machine": ""
-  },
-  {
-   "key": "17cfeb0fdc66f2fe",
-   "desc": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
-   "zh_machine": ""
-  },
-  {
-   "key": "d297e3bc63d5a68c",
-   "desc": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
-   "zh_machine": ""
-  },
-  {
-   "key": "feed68f101496943",
-   "desc": "Python APIs for web automation, testing, and bypassing bot-detection.",
-   "zh_machine": ""
-  },
-  {
-   "key": "4785307195f5ccd8",
-   "desc": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
-   "zh_machine": ""
-  },
-  {
-   "key": "ce71dae2a89d9a3c",
-   "desc": "A curated list of awesome things related to NestJS 😎",
-   "zh_machine": ""
-  },
-  {
-   "key": "9785b1187be5d5ec",
-   "desc": "A collection of resources on modern C++",
-   "zh_machine": ""
-  },
-  {
-   "key": "02eca5cf3909b4f9",
-   "desc": "Make games with your AI coding agent: 79 game-dev skills and a router for Godot, Unity, Unreal, Roblox, three.js, Phaser and 6 more engines. Checked on the real engines.",
-   "zh_machine": ""
-  },
-  {
-   "key": "7ebe76223642868e",
-   "desc": "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.",
-   "zh_machine": ""
-  },
-  {
-   "key": "02bcc93eb6da172b",
-   "desc": "The best way to get AI coding agents to solve hard problems in complex codebases.",
-   "zh_machine": ""
-  },
-  {
-   "key": "26f35fc4a5dbcee6",
-   "desc": "A curated list of resources related to IPTV",
-   "zh_machine": ""
-  },
-  {
-   "key": "e47e9963e6de6d3d",
-   "desc": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
-   "zh_machine": ""
-  },
-  {
-   "key": "17e8368dc503cb92",
-   "desc": "A curated list of modern Generative Artificial Intelligence projects and services",
-   "zh_machine": ""
-  },
-  {
-   "key": "0a601a2c0d9bd007",
-   "desc": "CRS-自建Claude Code镜像，一站式开源中转服务，让 Claude、OpenAI、Gemini、Droid 订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。",
-   "zh_machine": ""
-  },
-  {
-   "key": "b33106bfaf3c530f",
-   "desc": "My Python scripts to make high-quality figures for publications in top AI conferences and journals.",
-   "zh_machine": ""
-  },
-  {
-   "key": "84df41e5b7b6336e",
-   "desc": "LangGPT: Empowering everyone to become a prompt expert! 🚀  📌 结构化提示词（Structured Prompt）提出者 📌 元提示词（Meta-Prompt）发起者   📌 最流行的提示词落地范式 | Language of GPT  The pioneering framework for structured & meta-prompt design 10,000+ ⭐ | Battle-tested by thousands of users worldwide  Created by 云中江树",
-   "zh_machine": ""
-  },
-  {
-   "key": "fe4fb25051640278",
-   "desc": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
-   "zh_machine": ""
-  },
-  {
-   "key": "0c41b1fa63fdc936",
-   "desc": "👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.",
-   "zh_machine": ""
-  },
-  {
-   "key": "40af9abfed99d5e1",
-   "desc": "A curated list of awesome System Design (A.K.A. Distributed Systems) resources.",
-   "zh_machine": ""
-  },
-  {
-   "key": "4347d337d4c6d447",
-   "desc": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
-   "zh_machine": ""
-  },
-  {
-   "key": "b477e2df51d99a39",
-   "desc": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
-   "zh_machine": ""
-  },
-  {
-   "key": "7b137e696a0a4c39",
-   "desc": "ADB Usage Complete / ADB 用法大全",
-   "zh_machine": ""
-  },
-  {
-   "key": "dc4e6eb17104fc61",
-   "desc": "A curated list of awesome Android packages and resources.",
-   "zh_machine": ""
-  },
-  {
-   "key": "acbd035b3fd2accd",
-   "desc": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
-   "zh_machine": ""
-  },
-  {
-   "key": "86bed2fb3456a6f8",
-   "desc": "The best IP Toolbox. Check your IP address & geolocation, test IP for WebRTC and DNS IP leaks, run an IP quality check, browser fingerprint check, website availability check, network speed test, global latency test, MTR test, Whois search, and more.",
-   "zh_machine": ""
-  },
-  {
-   "key": "4497ee34f756fffc",
-   "desc": "MCP Server for Computer Use in Windows",
-   "zh_machine": ""
-  },
-  {
-   "key": "1c66a958ddf7f7c3",
-   "desc": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
-   "zh_machine": "你所知道的 IDE，是用 Rust 重建的。 IntelliJ IDEA 風格的鍵盤映射、工具視窗和搜尋在快速本機應用程式中隨處可見：編輯器、程式碼洞察、偵錯器、Git、終端機、資料庫和 HTTP 用戶端，支援 60 多種語言。"
-  },
-  {
-   "key": "d27bd0349d0a2d75",
-   "desc": "Translate PDF, EPub, webpage, metadata, annotations, notes to the target language. Support 20+ translate services.",
-   "zh_machine": ""
-  },
-  {
-   "key": "be24deab0eec56aa",
-   "desc": "Mybatis通用分页插件",
-   "zh_machine": ""
-  },
-  {
-   "key": "3fbff23966c96d4f",
-   "desc": "A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql",
-   "zh_machine": ""
-  },
-  {
-   "key": "fe6059f8d6f9b89c",
-   "desc": "Grist is the evolution of spreadsheets.",
-   "zh_machine": ""
-  },
-  {
-   "key": "04f30b8ce31e4248",
-   "desc": "A Codex jailbreak prompt and test pack for gpt. 针对 gpt 系列的 Codex 破甲提示词与测试包。",
-   "zh_machine": ""
-  },
-  {
-   "key": "641ac8ec48bfc330",
-   "desc": "eBPF-powered network observability for Kubernetes. Indexes L4/L7 traffic with full K8s context, decrypts TLS without keys. Queryable by AI agents via MCP and humans via dashboard.",
-   "zh_machine": ""
-  },
-  {
-   "key": "345a82d58086f6fd",
-   "desc": "MCP Server for Ghidra",
-   "zh_machine": ""
-  },
-  {
-   "key": "145052dad351c1cf",
-   "desc": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
-   "zh_machine": ""
-  },
-  {
-   "key": "46db81a642c9b71e",
-   "desc": "🍼 Plugin driven WYSIWYG  markdown editor framework.",
-   "zh_machine": ""
-  },
-  {
-   "key": "22a186cf6dd5ce53",
-   "desc": "Kubescape is an open-source Kubernetes security platform for your IDE, CI/CD pipelines, and clusters. It includes risk analysis, security, compliance, and misconfiguration scanning, saving Kubernetes users and administrators precious time, effort, and resources.",
-   "zh_machine": ""
-  },
-  {
-   "key": "c11b23b67b2fdbf9",
-   "desc": "Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn",
-   "zh_machine": ""
-  },
-  {
-   "key": "22ed3eee46b85248",
-   "desc": "Yet another WebUI for Nginx",
-   "zh_machine": ""
-  },
-  {
-   "key": "f8e81b9be8e7f037",
-   "desc": "ChatGPT 中文指南🔥，ChatGPT 中文调教指南，指令指南，应用开发指南，精选资源清单，更好的使用 chatGPT 让你的生产力 up up up! 🚀",
-   "zh_machine": ""
-  },
-  {
-   "key": "879650750929438b",
-   "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-   "zh_machine": "claude-red 是專為 Claude 技能係統設計的進攻性安全技能庫。每項技能都是一個結構化的 SKILL.md 文件，為 Claude 提供針對特定攻擊面的專家級方法——從 SQLi 到 shellcode，從 EDR 規避到漏洞利用開發。"
-  },
-  {
-   "key": "9821213ee6596c72",
-   "desc": "The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Custom Model / All Of The Above] working as one.",
-   "zh_machine": ""
-  },
-  {
-   "key": "560602a12f28cd42",
-   "desc": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost.",
-   "zh_machine": "使用 AI 編碼代理進行循環工程的實用模式、入門工具和 CLI 工具。設計提示和協調代理商的系統（受到 Addy Osmani 和 Boris Cherny 的啟發）。包括循環審核、循環初始化、循環成本。"
-  },
-  {
-   "key": "94c59505443aa478",
-   "desc": "Translation plugin for IntelliJ-based IDEs/Android Studio.",
-   "zh_machine": ""
-  },
-  {
-   "key": "801a590b1799d957",
-   "desc": "📚 A curated list of awesome articles, videos, and other resources to learn and practice software architecture, patterns, and principles.",
-   "zh_machine": ""
-  },
-  {
-   "key": "05daaf3d4fba6a2d",
-   "desc": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
-   "zh_machine": ""
-  },
-  {
-   "key": "0c1762dbd0cc7237",
-   "desc": "The Block Editor project for WordPress and beyond. Plugin is available from the official repository.",
-   "zh_machine": ""
-  },
-  {
-   "key": "798287efc94dca0a",
-   "desc": "A curated list of awesome things related to FastAPI",
-   "zh_machine": ""
-  },
-  {
-   "key": "3ce715e6e5a2c692",
-   "desc": "A curated list of awesome C frameworks, libraries, resources and other shiny things. Inspired by all the other awesome-... projects out there.",
-   "zh_machine": ""
-  },
-  {
-   "key": "d768318b645bbd26",
-   "desc": "The definitive list of lists (of lists) curated on GitHub and elsewhere",
-   "zh_machine": ""
-  },
-  {
-   "key": "3accbaab96334bdc",
-   "desc": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
-   "zh_machine": ""
-  },
-  {
-   "key": "196fc6a939727075",
-   "desc": "Skills for Design Engineers",
-   "zh_machine": "設計工程師的技能"
-  },
-  {
-   "key": "1d40301658dfbbbc",
-   "desc": "A curated list of awesome search engines useful during Penetration testing, Vulnerability assessments, Red/Blue Team operations, Bug Bounty and more",
-   "zh_machine": ""
-  },
-  {
-   "key": "c2fd41852e03712f",
-   "desc": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
-   "zh_machine": ""
-  },
-  {
-   "key": "16aa418a389eb3d6",
-   "desc": "An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.",
-   "zh_machine": "一種 AI 代理技能，可從多個視覺主題產生瀏覽器可編輯的簡報，並可匯出為 HTML、PDF 和 PPTX。"
-  },
-  {
-   "key": "e92b19e807b0d25f",
-   "desc": "Give your agents the power of the Hugging Face ecosystem",
-   "zh_machine": ""
-  },
-  {
-   "key": "ccf53121dac9cd0f",
-   "desc": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-   "zh_machine": ""
-  },
-  {
-   "key": "2359195af1fcc6a3",
-   "desc": "Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps",
-   "zh_machine": ""
-  },
-  {
-   "key": "14a969a2f317fec4",
-   "desc": "A curated list of awesome Kotlin related stuff Inspired by awesome-java.",
-   "zh_machine": ""
-  },
-  {
-   "key": "3ba357e7a5bedd62",
-   "desc": "Deterministic testing tools for MCP servers",
-   "zh_machine": ""
-  },
-  {
-   "key": "823fd6e9ce0cccb8",
-   "desc": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-   "zh_machine": "克勞德的十一項免費技能可以複製任何應用程式：對其進行逆向工程、重建它、測試錯誤，然後修復用戶討厭的內容。免費，麻省理工學院。"
-  },
-  {
-   "key": "bf20fd68abc7f0c3",
-   "desc": "Brigade — Your personal intelligence, built enterprise-grade",
-   "zh_machine": ""
-  },
-  {
-   "key": "4b08bc69f2ca88cf",
-   "desc": "The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more.",
-   "zh_machine": ""
-  },
-  {
-   "key": "8e8c41724978301b",
-   "desc": "Open-source agentic workspace enterprises can make their own. Connect the systems you already run — 100+ integrations, MCP, chat tools, apps, browser, local files — with shared memory. Any agent (Claude Code, Codex), any model, or BYOK. Set up in clicks, not months. Local-first: your data never leav",
-   "zh_machine": ""
-  },
-  {
-   "key": "87e1a0d07dc485a0",
-   "desc": "Graph theory (network) library for visualisation and analysis",
-   "zh_machine": ""
-  },
-  {
-   "key": "b01a130f2cf97852",
-   "desc": "A curated list of awesome things related to Django",
-   "zh_machine": ""
-  },
-  {
-   "key": "e47e8a2de6f7a5f8",
-   "desc": "Programming style, best practices, and coding conventions.",
-   "zh_machine": ""
-  },
-  {
-   "key": "8e9abcf1c9e45d17",
-   "desc": "An open-source browser extension for bilingual translation. 一款开源的浏览器双语翻译插件。",
-   "zh_machine": ""
-  },
-  {
-   "key": "83561910d3d2d0bc",
-   "desc": "A tool for generating code based on a GraphQL schema and GraphQL operations (query/mutation/subscription), with flexible support for custom plugins.",
-   "zh_machine": ""
-  },
-  {
-   "key": "3c5525a22ea756fe",
-   "desc": "Layout-aware document engine for AI and a feature-rich Python toolkit for extracting, rendering and editing PDFs and other documents. Since version 2.0, its ML-based layout analysis turns PDFs and Office files into high-quality Markdown for RAG and agents, running fast on CPU and grounding every res",
-   "zh_machine": ""
-  },
-  {
-   "key": "386eafab07e7c373",
-   "desc": "Multi-Agent Harness for Production AI",
-   "zh_machine": ""
-  },
-  {
-   "key": "2d59d463702e7fe2",
-   "desc": "A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai",
-   "zh_machine": ""
-  },
-  {
-   "key": "8fc19d5ddf6b93bc",
-   "desc": "Enable Opencode to authenticate against Antigravity (Google's IDE) via OAuth so you can use Antigravity rate limits and access models like gemini-3-pro and claude-opus-4-5-thinking with your Google credentials.",
-   "zh_machine": ""
-  },
-  {
-   "key": "2f71c7e17e2a8d00",
-   "desc": "Curated list of awesome Android apps making use of Shizuku",
-   "zh_machine": ""
-  },
-  {
-   "key": "19e26fe3f58b0353",
-   "desc": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid ex",
-   "zh_machine": ""
-  },
-  {
-   "key": "d98b70c7424d1d9c",
-   "desc": ":notebook_with_decorative_cover: :books: A curated list of awesome resources : books, videos, articles about using Next.js (A minimalistic framework for universal server-rendered React applications)",
-   "zh_machine": ""
-  },
-  {
-   "key": "6cffa8b68bc8e40e",
-   "desc": "Vulnerability Static Analysis for Containers",
-   "zh_machine": ""
-  },
-  {
-   "key": "2f2cdb5c1d61a007",
-   "desc": "Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.",
-   "zh_machine": ""
-  },
-  {
-   "key": "3c40b9d6ea38f426",
-   "desc": "A curated list of free/libre plugins, scripts and add-ons for Godot",
-   "zh_machine": ""
-  },
-  {
-   "key": "fe7529fc2d0e63dd",
-   "desc": "The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents.",
-   "zh_machine": ""
-  },
-  {
-   "key": "c604e786f1a78872",
-   "desc": "AI Agent Engineering Platform built on an Open Source TypeScript AI Agent Framework",
-   "zh_machine": ""
-  },
-  {
-   "key": "8cbc98ca4c11ec89",
-   "desc": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-   "zh_machine": ""
-  },
-  {
-   "key": "ea704409f3b50bc5",
-   "desc": "Open Source Metering and Usage Based Billing API ⭐️ Consumption tracking, Subscription management, Pricing iterations, Payment orchestration & Revenue analytics",
-   "zh_machine": ""
-  },
-  {
-   "key": "620d18fd82441bac",
-   "desc": "A curated list of dotfiles resources.",
-   "zh_machine": ""
-  },
-  {
-   "key": "528d04659ae06cc4",
-   "desc": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
-   "zh_machine": ""
-  },
-  {
-   "key": "aadd337325ad0cc6",
-   "desc": "A curated list of Awesome Threat Intelligence resources",
-   "zh_machine": ""
-  },
-  {
-   "key": "b0623f9c079da2d8",
-   "desc": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
-   "zh_machine": "讓 AI 代理程式使用您真實登入的瀏覽器，而不會中斷您的工作。 CLI + 擴展，可跨任何支援 shell 的 AI 代理程式實現瀏覽器自動化。"
-  },
-  {
-   "key": "ab432da11c746aa2",
-   "desc": "DeFi Developer roadmap is a curated Developer handbook which includes a list of the best tools for DApps development, resources and references!",
-   "zh_machine": ""
-  },
-  {
-   "key": "eb16df0975fd3133",
-   "desc": "💮 amazing QRCode generator (supporting animated gif) - amazing 二维码生成器（支持 gif 动态图片二维码）",
-   "zh_machine": ""
-  },
-  {
-   "key": "1827d24bc74491bd",
-   "desc": "张雪峰.skill — 张雪峰的认知操作系统。高考志愿/考研/职业规划的实战思维框架。由女娲.skill生成。",
-   "zh_machine": ""
-  },
-  {
-   "key": "87c11c029111f18a",
-   "desc": "A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK)",
-   "zh_machine": ""
-  },
-  {
-   "key": "b28749cabb754d5d",
-   "desc": "DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop",
-   "zh_machine": ""
-  },
-  {
-   "key": "cc42c6aaca81505e",
-   "desc": "Simplifies creation of HTML files to serve your webpack bundles",
-   "zh_machine": ""
-  },
-  {
-   "key": "22d20b6226a3cde5",
-   "desc": "📈 A small, fast chart for time series, lines, areas, ohlc & bars",
-   "zh_machine": ""
-  },
-  {
-   "key": "85d12e558386787d",
-   "desc": "Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications",
-   "zh_machine": ""
-  },
-  {
-   "key": "b13ee4306aafb94f",
-   "desc": "Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.",
-   "zh_machine": ""
-  },
-  {
-   "key": "9e93ce6955b1cfbc",
-   "desc": "A curated list of Claude Skills.",
-   "zh_machine": ""
-  },
-  {
-   "key": "74cdc92c4b8ea273",
-   "desc": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
-   "zh_machine": "這是 Claude 的 MCP 伺服器，為其提供終端控制、檔案系統搜尋和 diff 檔案編輯功能"
-  },
-  {
-   "key": "9d8a3763c5f144b3",
-   "desc": "A list of awesome resources for tmux",
-   "zh_machine": ""
-  },
-  {
-   "key": "d1be76ca8ef73f73",
-   "desc": "Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
-   "zh_machine": ""
-  },
-  {
-   "key": "f1c7d2f5bd51d47e",
-   "desc": "OceanBase is the unified distributed database for the AI era — open-source, multi-model, one engine for your most demanding workloads.",
-   "zh_machine": ""
-  },
-  {
-   "key": "b5715f3c8fdd2a3e",
-   "desc": "🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the creative potential of the Nano banana pro(Nano banana 2) AI image model.",
-   "zh_machine": ""
-  },
-  {
-   "key": "39d85b21261cf8c4",
-   "desc": "45+ tips for getting the most out of Claude Code, from basics to advanced - includes a custom status line script and Claude Code running itself in a container. Also includes the dx plugin: skills for everyday dev workflows.",
-   "zh_machine": ""
-  },
-  {
-   "key": "c512cbf88d27a907",
-   "desc": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
-   "zh_machine": ""
-  },
-  {
-   "key": "14cd16834d9fd65a",
-   "desc": "🚀 World's largest GPT Image 2 prompt library, updated daily — 2000+ curated prompts with preview images, 16 languages. OpenAI's next-gen image model with pixel-perfect text rendering, cross-image consistency, and commercial-grade illustration. Free & open source.",
-   "zh_machine": ""
-  },
-  {
-   "key": "25b7e70ee31c1b2c",
-   "desc": "Agentic Coding for Builders who Ship",
-   "zh_machine": ""
-  },
-  {
-   "key": "73c8c706a6384de8",
-   "desc": "Tool for real-time visualization, monitoring and collaborative analysis of AI/ML experiments and live data. Supports Python, PyTorch/Torch, NumPy, TensorFlow/Keras https://visdom.dev",
-   "zh_machine": ""
-  },
-  {
-   "key": "ee9f35c53b52841f",
-   "desc": "jQuery Validation Plugin library sources",
-   "zh_machine": ""
-  },
-  {
-   "key": "ebb6c3b8bce21dc8",
-   "desc": "Astrid is a portable, capability-secure operating system for composable software.",
-   "zh_machine": ""
-  },
-  {
-   "key": "e255edfdff24998b",
-   "desc": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
-   "zh_machine": ""
-  },
-  {
-   "key": "2ef212936e7851b1",
-   "desc": "List of \"only yours\" cloud services for everyday needs :black_flag:",
-   "zh_machine": ""
-  },
-  {
-   "key": "d7b93ee9dc96001d",
-   "desc": "A curated list of delightful Bash scripts and resources.",
-   "zh_machine": ""
-  },
-  {
-   "key": "def69e2b4a655f58",
-   "desc": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
-   "zh_machine": ""
-  },
-  {
-   "key": "3d1ae31b7286b660",
-   "desc": "UAParser.js: The Essential Web Development Tool for User-Agent Detection. Detect Browsers, OS, Devices, Bots, Apps, AI Crawlers, and more. Run in Browser or Node",
-   "zh_machine": ""
-  },
-  {
-   "key": "c19ca394be37e994",
-   "desc": "微信公众号文章批量下载工具，支持评论、合集下载，支持保存html/mhtml/md/pdf/docx/csv文件，保存文章内图片、视频、音频文件，支持MCP/Skill调用",
-   "zh_machine": ""
-  },
-  {
-   "key": "8b4e94c7499cbd8d",
-   "desc": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated",
-   "zh_machine": ""
-  },
-  {
-   "key": "07229b8229b41667",
-   "desc": "A suite of plugins for legal workflows",
-   "zh_machine": ""
-  },
-  {
-   "key": "0220e3c7297c4a44",
-   "desc": "Meta-Framework of Spatiotemporal Composability",
-   "zh_machine": ""
-  },
-  {
-   "key": "63cd16f41e8e64a7",
-   "desc": "Open-source platform for building cross-platform native Mobile, Web, Desktop, and Embedded apps from a single C#/XAML codebase. Work from any IDE/CLI with Hot Reload, Visual Designer, MCPs, and Skills built for modern .NET workflows. 200M+ NuGet downloads.",
-   "zh_machine": ""
-  },
-  {
-   "key": "82b0513e9bdad576",
-   "desc": "CoreNLP: A Java suite of core NLP tools for tokenization, sentence segmentation, NER, parsing, coreference, sentiment analysis, etc.",
-   "zh_machine": ""
-  },
-  {
-   "key": "5d06d6921710fb2e",
-   "desc": "Resolve production issues, fast. An open source observability platform unifying session replays, logs, metrics, traces and errors powered by ClickHouse and OpenTelemetry.",
-   "zh_machine": ""
-  },
-  {
-   "key": "a15b915575ec82ee",
-   "desc": "A Collection of Awesome Jellyfin Plugins, Themes, Guides and More!",
-   "zh_machine": ""
-  },
-  {
-   "key": "36d1cc7961348a85",
-   "desc": "Koin - pragmatic dependency injection for Kotlin & Kotlin Multiplatform. Koin DSL or Koin Annotations (JSR-330), compile safe with the Koin Compiler Plugin.",
-   "zh_machine": ""
-  },
-  {
-   "key": "7ca8227ffdfd4d1a",
-   "desc": "ModSecurity is an open source, cross platform web application firewall (WAF) engine for Apache, IIS and Nginx. It has a robust event-based programming language which provides protection from a range of attacks against web applications and allows for HTTP traffic monitoring, logging and real-time ana",
-   "zh_machine": ""
-  },
-  {
-   "key": "4167884c3d35f3f6",
-   "desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-   "zh_machine": ""
-  },
-  {
-   "key": "501d8ae74cc814c4",
-   "desc": "🐶 Automated code review tool integrated with any code analysis tools regardless of programming language",
-   "zh_machine": ""
-  },
-  {
-   "key": "120e93945a760f66",
-   "desc": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
-   "zh_machine": ""
-  },
-  {
-   "key": "6edbc4ce327ad22e",
-   "desc": "This is a database of 300.000+ symbols containing Equities, ETFs, Funds, Indices, Currencies, Cryptocurrencies and Money Markets.",
-   "zh_machine": ""
-  },
-  {
-   "key": "09a48d2e0ff677d2",
-   "desc": "One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.",
-   "zh_machine": ""
-  },
-  {
-   "key": "53d9a56107e9cb6a",
-   "desc": "Skill + Plugin Registry for OpenClaw",
-   "zh_machine": ""
-  },
-  {
-   "key": "4469fccd02ee3655",
-   "desc": "A completion plugin for neovim coded in Lua.",
-   "zh_machine": ""
-  },
-  {
-   "key": "8644b9010f8a32b5",
-   "desc": "A declarative JavaScript library for application development using cloud services.",
-   "zh_machine": ""
-  },
-  {
-   "key": "eea6db52a070363b",
-   "desc": "Simple, Pythonic, text processing--Sentiment analysis, part-of-speech tagging, noun phrase extraction, translation, and more.",
-   "zh_machine": ""
-  },
-  {
-   "key": "bb13a55e7391eb4c",
-   "desc": "Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.",
-   "zh_machine": ""
-  },
-  {
-   "key": "5af12cd76f93c572",
-   "desc": "Python library for audio and music analysis",
-   "zh_machine": ""
-  },
-  {
-   "key": "937cede2ebb843eb",
-   "desc": "A plugin manager for Fish",
-   "zh_machine": ""
-  },
-  {
-   "key": "38c56a6d4de479e4",
-   "desc": "A powerful and user-friendly binary analysis platform!",
-   "zh_machine": ""
-  },
-  {
-   "key": "60679471587a7914",
-   "desc": "Vite plugin that reimplements the Next.js API surface — deploy anywhere",
-   "zh_machine": ""
-  },
-  {
-   "key": "bd21be219cf77ae8",
-   "desc": "pprof is a tool for visualization and analysis of profiling data",
-   "zh_machine": ""
-  },
-  {
-   "key": "954e6f5d0d114200",
-   "desc": "React-specific linting rules for ESLint",
-   "zh_machine": ""
-  },
-  {
-   "key": "9cf8a6ee675b4195",
-   "desc": "🔥 A collection of Firebase plugins for Flutter apps.",
-   "zh_machine": ""
-  },
-  {
-   "key": "43dcc784c45dda5c",
-   "desc": "3,400+ curated icons and logos for dashboards and AI agents. SVG, PNG and WEBP on a free CDN, plus an MCP server for Claude Code, Codex, ChatGPT, Cursor, Hermes and OpenClaw.",
-   "zh_machine": ""
-  },
-  {
-   "key": "75fa5cfd4c4db9a4",
-   "desc": "JUCE is an open-source cross-platform C++ application framework for desktop and mobile applications, including VST, VST3, AU, AUv3, LV2 and AAX audio plug-ins.",
-   "zh_machine": ""
-  },
-  {
-   "key": "369af8e3ae9e4be3",
-   "desc": "The open-source alternative to Webflow, Framer and WordPress. Agentic self-hosted visual CMS outputting clean static pages. Users, roles, plugins, content, database, it's all there.",
-   "zh_machine": "Webflow、Framer 和 WordPress 的開源替代品。代理自託管可視化 CMS，輸出乾淨的靜態頁面。用戶、角色、外掛、內容、資料庫，一切都在那裡。"
-  },
-  {
-   "key": "9d6c9a2ba81101a5",
-   "desc": "Unity / XNA game patcher and plugin framework",
-   "zh_machine": ""
-  },
-  {
-   "key": "801fb0a27631007a",
-   "desc": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
-   "zh_machine": ""
-  },
-  {
-   "key": "86d4ec1ac11aa4dc",
-   "desc": "An open-source storage framework that enables building a Lakehouse architecture with compute engines including Spark, PrestoDB, Flink, Trino, and Hive and APIs",
-   "zh_machine": ""
-  },
-  {
-   "key": "b4684494de94fbb9",
-   "desc": "Source control for agents. Use multiple coding agents, track their changes and query them in one place",
-   "zh_machine": ""
-  },
-  {
-   "key": "73a208bcb2aa4260",
-   "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-   "zh_machine": ""
-  },
-  {
-   "key": "8466b79bad2b74b2",
-   "desc": "markdown processor powered by plugins part of the @unifiedjs collective",
-   "zh_machine": ""
-  },
-  {
-   "key": "c5df64dfbbf77fa5",
-   "desc": "Self-hosted multi-protocol AI API proxy for Antigravity, Codex, Grok, Kiro, OpenAI, Claude, and custom providers. Supports OpenAI-compatible API, Claude API, Gemini protocol conversion, GPT, Grok Build, Claude Opus, Gemini Pro, Kimi, MiniMax, provider pools, smart routing, and automatic failover.",
-   "zh_machine": ""
-  },
-  {
-   "key": "08e1da5b851855cc",
-   "desc": "A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .",
-   "zh_machine": ""
-  },
-  {
-   "key": "3bcaca398718bffa",
-   "desc": "Ever® Gauzy™ - Open Business Management Platform (ERP/CRM/HRM/ATS/PM) - https://gauzy.co",
-   "zh_machine": "Ever® Gauzy™ - 開放式業務管理平台 (ERP/CRM/HRM/ATS/PM) - https://gauzy.co"
-  },
-  {
-   "key": "e9b3b6a3544c6faf",
-   "desc": "A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用即走的翻译、OCR工具",
-   "zh_machine": ""
-  },
-  {
-   "key": "78de0fd7111f5ec1",
-   "desc": "PDF2zh for Zotero | Zotero PDF中文翻译插件",
-   "zh_machine": ""
-  },
-  {
-   "key": "5ab4d865906a3839",
-   "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
-   "zh_machine": ""
-  },
-  {
-   "key": "de0a495c958e5262",
-   "desc": "Tsunami is a general purpose network security scanner with an extensible plugin system for detecting high severity vulnerabilities with high confidence.",
-   "zh_machine": ""
-  },
-  {
-   "key": "6fe18d9a0e55fd65",
-   "desc": "Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more",
-   "zh_machine": ""
-  },
-  {
-   "key": "7a083b80748b1332",
-   "desc": "《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验",
-   "zh_machine": ""
-  },
-  {
-   "key": "e287152cdd0aedb8",
-   "desc": "OpenAI Plugins",
-   "zh_machine": "OpenAI 插件"
-  },
-  {
-   "key": "bff8546d93c409b6",
-   "desc": "🤯 High-performance PHP application server, process manager written in Go and powered with plugins",
-   "zh_machine": ""
-  },
-  {
-   "key": "156b9c531ff496c9",
-   "desc": "Codebase intelligence for AI and humans: code health scores, auto-generated docs, git analytics, dead code detection, and architectural decisions via MCP.",
-   "zh_machine": ""
-  },
-  {
-   "key": "bd72347c85f195d6",
-   "desc": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins",
-   "zh_machine": "本地優先的 AI 編碼代理桌面：Electron + Rust 主機核心 + pi Agent Harness + 使用者可安裝的插件"
-  },
-  {
-   "key": "69fd0f823e13d14c",
-   "desc": "A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon.",
-   "zh_machine": ""
-  },
-  {
-   "key": "ba3e5405772ee570",
-   "desc": "The plugin manager for zsh.",
-   "zh_machine": ""
-  },
-  {
-   "key": "716e70cc451981eb",
-   "desc": "🏙  A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.",
-   "zh_machine": ""
-  },
-  {
-   "key": "c1249ddfce87cfd7",
-   "desc": "Zeek is a powerful network analysis framework that is much different from the typical IDS you may know.",
-   "zh_machine": ""
-  },
-  {
-   "key": "ae18b7a1022cb96f",
-   "desc": "🚀 Awesome Tauri Apps, Plugins and Resources",
-   "zh_machine": ""
-  },
-  {
-   "key": "ae2c9baf563852d9",
-   "desc": "Coroot is an open-source observability and APM tool with AI-powered Root Cause Analysis. It combines metrics, logs, traces, continuous profiling, and SLO-based alerting with predefined dashboards and inspections.",
+   "key": "86a8e873e6b27e96",
+   "desc": "Everything about note management. All in Zotero.",
    "zh_machine": ""
   },
   {
@@ -1127,9 +67,9 @@
    "zh_machine": ""
   },
   {
-   "key": "16f740d4ed289ded",
-   "desc": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
-   "zh_machine": "🛡️ BLA（bla-agents / Blind LLM Agents） - 開源 Blue Defense MCP 伺服器和 CLI，保護 JS/TS、Electron ASAR、WASM、Python、本機二進位檔案、SQLite、GGUF/Safetensors 和 Android DEX 免受 AI 逆向工程代理程式 (REA) 的影響。"
+   "key": "6cfe6be7ce159d74",
+   "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+   "zh_machine": ""
   },
   {
    "key": "51fee0aa5dd0f4b2",
@@ -1147,13 +87,13 @@
    "zh_machine": ""
   },
   {
-   "key": "1c006d4c82e80fb1",
-   "desc": "A static analysis security vulnerability scanner for Ruby on Rails applications",
+   "key": "1f89475f6e8ce5d1",
+   "desc": "🔥 基于大模型和 RAG 的智能问数系统，对话式数据分析神器。Text-to-SQL Generation via LLMs using RAG.",
    "zh_machine": ""
   },
   {
-   "key": "1f89475f6e8ce5d1",
-   "desc": "🔥 基于大模型和 RAG 的智能问数系统，对话式数据分析神器。Text-to-SQL Generation via LLMs using RAG.",
+   "key": "1c006d4c82e80fb1",
+   "desc": "A static analysis security vulnerability scanner for Ruby on Rails applications",
    "zh_machine": ""
   },
   {
@@ -1177,11 +117,6 @@
    "zh_machine": ""
   },
   {
-   "key": "8325aa6cbbf4deb5",
-   "desc": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
-   "zh_machine": ""
-  },
-  {
    "key": "ac7d98ff36f23084",
    "desc": "一款轻量级、高度可定制的 Windows桌面和任务栏硬件性能监控工具，支持监测 CPU、GPU、内存、磁盘、网速、FPS 计数、插件扩展及内存清理。A lightweight, customizable hardware monitor for the Windows desktop & taskbar. Features CPU/GPU/RAM/Network monitoring, FPS counter, plugin support, and memory optimization.",
    "zh_machine": ""
@@ -1197,13 +132,13 @@
    "zh_machine": ""
   },
   {
-   "key": "2e8dc1d93c12eb6d",
-   "desc": "The user infrastructure platform. You choose the frontend, backend, and database. Hexclave handles everything else.",
+   "key": "087c4e91e6530269",
+   "desc": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
    "zh_machine": ""
   },
   {
-   "key": "087c4e91e6530269",
-   "desc": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
+   "key": "2e8dc1d93c12eb6d",
+   "desc": "The user infrastructure platform. You choose the frontend, backend, and database. Hexclave handles everything else.",
    "zh_machine": ""
   },
   {
@@ -1217,13 +152,13 @@
    "zh_machine": ""
   },
   {
-   "key": "effb9a6d233b62e3",
-   "desc": "MusicPlayer2是一款功能强大的本地音乐播放软件，旨在为用户提供最佳的本地音乐播放体验。它支持歌词显示、歌词卡拉OK样式显示、歌词在线下载、歌词编辑、歌曲标签识别、专辑封面显示、专辑封面在线下载、频谱分析、音效设置、任务栏缩略图按钮、主题颜色、格式转换等功能，支持高度自定义的界面布局，支持多种播放内核（BASS和FFMpeg）。播放器支持大部分常见的音频格式。",
+   "key": "ab480584077c9976",
+   "desc": "🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market.",
    "zh_machine": ""
   },
   {
-   "key": "ab480584077c9976",
-   "desc": "🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market.",
+   "key": "effb9a6d233b62e3",
+   "desc": "MusicPlayer2是一款功能强大的本地音乐播放软件，旨在为用户提供最佳的本地音乐播放体验。它支持歌词显示、歌词卡拉OK样式显示、歌词在线下载、歌词编辑、歌曲标签识别、专辑封面显示、专辑封面在线下载、频谱分析、音效设置、任务栏缩略图按钮、主题颜色、格式转换等功能，支持高度自定义的界面布局，支持多种播放内核（BASS和FFMpeg）。播放器支持大部分常见的音频格式。",
    "zh_machine": ""
   },
   {
@@ -1232,19 +167,24 @@
    "zh_machine": ""
   },
   {
+   "key": "db995377b52539c2",
+   "desc": "🍀 Local git statistics including GitHub-like contributions calendars.",
+   "zh_machine": ""
+  },
+  {
    "key": "18b5007a6f5b1b80",
    "desc": "⚗️ Adds code analysis to Laravel improving developer productivity and code quality.",
    "zh_machine": ""
   },
   {
-   "key": "ff05de5da1040d07",
-   "desc": "一款跳过小电视视频中恰饭片段的浏览器插件，移植自 SponsorBlock。A browser extension to skip sponsored segments in videos, ported from the SponsorBlock",
+   "key": "27f7327574e9470e",
+   "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
    "zh_machine": ""
   },
   {
-   "key": "61aca58b1553641c",
-   "desc": "Turn off Apple Intelligence and delete its models on your Mac. Optional tweaks for analytics, ads and pop-ups. A native app and CLI, and every change can be undone.",
-   "zh_machine": ""
+   "key": "f1b469330e92fb4f",
+   "desc": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
+   "zh_machine": "免費克勞德技能：病毒式動畫故事短片（3D 世界中的 2D 角色）與 Three.js + Remotion"
   },
   {
    "key": "62c664c714a45819",
@@ -1257,18 +197,8 @@
    "zh_machine": ""
   },
   {
-   "key": "6b76a2aceb0f6969",
-   "desc": "Matt Pocock skills 的简体中文本地化：人工审核每一次更新，定期同步上游，支持 Claude、Codex 和 DSH 插件。",
-   "zh_machine": ""
-  },
-  {
    "key": "b59e287e0e29a514",
    "desc": "🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓",
-   "zh_machine": ""
-  },
-  {
-   "key": "af5071d757746701",
-   "desc": "Cloud-native SIEM for intelligent security analytics for your entire enterprise.",
    "zh_machine": ""
   },
   {
@@ -1277,18 +207,13 @@
    "zh_machine": ""
   },
   {
+   "key": "af5071d757746701",
+   "desc": "Cloud-native SIEM for intelligent security analytics for your entire enterprise.",
+   "zh_machine": ""
+  },
+  {
    "key": "e4bfdb4d13904192",
    "desc": "Python Audio Analysis Library: Feature Extraction, Classification, Segmentation and Applications",
-   "zh_machine": ""
-  },
-  {
-   "key": "c7f7301d83aee581",
-   "desc": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
-   "zh_machine": ""
-  },
-  {
-   "key": "2917b451ccedb728",
-   "desc": "TypeScript Compiler API wrapper for static analysis and programmatic code changes.",
    "zh_machine": ""
   },
   {
@@ -1307,11 +232,6 @@
    "zh_machine": ""
   },
   {
-   "key": "f1b469330e92fb4f",
-   "desc": "Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion",
-   "zh_machine": "免費克勞德技能：病毒式動畫故事短片（3D 世界中的 2D 角色）與 Three.js + Remotion"
-  },
-  {
    "key": "606079502c454b50",
    "desc": "面试鸭 - 持续维护的程序员面试题库，1 万多道企业高频面试真题与大厂面试官打磨的题解，帮你拿到满意 offer！⭐️ 2026 最新 AI 大模型面试题、AI 应用开发面试题、AI Agent 面试题、RAG 面试题、Java 后端面试题、前端面试题，以及 Python、Go、C++、MySQL、Redis、Spring、JVM、计算机网络、操作系统、系统设计、场景题、测试、运维等 300+ 题库，覆盖八股文和大厂面经。网页 / 小程序 / IDE 插件多端刷题 💎 开源版为 React + Node.js + 云开发全栈项目 by 程序员鱼皮",
    "zh_machine": ""
@@ -1327,14 +247,19 @@
    "zh_machine": ""
   },
   {
-   "key": "465647fbd454eb48",
-   "desc": "Chat Demo",
-   "zh_machine": "聊天演示"
-  },
-  {
    "key": "1aa0bbb6979c581d",
    "desc": "DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。",
    "zh_machine": ""
+  },
+  {
+   "key": "328417067c4c1861",
+   "desc": "斗鱼直播间增强插件（Tampermonkey）",
+   "zh_machine": ""
+  },
+  {
+   "key": "0f5a85d49aec074a",
+   "desc": "🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and",
+   "zh_machine": "🤖 開源、本地優先的 Grok Bot、OpenAIdots 和 Claude Duet 的替代品。您可以在任何型號上使用您自己的 AI 機器人：GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 以及透過一個 Modelflare 鍵即可使用的 70 多個機器人。透過應用程式、微信或飛書聯繫他們；他們會記住您，在後台工作，運行命令並"
   },
   {
    "key": "07bfcd820a797e79",
@@ -1347,28 +272,8 @@
    "zh_machine": ""
   },
   {
-   "key": "6001c0e440d87d62",
-   "desc": "Zotero AI 插件 | Zotero PDF 全文对照翻译 · 期刊分区显示 · AI 精读与综述写作 (Zotero 7–10)",
-   "zh_machine": ""
-  },
-  {
-   "key": "0f5a85d49aec074a",
-   "desc": "🤖 Open-source, local-first alternative to Grok Bot, OpenAI dots and Claude Duet. Your own AI bots on any model: GPT, Claude, Gemini, Grok, DeepSeek, Kimi, GLM and 70+ more through one Modelflare key. Reach them in the app, WeChat or Feishu; they remember you, work in the background, run commands and",
-   "zh_machine": "🤖 開源、本地優先的 Grok Bot、OpenAIdots 和 Claude Duet 的替代品。您可以在任何型號上使用您自己的 AI 機器人：GPT、Claude、Gemini、Grok、DeepSeek、Kimi、GLM 以及透過一個 Modelflare 鍵即可使用的 70 多個機器人。透過應用程式、微信或飛書聯繫他們；他們會記住您，在後台工作，運行命令並"
-  },
-  {
    "key": "38dfb7dfcbd4cb7f",
    "desc": "【免费社区版】【企业版】Webfunny是一款集全链路监控和用户行为分析（埋点）系统于一体的大数据分析系统，我们致力于解决线上的疑难杂症和精细化分析业务数据；监控系统面向技术、埋点系统面向业务，两者配合使用，相得益彰。",
-   "zh_machine": ""
-  },
-  {
-   "key": "938c492c8b5b705c",
-   "desc": "yii2 ( PHP ) fecmall（fecshop） core code used for ecommerce shop 多语言多货币多入口的开源电商 B2C 商城，支持移动端vue, app, html5，微信小程序微店，微信小程序商城等",
-   "zh_machine": ""
-  },
-  {
-   "key": "eb51e6aec5e82198",
-   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
    "zh_machine": ""
   },
   {
@@ -1387,13 +292,13 @@
    "zh_machine": ""
   },
   {
-   "key": "860d71aa64e05945",
-   "desc": "迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various scenarios like generate posters, making design easier!",
+   "key": "f6b550fac2f7334c",
+   "desc": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint fi",
    "zh_machine": ""
   },
   {
-   "key": "f6b550fac2f7334c",
-   "desc": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint fi",
+   "key": "860d71aa64e05945",
+   "desc": "迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various scenarios like generate posters, making design easier!",
    "zh_machine": ""
   },
   {
@@ -1402,8 +307,8 @@
    "zh_machine": ""
   },
   {
-   "key": "239f2bbb592f09e4",
-   "desc": "DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI数据分析师，自动分析大量数据，一键生成专业分析报告！",
+   "key": "459047d5a6fd521a",
+   "desc": "A highly performant e-commerce template using Next.js",
    "zh_machine": ""
   },
   {
@@ -1412,13 +317,13 @@
    "zh_machine": ""
   },
   {
-   "key": "29fc8a7aed1ac7f4",
-   "desc": "The FlutterShop template makes it easier to develop an e-commerce app using Flutter. It includes all the necessary pages to build a shopping app for both Android and iOS using flutter.",
+   "key": "239f2bbb592f09e4",
+   "desc": "DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI数据分析师，自动分析大量数据，一键生成专业分析报告！",
    "zh_machine": ""
   },
   {
-   "key": "846a496466947733",
-   "desc": "同花顺官方 A股金融数据服务，提供股票实时行情、历史行情、财务报表、指数、板块、涨停等数据，适用于 AI Agent、量化研究和应用开发，支持 API、MCP、CLI 和 Python。Official Tonghuashun (HiThink) A-share financial data service providing real-time and historical stock market data, financial statements, indices, sectors and limit-up data for AI agents, quantitative resear",
+   "key": "29fc8a7aed1ac7f4",
+   "desc": "The FlutterShop template makes it easier to develop an e-commerce app using Flutter. It includes all the necessary pages to build a shopping app for both Android and iOS using flutter.",
    "zh_machine": ""
   },
   {
@@ -1437,13 +342,13 @@
    "zh_machine": "用於資料科學的 Python 資源精選清單。"
   },
   {
-   "key": "e40506844048d176",
-   "desc": "A Claude Code skill that turns any machine into a 3D simulator you can take apart",
-   "zh_machine": "Claude Code 技能可將任何機器變成可以拆解的 3D 模擬器"
-  },
-  {
    "key": "c88969657d3a38fb",
    "desc": "🌈 一个专注于前端视觉效果的集合应用，包含CSS动效、Canvas动画、Three.js3D、人工智能应用等上百个案例（持续更新）",
+   "zh_machine": ""
+  },
+  {
+   "key": "b7f50e0c0463afd2",
+   "desc": "微信 4.x 数据库解密与分析，支持实时更新、聊天记录与朋友圈导出、年度总结。",
    "zh_machine": ""
   },
   {
@@ -1457,14 +362,9 @@
    "zh_machine": ""
   },
   {
-   "key": "b7f50e0c0463afd2",
-   "desc": "微信 4.x 数据库解密与分析，支持实时更新、聊天记录与朋友圈导出、年度总结。",
+   "key": "349d43b86db32fba",
+   "desc": "Skills for AI coding agents.",
    "zh_machine": ""
-  },
-  {
-   "key": "916b89161b6c6010",
-   "desc": "The agent skills I use every day. Works with Claude Code and Codex.",
-   "zh_machine": "我每天使用的代理技能。與 Claude Code 和 Codex 一起使用。"
   },
   {
    "key": "f25cd88529809113",
@@ -1482,13 +382,8 @@
    "zh_machine": ""
   },
   {
-   "key": "349d43b86db32fba",
-   "desc": "Skills for AI coding agents.",
-   "zh_machine": ""
-  },
-  {
-   "key": "fab723618bcbbb61",
-   "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+   "key": "57867a8884d04162",
+   "desc": "Data Science Roadmap from A to Z",
    "zh_machine": ""
   },
   {
@@ -1517,16 +412,6 @@
    "zh_machine": ""
   },
   {
-   "key": "899872f11e390abd",
-   "desc": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
-   "zh_machine": "私人人工智慧會議記錄保留在您的電腦上。沒有會議機器人。適用於 Mac、Windows 和 Linux 的免費開源軟體。格蘭諾拉麥片、水獺和螢火蟲的替代品。"
-  },
-  {
-   "key": "6d3543dc048e9aa9",
-   "desc": "https://checkcc.org  是一个 Claude 运行环境检测与账号风险分析工具，面向正在注册 Claude 账号、订阅 Claude Pro、申请 Claude API、使用 Claude Code，或担心 Claude 封号、账号受限、订阅失败的用户。",
-   "zh_machine": ""
-  },
-  {
    "key": "010bfb9134081287",
    "desc": "Corda is an open source blockchain project, designed for business from the start. Only Corda allows you to build interoperable blockchain networks that transact in strict privacy. Corda's smart contract technology allows businesses to transact directly, with value.",
    "zh_machine": ""
@@ -1547,8 +432,8 @@
    "zh_machine": ""
   },
   {
-   "key": "7b4e942f3694c7a6",
-   "desc": "Windrecorder is a memory search app by records everything on your screen in small size, to let you rewind what you have seen, query through OCR text or image description, and get activity statistics, like Microsoft's Windows Recall or Rewind.",
+   "key": "db391a2cdbdc4aff",
+   "desc": "Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存",
    "zh_machine": ""
   },
   {
@@ -1557,8 +442,8 @@
    "zh_machine": ""
   },
   {
-   "key": "db391a2cdbdc4aff",
-   "desc": "Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存",
+   "key": "7b4e942f3694c7a6",
+   "desc": "Windrecorder is a memory search app by records everything on your screen in small size, to let you rewind what you have seen, query through OCR text or image description, and get activity statistics, like Microsoft's Windows Recall or Rewind.",
    "zh_machine": ""
   },
   {
@@ -1567,13 +452,13 @@
    "zh_machine": ""
   },
   {
-   "key": "24ed72116a53031a",
-   "desc": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
+   "key": "155d3fa937ffd8c9",
+   "desc": "Blazing-fast, Neuro-symbolic Data-Wrangling toolkit",
    "zh_machine": ""
   },
   {
-   "key": "155d3fa937ffd8c9",
-   "desc": "Blazing-fast, Neuro-symbolic Data-Wrangling toolkit",
+   "key": "24ed72116a53031a",
+   "desc": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
    "zh_machine": ""
   },
   {
@@ -1599,6 +484,11 @@
   {
    "key": "8be34c77fd23a017",
    "desc": "你的全网内容推荐 Personal Agent：开源、跑在你自己电脑上，持续理解你，替你从 B站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个平台和任意网站找值得看的内容（支持 DeepSeek Harness 插件）。| Your personal agent for content recommendation across the web: open source, runs on your machine, learns who you are, and finds what's worth your time across 14 platforms.",
+   "zh_machine": ""
+  },
+  {
+   "key": "e2efb752612abc92",
+   "desc": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lo",
    "zh_machine": ""
   },
   {
@@ -1657,13 +547,13 @@
    "zh_machine": ""
   },
   {
-   "key": "7c83fea98b82b5db",
-   "desc": "毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。",
+   "key": "52d9da72e1813ac3",
+   "desc": "基于 Spring Boot 4.1、Java 25、Spring AI 2.0、React、PostgreSQL/pgvector、Redis 和 RustFS 构建的开源 AI 面试平台，支持简历智能分析、模拟面试、语音面试和知识库 RAG。",
    "zh_machine": ""
   },
   {
-   "key": "52d9da72e1813ac3",
-   "desc": "基于 Spring Boot 4.1、Java 25、Spring AI 2.0、React、PostgreSQL/pgvector、Redis 和 RustFS 构建的开源 AI 面试平台，支持简历智能分析、模拟面试、语音面试和知识库 RAG。",
+   "key": "7c83fea98b82b5db",
+   "desc": "毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。",
    "zh_machine": ""
   },
   {
@@ -1677,13 +567,13 @@
    "zh_machine": ""
   },
   {
-   "key": "1af1c6a5f4e59e7b",
-   "desc": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+   "key": "aa504fb6b94809cf",
+   "desc": "Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions",
    "zh_machine": ""
   },
   {
-   "key": "aa504fb6b94809cf",
-   "desc": "Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions",
+   "key": "539f403a0fe5f0fb",
+   "desc": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
    "zh_machine": ""
   },
   {
@@ -1694,16 +584,6 @@
   {
    "key": "ba7ed3f3c1fd8b07",
    "desc": "基于QuantumultX，Loon，Surge的配置重写，脚本，插件",
-   "zh_machine": ""
-  },
-  {
-   "key": "810220124781832a",
-   "desc": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-   "zh_machine": ""
-  },
-  {
-   "key": "39b4d8bd0e42cdf2",
-   "desc": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.",
    "zh_machine": ""
   },
   {
@@ -1727,18 +607,8 @@
    "zh_machine": ""
   },
   {
-   "key": "4fe1d575d8a900fa",
-   "desc": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.",
-   "zh_machine": "用程式碼製作的電影。短片、YouTube 長影片、廣告、解說和音樂影片：AI 編碼代理程式編寫腳本、用程式碼建立每一幀、設計聲音並為您提供 MP4。"
-  },
-  {
    "key": "3b46f948e3106565",
    "desc": "Statistical and Algorithmic Investing Strategies for Everyone",
-   "zh_machine": ""
-  },
-  {
-   "key": "6d5d05789b1a30ba",
-   "desc": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
    "zh_machine": ""
   },
   {
@@ -1762,18 +632,13 @@
    "zh_machine": ""
   },
   {
-   "key": "7ff3361aa9291c92",
-   "desc": "A Laravel package to retrieve pageviews and other data from Google Analytics",
-   "zh_machine": ""
-  },
-  {
-   "key": "10ec47e78dcfb00b",
-   "desc": "CookieCloud是一个和自架服务器同步浏览器Cookie和LocalStorage的小工具，支持端对端加密，可设定同步时间间隔。本仓库包含了插件和服务器端源码。CookieCloud is a small tool for synchronizing browser cookies and LocalStorage with a self-hosted server. It supports end-to-end encryption and allows for setting the synchronization interval. This repository contains",
-   "zh_machine": ""
-  },
-  {
    "key": "776fe6ce37d46546",
    "desc": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
+   "zh_machine": ""
+  },
+  {
+   "key": "7ff3361aa9291c92",
+   "desc": "A Laravel package to retrieve pageviews and other data from Google Analytics",
    "zh_machine": ""
   },
   {
@@ -1782,28 +647,13 @@
    "zh_machine": ""
   },
   {
+   "key": "10ec47e78dcfb00b",
+   "desc": "CookieCloud是一个和自架服务器同步浏览器Cookie和LocalStorage的小工具，支持端对端加密，可设定同步时间间隔。本仓库包含了插件和服务器端源码。CookieCloud is a small tool for synchronizing browser cookies and LocalStorage with a self-hosted server. It supports end-to-end encryption and allows for setting the synchronization interval. This repository contains",
+   "zh_machine": ""
+  },
+  {
    "key": "0c61c9b733fdef04",
    "desc": "面向 A 股日K、分钟K与ETF分钟数据的本地量化引擎，集成增量同步、本地缓存、复权、批量查询、回测与指标计算。",
-   "zh_machine": ""
-  },
-  {
-   "key": "167d32f88b8f0479",
-   "desc": "Offline knowledge AI, maps and videos for survival and rebuilding",
-   "zh_machine": ""
-  },
-  {
-   "key": "8be52a8972d11637",
-   "desc": "腾讯 CodeBuddy 账号池管理控制台，内置 OpenAI 兼容反代网关：扫码批量纳管账号、定时签到与保活、密钥分组分发、IP 与模型白名单、调用日志与用量统计；支持带签名校验的一键更新。",
-   "zh_machine": ""
-  },
-  {
-   "key": "f8caaaed4c43fe2b",
-   "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-   "zh_machine": "在任何硬體和量化上爬山本地 LLM 服務速度（解碼、推測解碼、預填充、KV、啟動、TTFT）的代理技能"
-  },
-  {
-   "key": "03a9f8f945612498",
-   "desc": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
    "zh_machine": ""
   },
   {
@@ -1812,24 +662,19 @@
    "zh_machine": ""
   },
   {
-   "key": "51343a1f2054f1a7",
-   "desc": "Free open source office suite with business productivity tools: document and project management, CRM, mail aggregator.",
+   "key": "3febac0f2b34e196",
+   "desc": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
    "zh_machine": ""
   },
   {
-   "key": "539f403a0fe5f0fb",
-   "desc": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
+   "key": "51343a1f2054f1a7",
+   "desc": "Free open source office suite with business productivity tools: document and project management, CRM, mail aggregator.",
    "zh_machine": ""
   },
   {
    "key": "35cea595cd471b1f",
    "desc": "Tianji: Insight into everything, Website Analytics + Uptime Monitor + Server Status. not only another GA alternatives",
    "zh_machine": ""
-  },
-  {
-   "key": "781b4e5abae28c2c",
-   "desc": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
-   "zh_machine": "代理技巧：用一句話描述你的堆疊，獲得帶有官方標誌的架構圖"
   },
   {
    "key": "ea9b4759c2e1ee29",
@@ -1842,13 +687,13 @@
    "zh_machine": ""
   },
   {
-   "key": "15cf287ceeff84e5",
-   "desc": "SaaS Boilerplate - Open Source and free SaaS stack that lets you build SaaS products faster in React, Django and AWS. Focus on essential business logic instead of coding repeatable features!",
+   "key": "92bddeb68d564537",
+   "desc": "A well tested and comprehensive Golang statistics library package with no dependencies.",
    "zh_machine": ""
   },
   {
-   "key": "92bddeb68d564537",
-   "desc": "A well tested and comprehensive Golang statistics library package with no dependencies.",
+   "key": "15cf287ceeff84e5",
+   "desc": "SaaS Boilerplate - Open Source and free SaaS stack that lets you build SaaS products faster in React, Django and AWS. Focus on essential business logic instead of coding repeatable features!",
    "zh_machine": ""
   },
   {
@@ -1857,18 +702,13 @@
    "zh_machine": ""
   },
   {
-   "key": "fd0ad022175c4b56",
-   "desc": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
-   "zh_machine": "讓 AI 使用您的 iPhone 或 Android 手機，讓您參與循環：來自 macOS、Windows 或 Linux 的任何 MCP 代理，或 Pinky 本身，就在手機上。"
+   "key": "3dc0c9b6cd8a933f",
+   "desc": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
+   "zh_machine": ""
   },
   {
    "key": "d8999688e6097175",
    "desc": "A media streaming server based on nginx-rtmp-module. In addtion to the features nginx-rtmp-module provides, HTTP-FLV, GOP cache, VHosts (one IP for multi domain names) and JSON style statistics are supported now.",
-   "zh_machine": ""
-  },
-  {
-   "key": "3dc0c9b6cd8a933f",
-   "desc": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
    "zh_machine": ""
   },
   {
@@ -1882,6 +722,11 @@
    "zh_machine": ""
   },
   {
+   "key": "d3b4b805fc5bb6ea",
+   "desc": "AndroidStudio中文插件(官方修改版本）",
+   "zh_machine": ""
+  },
+  {
    "key": "36b3da5ac05d4449",
    "desc": "Kotlin Multiplatform lifecycle-aware business logic components (aka BLoCs) with routing (navigation) and pluggable UI (Jetpack Compose, SwiftUI, JS React, etc.)",
    "zh_machine": ""
@@ -1892,23 +737,8 @@
    "zh_machine": ""
   },
   {
-   "key": "d3b4b805fc5bb6ea",
-   "desc": "AndroidStudio中文插件(官方修改版本）",
-   "zh_machine": ""
-  },
-  {
-   "key": "755a789ce8ff73c9",
-   "desc": "The first fruit of the Nüwa tree — an autonomous AI pentest legion (634-team champion, 8h unattended, 1B tokens beat 4.5B). Not just a tool: evolvable by design. Grow your own fruit on the Nüwa Foundation (Create/Language/History).",
-   "zh_machine": ""
-  },
-  {
    "key": "afb49b3eefc1ccf3",
    "desc": "HyperFormula is a headless spreadsheet for business web apps. It comes with over 400 formulas, CRUD operations, undo-redo, clipboard support, and sorting.",
-   "zh_machine": ""
-  },
-  {
-   "key": "70c068cc8d124ef3",
-   "desc": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
    "zh_machine": ""
   },
   {
@@ -1917,23 +747,18 @@
    "zh_machine": ""
   },
   {
+   "key": "a511a24219c587c8",
+   "desc": "Rust for native business logic, Flutter for flexible and beautiful GUI",
+   "zh_machine": ""
+  },
+  {
    "key": "f9320e99e50ead21",
    "desc": "A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access.",
    "zh_machine": ""
   },
   {
-   "key": "517d3372077be78a",
-   "desc": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-   "zh_machine": ""
-  },
-  {
-   "key": "c88ecbff125b9476",
-   "desc": "它是一个工作流。可快速构建 可选docker、可选1G~4G固件大小的 immortalWrt。它相当于一个云端的ImageBuilder,属于构建的范畴,不算是编译。目前也支持第三方插件的按需集成。",
-   "zh_machine": ""
-  },
-  {
-   "key": "092c456faa3654d4",
-   "desc": "🎵 插件化、无广告的免费音乐服务器",
+   "key": "22398815bc08699c",
+   "desc": "Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTube, X) to CSV. No API key, runs locally. 2,068 leads in 19 min from one home IP. Flags who already pays for Meta or Googl",
    "zh_machine": ""
   },
   {
@@ -1947,11 +772,6 @@
    "zh_machine": ""
   },
   {
-   "key": "22398815bc08699c",
-   "desc": "Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTube, X) to CSV. No API key, runs locally. 2,068 leads in 19 min from one home IP. Flags who already pays for Meta or Googl",
-   "zh_machine": ""
-  },
-  {
    "key": "bb6d3e3be7a33a50",
    "desc": "Simple and powerful Unity3d game workflow!  简单、高效、高度工业化的商业级unity3d 工作流。",
    "zh_machine": ""
@@ -1962,28 +782,28 @@
    "zh_machine": ""
   },
   {
-   "key": "3febac0f2b34e196",
-   "desc": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-   "zh_machine": ""
-  },
-  {
    "key": "e567c90ef062692a",
    "desc": "Boss直聘助手-优化UI去除广告,批量投递简历,高级筛选,GPT自动打招呼,多账号管理...",
    "zh_machine": ""
   },
   {
-   "key": "c23ba7a1ab64333c",
-   "desc": "KuroCat (唯一官网 kurocat.org) — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android)",
+   "key": "a7f7651061622526",
+   "desc": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港股/美股的 AI 盯盘、持仓分析、实时提醒与自动报告。",
    "zh_machine": ""
   },
   {
-   "key": "3acfbb7da3c7fab9",
-   "desc": "📈 Beautiful, high-performance Graphs and Charts for React Native built with Skia",
+   "key": "aced8f0070515adf",
+   "desc": "cubestudio开源云原生一站式机器学习/深度学习/大模型AI平台/MaaS/mlops/人工智能平台/训推平台，算法全链路流程，多租户，算力租赁平台，token中转，拖拉拽任务流pipeline编排，多机多卡分布式训练，超参搜索，推理服务，VGPU虚拟化，云边端协同，边缘计算，自动化标注平台，deepseek等大模型sft微调/奖励模型/强化学习训练，vllm/ollama/mindie大模型多机推理，私有知识库llmops智能体，AI模型市场，支持国产异构算力调度,昇腾/寒武纪/海光/摩尔/沐曦等，支持ib/roce/RDMA，信创支持",
    "zh_machine": ""
   },
   {
    "key": "517f90c1a61aee97",
    "desc": "Pi-hole Dashboard for stats and more",
+   "zh_machine": ""
+  },
+  {
+   "key": "3acfbb7da3c7fab9",
+   "desc": "📈 Beautiful, high-performance Graphs and Charts for React Native built with Skia",
    "zh_machine": ""
   },
   {
@@ -1997,8 +817,1043 @@
    "zh_machine": ""
   },
   {
-   "key": "aced8f0070515adf",
-   "desc": "cubestudio开源云原生一站式机器学习/深度学习/大模型AI平台/MaaS/mlops/人工智能平台/训推平台，算法全链路流程，多租户，算力租赁平台，token中转，拖拉拽任务流pipeline编排，多机多卡分布式训练，超参搜索，推理服务，VGPU虚拟化，云边端协同，边缘计算，自动化标注平台，deepseek等大模型sft微调/奖励模型/强化学习训练，vllm/ollama/mindie大模型多机推理，私有知识库llmops智能体，AI模型市场，支持国产异构算力调度,昇腾/寒武纪/海光/摩尔/沐曦等，支持ib/roce/RDMA，信创支持",
+   "key": "41d407c2b2d4922d",
+   "desc": "⚡ 需求分析效率提升 200%！全球首个为 AI 编程时代设计的团队协作 MCP 服务器，自动分析需求自动编写前后端代码，下载切图",
+   "zh_machine": ""
+  },
+  {
+   "key": "319d3d2598d7f024",
+   "desc": "🚀你的私人数据分析助手。通过对话式交互，自动生成可视化报表与商业洞察，让数据决策变得像聊天一样简单。  🚀 Your personal data analysis assistant. Say goodbye to complex SQL and Excel formulas.  An LLM-powered data analysis agent. Chat with your data to instantly generate visualizations and business insights. Making data-driven decisions has never been",
+   "zh_machine": ""
+  },
+  {
+   "key": "09bd4d67774ecc60",
+   "desc": "One home instead of many subscriptions. Yuvomi is a self-hosted family planner: tasks, calendar, budget, meals, shopping, health and more in one PWA on your own server or NAS. Docker, Podman, TrueNAS, Umbrel, Unraid, Portainer, Home Assistant, YunoHost, Proxmox. No tracking, MIT.",
+   "zh_machine": "一個家庭而不是許多訂閱。 Yuvomi 是一款自托管家庭计划程序：任务、日历、预算、膳食、购物、健康等都集中在您自己的服务器或 NAS 上的一个 PWA 中。 Docker、Podman、TrueNAS、Umbrel、Unraid、Portainer、家庭助理、YunoHost、Proxmox。沒有追踪，麻省理工學院。"
+  },
+  {
+   "key": "1a86fa5de3aa8842",
+   "desc": "Aimeos cloud-native, API-first ecommerce headless distribution based on Laravel for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce",
+   "zh_machine": ""
+  },
+  {
+   "key": "157c14962e85320d",
+   "desc": "VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchmarking project, built in Go with zero external dependencies.  VPS 融合怪服务器测评项目 · Go 版本 致力于成为最全面和最快速的服务器测评项目，使用 Go 语言实现，零环境依赖零广告",
+   "zh_machine": ""
+  },
+  {
+   "key": "ce786ea1f112fec7",
+   "desc": ":bar_chart: The statistical analysis tool for git repositories",
+   "zh_machine": ""
+  },
+  {
+   "key": "b6b2fdc1ef5f81ca",
+   "desc": "Winc is a desktop editor built with Rust and its own rendering engine. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+   "zh_machine": ""
+  },
+  {
+   "key": "6e2120f2ec945691",
+   "desc": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
+   "zh_machine": ""
+  },
+  {
+   "key": "26daf01203b53582",
+   "desc": "雅思阅读与听力练习系统，支持题库浏览、套题练习、成绩记录、错题分析、数据备份与本地题库导入。",
+   "zh_machine": ""
+  },
+  {
+   "key": "e7159a5e7c035b06",
+   "desc": "开放式的缠论python实现框架，支持形态学/动力学买卖点分析计算，多级别K线联立，区间套策略，可视化绘图，多种数据接入，策略开发，交易系统对接；",
+   "zh_machine": ""
+  },
+  {
+   "key": "7d9322c347ad3cd4",
+   "desc": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
+   "zh_machine": ""
+  },
+  {
+   "key": "72019cff526cd2af",
+   "desc": "High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Android · iOS · browser",
+   "zh_machine": ""
+  },
+  {
+   "key": "628c85d6d1ad6e65",
+   "desc": "好用的Vue低代码可视化 AI 表单设计器，可以通过拖拽的方式快速创建表单，提高开发者对表单的开发效率。支持PC端和移动端，目前在政务系统、OA系统、ERP系统、电商系统、流程管理等系统中已稳定应用。",
+   "zh_machine": ""
+  },
+  {
+   "key": "e9eca2f874b373a6",
+   "desc": "The world's law in git: any provision, any country, any date, and the law that wrote each word.",
+   "zh_machine": ""
+  },
+  {
+   "key": "c23fbaf393942004",
+   "desc": "AIWriteX - 微信公众号全自动AI工具：全网热搜舆情聚合+趋势分析+爆款选题+文章采集+一键生成排版发布 | AI自动配图 | 去AI味、过朱雀检测 | 支持小红书/百家号/头条等多平台 | 洗稿润色支持多账号 | 专家赛道 | 小绿书贴图 | 短视频文案 | 手机控制 | 小说连载 | 短剧剧本 | 爆文10w+神器",
+   "zh_machine": ""
+  },
+  {
+   "key": "af4aab4536c9a192",
+   "desc": "11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without your yes.",
+   "zh_machine": ""
+  },
+  {
+   "key": "bfac271bf1021d20",
+   "desc": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
+   "zh_machine": ""
+  },
+  {
+   "key": "45ec8fb286fef1c2",
+   "desc": "A dynamically generated activity graph to show your GitHub activities of last 31 days.",
+   "zh_machine": ""
+  },
+  {
+   "key": "fa90af93295c5dd9",
+   "desc": "Create Apple style dimensional drawings of UI components.",
+   "zh_machine": ""
+  },
+  {
+   "key": "8ffdf4a11d5d6f78",
+   "desc": "Take the ads, tracking and clutter out of your Fire TV over ADB, no root. Every step can be undone. Comes with its own open-source home screen.",
+   "zh_machine": ""
+  },
+  {
+   "key": "39596e32fbd70a07",
+   "desc": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
+   "zh_machine": "來自一張照片的 AI 數位人頭影片：Renoise MCP 產生 + 5 種編輯風格 + 48 個創作者級包裝組件。 Claude Code / Codex / OpenClaw / WorkBuddy 的代理技能..."
+  },
+  {
+   "key": "25342a9c0133925e",
+   "desc": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+   "zh_machine": ""
+  },
+  {
+   "key": "4e99b258133baab9",
+   "desc": "🎬 2000+ curated Seedance 2.0 video generation prompts — cinematic, anime, UGC, ads, meme styles. Includes Seedance API guides, character consistency tips, and advanced video workflows.",
+   "zh_machine": ""
+  },
+  {
+   "key": "6fbb2a9bff6658a6",
+   "desc": "🚀 500+ curated resources for Data Analysis & Data Science: Python, SQL, Statistics, ML, AI, Visualization, Cheatsheets, Roadmaps, Interview Prep. For beginners and experts.",
+   "zh_machine": ""
+  },
+  {
+   "key": "8def57a4fd52cb90",
+   "desc": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
+   "zh_machine": ""
+  },
+  {
+   "key": "b0c0c38471cef2b1",
+   "desc": "ShizuCallRecorder empowers ADB through Shizuku to record phone calls on non-rooted device! Free, no ads or telemetry.",
+   "zh_machine": ""
+  },
+  {
+   "key": "11da74a25bb7927d",
+   "desc": "🍭互联网从业者的灵感数据库，无广告，Github Actions自动检测网站访问速度",
+   "zh_machine": ""
+  },
+  {
+   "key": "dbb6d6bdc65632f5",
+   "desc": ":books: Awesome CS Books(with Digests)/Series(.pdf by git lfs) Warehouse for Geeks, ProgrammingLanguage, SoftwareEngineering, Web, AI, ServerSideApplication, Infrastructure, FE etc. :dizzy: 优秀创业、商业、产品、人文、计算机科学与技术领域相关的书籍归档，以及我的读书笔记。",
+   "zh_machine": ""
+  },
+  {
+   "key": "5144f17ddcd7e871",
+   "desc": "CesiumJS2026年最新Examples，200多个原生示例：自定义纹理、地形开挖、可视域分析、洪水淹没、缓冲分析、日照分析、方量分析、通透分析、剖面、单体化、视频融合、视频投射、雨雪雾、天空盒、场景出图、体积云、闪电、视锥体、雷达扫描、水波纹、动态扩散点、电子围栏、粒子效果、物理引擎、克里金、海流、大数据可视化、坐标转换、相机、飞行漫游、瓦片加载、xyz、tms、wms、wmts、天地图、高德、百度、wkt、shp、geojson、pbf、地形、entity、模型、海量数据、Primitive、gif、聚合、czml、字体图标、运动、3Dtiles、模型偏移、等等。。",
+   "zh_machine": ""
+  },
+  {
+   "key": "83d16e8425c67b2c",
+   "desc": "ChatMCP is an AI chat client implementing the Model Context Protocol (MCP).",
+   "zh_machine": ""
+  },
+  {
+   "key": "1f64808f4685cc14",
+   "desc": "Stock market tracker for hackers.",
+   "zh_machine": ""
+  },
+  {
+   "key": "7f2351e8404b73ea",
+   "desc": "The AI Compendium, previously called the ML Compendium, curates resources and explanations of machine learning (ML) and deep learning, from a business problem through data, AI, engineering, and product.",
+   "zh_machine": "AI Compendium（以前稱為 ML Compendium）匯集了機器學習 (ML) 和深度學習的資源和解釋，從業務問題到資料、人工智慧、工程和產品。"
+  },
+  {
+   "key": "37ce239e14f0d1c3",
+   "desc": "Jar Analyzer - 一个 JAR 包 GUI 分析工具，内置 AI 助手协助分析，支持 JAR DIFF 分析，方法调用关系搜索，方法调用链 DFS 算法分析，模拟 JVM 的污点分析验证 DFS 结果，字符串搜索，Java Web 组件入口分析，CFG 程序分析，JVM 栈帧分析，自定义表达式搜索等",
+   "zh_machine": ""
+  },
+  {
+   "key": "e328dfebdf971e01",
+   "desc": "Open-source self-hosted email marketing. Manage your own newsletters at a fraction of the cost.",
+   "zh_machine": "開源自於託管電子郵件行銷。以一小部分成本管理您自己的新聞通訊。"
+  },
+  {
+   "key": "e9d36f9e14ce9b08",
+   "desc": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications.",
+   "zh_machine": ""
+  },
+  {
+   "key": "2f4e42b0e96c3299",
+   "desc": "GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。",
+   "zh_machine": ""
+  },
+  {
+   "key": "72534094886568a9",
+   "desc": "A股 AI 投研",
+   "zh_machine": ""
+  },
+  {
+   "key": "bd486d9046b49866",
+   "desc": "BAMA: Build Any Mac App. Agent skills to research, clone, design, build, optimize, and test native macOS apps with Swift and SwiftUI.",
+   "zh_machine": "BAMA：建立任何 Mac 應用程式。使用 Swift 和 SwiftUI 研究、複製、設計、建置、最佳化和測試本機 macOS 應用程式的代理技能。"
+  },
+  {
+   "key": "47e5e3fbadcd2f59",
+   "desc": "统计 Git 项目的 commit 时间分布，进而推导出项目的编码工作强度。  Analyzes the commit time distribution of Git projects to infer coding work intensity.",
+   "zh_machine": ""
+  },
+  {
+   "key": "36abf061fc586889",
+   "desc": "每天自动更新IPTV直播源，支持IPV4/IPV6双栈访问！自定义频道，高质量直播源，❌不含有广告。Automatically update IPTV live streaming sources every day, supporting IPV4/IPV6 dual stack access! Custom channels, high-quality live streaming sources, ❌ Does not contain advertisements.",
+   "zh_machine": ""
+  },
+  {
+   "key": "ed7a633dbc5be492",
+   "desc": "青听音乐-一款免费无广告的本地音乐播放器。",
+   "zh_machine": ""
+  },
+  {
+   "key": "26699ad3f17f7b08",
+   "desc": "复合多AI智能体股票团队分析盯盘系统，基于多个ai智能体，模拟证券分析师团队分析过程，提供全方位的股票投资分析和决策建议，新增游资龙虎榜跟踪分析、板块预警轮动分析，支持批量多线程分析，支持实时监测关键点位，发送警报信息，预留miniqmt接口，支持量化交易，真正做到了ai帮你来炒股，适合大陆A股。下方测试网站请填入deepseek临时key，测试完请删除，否则有泄露风险。注：测试云服务访问过多，数据源有可能会拒绝，如需使用，请部署本地。",
+   "zh_machine": ""
+  },
+  {
+   "key": "98358e21baf5eea8",
+   "desc": "WorkBuddy、CodeBuddy  账号切换，支持积分到期监控、积分统计与 Token 统计，agent 状态悬浮窗。",
+   "zh_machine": ""
+  },
+  {
+   "key": "110a0d07af5283ba",
+   "desc": "Elasticsearch stats exporter for Prometheus",
+   "zh_machine": ""
+  },
+  {
+   "key": "30cccb4a09783275",
+   "desc": "A code for extracting best-selling items, search results, and currently available deals from Amazon using Python and Oxylabs E-Commerce Scraper API.",
+   "zh_machine": ""
+  },
+  {
+   "key": "0dee4f9ce37c3cb8",
+   "desc": "Local Android file converter built with Kotlin and Jetpack Compose. Convert files on device, with no ads, accounts, or upload-based fallback.",
+   "zh_machine": ""
+  },
+  {
+   "key": "37bef601f3029e64",
+   "desc": "引流宝致力于为个人、团队提供基于微信私域流量的推广、引流的效率工具。可减轻人力，有效降低资源损失、流量流失的几率。引流宝完全开源，免费，可商用、可任意二次开发。引流宝可以辅助你更好地开展营销活动推广！降低运营成本，提高工作效率，获取更多资源。",
+   "zh_machine": ""
+  },
+  {
+   "key": "2c6f995037f90bcd",
+   "desc": "Laravel FREE E-Commerce Software",
+   "zh_machine": ""
+  },
+  {
+   "key": "f7fd3bd45f55a262",
+   "desc": "Search inside documents, code, and even screenshots - instantly and locally. A free, open-source file launcher with OCR, semantic search, and MCP agent access.",
+   "zh_machine": ""
+  },
+  {
+   "key": "d8e748145e6779d5",
+   "desc": "An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, stats and various other features with a custom theme engine, developed with purely custom UI design and reproducible build.",
+   "zh_machine": ""
+  },
+  {
+   "key": "907eab5cb65eec20",
+   "desc": "一个面向workbuddy / Codex 等agent 的跨境电商和国内电商通用视觉创作 Skill。我精选25个高质量案例，涵盖纯色底产品主图、场景化生活图、平铺图、电商详情图、真实场景等等，全部配完整提示词，都可以利用 GPT-Image-2 、Seedream 5.5 API生成最终效果。一键生成电商相关图片！输入产品图片和需求描述，自动生成完整的电商主图、详情页图片、社媒推广图、直播间场景图等全套视觉素材。 与众不同之处是：**Campaign Style Lock** 机制 和 **强推广** 和 **重视转化效果**。",
+   "zh_machine": ""
+  },
+  {
+   "key": "79999fae3c4ef586",
+   "desc": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
+   "zh_machine": ""
+  },
+  {
+   "key": "78439cd8d08ab523",
+   "desc": "查询 A 股、美股、港股与场内基金行情，并通过 Node.js、浏览器、CLI 或 MCP 快速接入。",
+   "zh_machine": ""
+  },
+  {
+   "key": "29b53dd0815c0a7e",
+   "desc": "Ergonomically designed, AI-powered homework solver. | 符合人体工程学设计、人工智能驱动的作业助手 | 平庸者的苦工到此为止，这是来自外星的效率补丁 (by Gemini)",
+   "zh_machine": ""
+  },
+  {
+   "key": "4bd1c980ce534172",
+   "desc": "Improve your security and privacy by blocking ads, tracking and malware domains.",
+   "zh_machine": "透過封鎖廣告、追蹤和惡意軟體網域來提高您的安全性和隱私性。"
+  },
+  {
+   "key": "fecab6b225ddaf3f",
+   "desc": "Astroship is a starter template for startups, marketing websites, landing pages & blog. Built with Astro & TailwindCSS",
+   "zh_machine": ""
+  },
+  {
+   "key": "1f4646f9d46eed29",
+   "desc": "Free and Open-Source, Easy-to-Use Laravel eCommerce Platform,It supports multiple languages and currencies, Integrates AI agents and MCP.The platform features customizable visual design and a rich plugins on marketplace.",
+   "zh_machine": ""
+  },
+  {
+   "key": "07db4f22dddc7895",
+   "desc": "美股与全球市场数据工具包（给 AI 编程助手用）：官方源优先、零鉴权、标注合规级别 | US & global market data for AI coding assistants — zero-auth, official sources. CBOE options + 0DTE, VIX term structure, FINRA short data, SEC Form 4/13F, central-bank rates & FX, Taiwan exchanges, EIA energy, BLS US macro & jobless claims. 17 layers, 50+",
+   "zh_machine": ""
+  },
+  {
+   "key": "ee6243a314cd9a9f",
+   "desc": "Provides an improved webinterface for use with ADS-B decoders readsb / dump1090-fa",
+   "zh_machine": ""
+  },
+  {
+   "key": "efa58d6fd40d00f9",
+   "desc": "百度贴吧云签到，在服务器上配置好就无需进行任何操作便可以实现贴吧的全自动签到。配合插件使用还可实现云灌水、点赞、封禁、删帖、审查等功能。注意：Gitee (原Git@osc) 仓库将不再维护，目前唯一指定的仓库为 Github。本项目没有官方交流群，如需交流可以直接使用Github的Discussions。没有商业版本，目前贴吧云签到由社区共同维护，不会停止更新（PR 通常在一天内处理）。",
+   "zh_machine": ""
+  },
+  {
+   "key": "544df306b679512f",
+   "desc": "明日方舟「卫戍协议：盟约」非官方同人复刻：浏览器自走棋塔防，单人或 1–4 人联机合作（非商业）",
+   "zh_machine": ""
+  },
+  {
+   "key": "3e2aab3ec8cbca0d",
+   "desc": "适用于AdGuard、Quantumult X、SmartDNS的去广告规则，合并优质上游规则并去重整理排列。",
+   "zh_machine": ""
+  },
+  {
+   "key": "5d7ded564d13f74f",
+   "desc": "An MCP adapter that bridges the Abilities API to the Model Context Protocol, enabling MCP clients to discover and invoke WordPress plugin, theme, and core abilities programmatically.",
+   "zh_machine": ""
+  },
+  {
+   "key": "4974118e07d9a196",
+   "desc": "ASN / RPKI validity / BGP stats / IPv4v6 / Prefix / URL / ASPath / Organization / IP reputation / IP geolocation / IP fingerprinting / Network recon / lookup API server / Web traceroute server",
+   "zh_machine": ""
+  },
+  {
+   "key": "db61ab08907e72e6",
+   "desc": "Broadleaf Commerce CE - an eCommerce framework based on Java and Spring",
+   "zh_machine": ""
+  },
+  {
+   "key": "8a540c256c07801b",
+   "desc": "The complete open source platform to run your entire marketplace. Storefront, vendor panel, admin console, and integrations in one enterprise-grade platform you own.",
+   "zh_machine": ""
+  },
+  {
+   "key": "25f02b32edaa6194",
+   "desc": "精选社交媒体下载工具与字幕工具，覆盖 YouTube、B 站、抖音、TikTok 和 Instagram。 Curated social media downloaders and subtitle tools for YouTube, Bilibili, Douyin, TikTok and Instagram.",
+   "zh_machine": ""
+  },
+  {
+   "key": "8594a10d841db3cf",
+   "desc": "Easy app for managing your files without ads, respecting your privacy & security",
+   "zh_machine": ""
+  },
+  {
+   "key": "090b801c49d357d1",
+   "desc": "蓝队分析研判工具箱，功能包括内存马反编译分析、各种代码格式化、网空资产测绘功能、溯源辅助、解密冰蝎流量、解密哥斯拉流量、解密Shiro/CAS/Log4j2的攻击payload、IP/端口连接分析、各种编码/解码功能、蓝队分析常用网址、java反序列化数据包分析、Java类名搜索、Fofa搜索、Hunter搜索等。",
+   "zh_machine": ""
+  },
+  {
+   "key": "889692335017ab15",
+   "desc": "一键监控今日头条、百度热搜、微博、抖音、知乎、B站等35个平台，智能关键词筛选，自动生成热点分析报告。支持企业微信、飞书、钉钉、Telegram推送，30秒网页部署，1分钟手机通知，无需编程基础。还有文字和图片版api可调用",
+   "zh_machine": ""
+  },
+  {
+   "key": "f3c3af7161b22cdc",
+   "desc": "TTV LOL PRO removes most livestream ads from Twitch.",
+   "zh_machine": ""
+  },
+  {
+   "key": "da9c8d051e9ae384",
+   "desc": "A complete guide to 3DS custom firmware, from stock to boot9strap.",
+   "zh_machine": ""
+  },
+  {
+   "key": "b7bef20c0612fb40",
+   "desc": "Find big moving stocks before they move using machine learning and anomaly detection",
+   "zh_machine": ""
+  },
+  {
+   "key": "d08306be7fa62c46",
+   "desc": "浏览器检测 - Useragent分析/浏览器识别/浏览器判断/用户代理信息/浏览器指纹/Useragent analysis tool/Browser detection",
+   "zh_machine": ""
+  },
+  {
+   "key": "29dcc9611e3f43bd",
+   "desc": "可能是全网最完整的 C# 版微信 SDK，封装全部已知的微信 OpenAPI，包含微信公众平台（订阅号+服务号+小程序+小游戏+小商店+视频号）、微信开放平台、微信商户平台（微信支付+微企付）、企业微信、微信广告平台、微信智能对话开放平台等模块，可跨平台。持续随官方更新，欢迎 Star/Fork/PR。QQ 交流群 875580418【满】、930461548【满】、611974621。",
+   "zh_machine": ""
+  },
+  {
+   "key": "c169e4c76ee0b185",
+   "desc": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜",
+   "zh_machine": ""
+  },
+  {
+   "key": "d1bffcb5d3b88172",
+   "desc": "Ever® Demand™ - Open Commerce Platform - https://everdemand.co",
+   "zh_machine": ""
+  },
+  {
+   "key": "aa1dcb01241fac39",
+   "desc": "Simple, native and efficient local ad blocker. Only Bash.",
+   "zh_machine": ""
+  },
+  {
+   "key": "0bfca48eec614f00",
+   "desc": ":green_book: Example tmux configuration - screen + vim key-bindings, system stat, cpu load bar.",
+   "zh_machine": ""
+  },
+  {
+   "key": "18e090531fbb12f2",
+   "desc": "智能求职 Agent（source-available，PolyForm 非商业许可；商业使用需另行书面授权）",
+   "zh_machine": ""
+  },
+  {
+   "key": "d4463c2593cd389d",
+   "desc": "Security, performance, marketing, and design tools — Jetpack is made by WordPress experts to make WP sites safer and faster, and help you grow your traffic.",
+   "zh_machine": ""
+  },
+  {
+   "key": "352a7de320bedc59",
+   "desc": "鱼了个鱼（yulegeyu）是程序员鱼皮基于 Vue 3、TypeScript、Vite 与 Ant Design Vue 实现的纯前端开源三消 H5 网页小游戏，完整复刻了热门叠层消除游戏羊了个羊的核心玩法。游戏内置 4 种预设难度并支持深度自定义关卡参数，允许玩家自由替换方块图案、无广告畅玩、无限使用撤回移出洗牌等辅助道具且保证可以顺利通关。项目在核心算法层面清晰实现了全局参数抽取、24x24 虚拟棋盘网格定位、洗牌随机方块分布以及生成阶段直接绑定上下层覆盖关系的高效碰撞检测逻辑，代码精炼易读且无后端依赖，适合前端初学者学习 Vue 3 游戏开发、组件状态管理与创意魔改，在线试玩地址为 h",
+   "zh_machine": ""
+  },
+  {
+   "key": "c2258db0d8f1f850",
+   "desc": "Open-source headless SvelteKit storefront for 26 commerce backends — Medusa, Shopify, Saleor, Vendure, WooCommerce, Litekart and more — plus GoCommerce via an early connector.",
+   "zh_machine": ""
+  },
+  {
+   "key": "a757e65770cae822",
+   "desc": "哔咔漫画(PicACG/Bika/Pica)第三方跨平台客户端，清爽无广告",
+   "zh_machine": ""
+  },
+  {
+   "key": "8f2d26b41adc56cc",
+   "desc": "fuint会员营销系统是基于Java开发，集线上商城、线下门店收银管理与会员营销的系统，整合 POS 收银、二级分销、线上积分商城、会员营销能力，支持小程序H5商城。具有会员分享奖励、优惠券、预存卡、实体卡、次卡、储值卡、电子券、会员积分、会员等级、员工提成、分销裂变等完整营销工具。系统采用SpringBoot3、Vue3、Uniapp主流技术栈，支持微信小程序、H5端、后台管理端。适用生鲜、零售超市、汽车4S店、健身场馆、花店、甜品店、餐饮、干洗店等各类实体门店，既可单独作为收银系统使用，打通线下收银和线上商城。",
+   "zh_machine": ""
+  },
+  {
+   "key": "b11394e34599e29a",
+   "desc": "PLC4X The Industrial IoT adapter",
+   "zh_machine": ""
+  },
+  {
+   "key": "7b61064a37512da1",
+   "desc": "Bypass ad counter if possible.",
+   "zh_machine": ""
+  },
+  {
+   "key": "74d01777f240a5b7",
+   "desc": "341 种代码动画风格提示词、196 张参考静帧与离线挑选器，封装为 Claude Code / Codex Skill，支持一键导入与 HTML 视频渲染。",
+   "zh_machine": ""
+  },
+  {
+   "key": "2ce7759d7d1abe4c",
+   "desc": "SpringBlade 5.0 架构核心工具包，SpringBlade 是一个由商业级项目升级优化而来的微服务架构，采用Spring Boot 4 、Spring Cloud 2025 等核心技术构建，完全遵循阿里巴巴编码规范。提供基于React和Vue的两个前端框架用于快速搭建企业级的SaaS多租户微服务平台。  官网：https://bladex.cn",
+   "zh_machine": ""
+  },
+  {
+   "key": "0b55f7b7b473be4b",
+   "desc": "The open-source skills that turn your agent into a full PR team.",
+   "zh_machine": ""
+  },
+  {
+   "key": "95fa14741e9e6b62",
+   "desc": "A modular, scalable and ultra-fast open-source all-in-one eCommerce platform built on ASP.NET Core 10",
+   "zh_machine": ""
+  },
+  {
+   "key": "ea75ca860aa0a815",
+   "desc": "A lightweight Model Context Protocol (MCP) server for safe Obsidian vault access",
+   "zh_machine": ""
+  },
+  {
+   "key": "8bf209414a1464c3",
+   "desc": "📈 Get insights about your Laravel or Lumen Project",
+   "zh_machine": ""
+  },
+  {
+   "key": "fd9df5fb038f968e",
+   "desc": "看海量化回测平台 khQuant 开源版 V2.2：免费开源的 A 股量化回测桌面软件。不用开户、不用装 QMT，BaoStock / Tushare 下载数据到本地 DuckDB，Python 写策略，一键出回测报告。",
+   "zh_machine": ""
+  },
+  {
+   "key": "77da1441eecbd699",
+   "desc": "Open source order router connecting sales channels to fulfillment, built on Next.js and Keystone.js",
+   "zh_machine": ""
+  },
+  {
+   "key": "ae40d7329aba30f6",
+   "desc": "Use Facebook to track your friends’ sleeping habits",
+   "zh_machine": ""
+  },
+  {
+   "key": "4ee8c66936ccddac",
+   "desc": "The official PHP SDK for Model Context Protocol servers and clients. Maintained in collaboration with The PHP Foundation.",
+   "zh_machine": ""
+  },
+  {
+   "key": "5e6ca577810a7e08",
+   "desc": "Model Context Protocol for WinDbg.",
+   "zh_machine": ""
+  },
+  {
+   "key": "a3ea604c17087597",
+   "desc": "An easy and quick way of managing SMS and MMS messages without ads.",
+   "zh_machine": ""
+  },
+  {
+   "key": "20b835db91b3abc9",
+   "desc": "A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle inspired by Cloudflare I am under attack mode an Anti-DDoS authentication page protect yourself from every attack type All Layer 7 Attacks Mitigating Historic Attacks DoS DoS Implications DDo",
+   "zh_machine": ""
+  },
+  {
+   "key": "41c50ef1bfe13f90",
+   "desc": "Apollo Universal Starter Kit is a SEO-friendly, fully-configured, modular starter application that helps developers to streamline web, server, and mobile development with cutting-edge technologies and ultimate code reuse.",
+   "zh_machine": ""
+  },
+  {
+   "key": "da8e38bd5a2a6d1a",
+   "desc": "A native music player you extend with plugins",
+   "zh_machine": ""
+  },
+  {
+   "key": "5e7654ced6c357e2",
+   "desc": "Caldo's skills",
+   "zh_machine": ""
+  },
+  {
+   "key": "2b6cdac236f0f361",
+   "desc": "电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts.",
+   "zh_machine": ""
+  },
+  {
+   "key": "5c720e8e51cb194f",
+   "desc": "Saleor Storefront built using React, Next.js with App Router, TypeScript, GraphQL, and Tailwind CSS.",
+   "zh_machine": ""
+  },
+  {
+   "key": "a5799f1eaae898a1",
+   "desc": "Phishing Domains, urls websites and threats database. We use the PyFunceble testing tool to validate the status of all known Phishing domains and provide stats to reveal how many unique domains used for Phishing are still active.",
+   "zh_machine": ""
+  },
+  {
+   "key": "5c471f9a7a29d73d",
+   "desc": "Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore, and analyze datasets from the French national Open Data platform, directly through conversation.",
+   "zh_machine": ""
+  },
+  {
+   "key": "58f5fe7cb4599f6c",
+   "desc": "MultiAgentPPT 是一个集成了 A2A（Agent2Agent）+ MCP（Model Context Protocol）+ ADK（Agent Development Kit） 架构的智能化演示文稿生成系统，支持通过多智能体协作和流式并发机制",
+   "zh_machine": ""
+  },
+  {
+   "key": "aa4ee5be29d4e91e",
+   "desc": "Self-hosted web search for AI agents and SEO. Google, Bing, Yandex, Baidu, DuckDuckGo & Ecosia, rendered in a real browser: ranked results and clean page Markdown. API, CLI, MCP 🎉",
+   "zh_machine": ""
+  },
+  {
+   "key": "dce9a079b0b8a5ee",
+   "desc": "E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.",
+   "zh_machine": ""
+  },
+  {
+   "key": "e23fa5be07b3c3f7",
+   "desc": "Open-source social media scheduler built for AI agents and the teams behind them. Create, schedule and publish posts to every network through MCP or the REST API, or write them yourself in a composer your team will love.",
+   "zh_machine": ""
+  },
+  {
+   "key": "020f3b05388b352b",
+   "desc": "Python SDK for Meta Marketing APIs",
+   "zh_machine": ""
+  },
+  {
+   "key": "ade9fe7d3462f04b",
+   "desc": "Setup and manage header bidding advertising partners without writing code or confusing line items. Prebid.js is open source and free.",
+   "zh_machine": ""
+  },
+  {
+   "key": "f65d888e113ecea6",
+   "desc": "Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation APIs.",
+   "zh_machine": ""
+  },
+  {
+   "key": "6af98d873b34b379",
+   "desc": "VsTV 让你在 智能电视、电视盒子、平板或手机 上收看直播频道，支持国产及常见品牌电视 / 盒子（如 TCL、海信、酷开、华为智慧屏、荣耀、小米电视等）",
+   "zh_machine": ""
+  },
+  {
+   "key": "4c19d9d428ad69f4",
+   "desc": "🔥🔥🔥 likeshop开源免费商用电商系统，PC商城、H5商城、小程序商城、安卓APP商城、苹果APP商城，免费商用。场景：B2C商城，新零售商城，社交电商商城，分销系统商城，分销电商商城，小程序商城，商城源码，商城系统，单商户，多商户，电商系统，直播，uniapp，uni-app，B2B2C，B2B，O2O，ERP，Wechat，交易系统，内容系统，雷达，crm",
+   "zh_machine": ""
+  },
+  {
+   "key": "1fa0005fc4da475f",
+   "desc": "The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple",
+   "zh_machine": ""
+  },
+  {
+   "key": "68b32ee078754fbd",
+   "desc": "领课教育系统是一套基于点播、直播、考试、题库、任务等功能完善的在线教育系统，开源版是基于商业版精简实现的一个网课网校系统，致力于打造一个各行业都适用的在线培训系统、远程教学平台、学习管理系统、知识付费系统。",
+   "zh_machine": ""
+  },
+  {
+   "key": "055c75eff12d75a7",
+   "desc": "Awesome Search - this is all about the (e-commerce, but not only) search and its awesomeness",
+   "zh_machine": ""
+  },
+  {
+   "key": "abe6c28200b557b0",
+   "desc": "Symfony e-commerce bundle for professional, ultra fast online shops, complex B2B applications and #gigacommerce",
+   "zh_machine": ""
+  },
+  {
+   "key": "56fa0cfc11fe02b8",
+   "desc": "AI 跨境电商运营智能体工具箱 · 把运营 SOP 拆成 7 个可复用的 AI Agent 工作流，含 Prompt、模板与真实案例",
+   "zh_machine": ""
+  },
+  {
+   "key": "36d7785e7dfc2f82",
+   "desc": "Robyn is an experimental, AI/ML-powered and open sourced Marketing Mix Modeling (MMM) package from Meta Marketing Science. Our mission is to democratise modeling knowledge, inspire the industry through innovation, reduce human bias in the modeling process & build a strong open source marketing scien",
+   "zh_machine": ""
+  },
+  {
+   "key": "74c08e3b7aa1cbe4",
+   "desc": "Lock, Stock, and Two Smoking MicroVMs. Create and manage the lifecycle of MicroVMs backed by containerd.",
+   "zh_machine": ""
+  },
+  {
+   "key": "8980390245471084",
+   "desc": "Keyboard & Mouse Stats for macOS/Windows",
+   "zh_machine": ""
+  },
+  {
+   "key": "fba6db11a810e7d0",
+   "desc": "Fast, modern traceroute with real-time TUI, per-hop stats, ASN/geo lookup, ECMP detection, and MPLS label parsing. A better mtr.",
+   "zh_machine": ""
+  },
+  {
+   "key": "fa9acc724aaf6120",
+   "desc": "Draw.io Model Context Protocol (MCP) Server",
+   "zh_machine": ""
+  },
+  {
+   "key": "a45d61498578b987",
+   "desc": "An SEO tool that analyzes the structure of a site, crawls the site, count words in the body of the site and warns of any technical SEO issues.",
+   "zh_machine": ""
+  },
+  {
+   "key": "e475103115a3b6f0",
+   "desc": "The official Kotlin SDK for Model Context Protocol servers and clients. Maintained in collaboration with JetBrains",
+   "zh_machine": ""
+  },
+  {
+   "key": "8a0be4ec5b1809f4",
+   "desc": "A toolkit for time series  machine learning and deep learning",
+   "zh_machine": ""
+  },
+  {
+   "key": "dd2dc9a94a37c204",
+   "desc": "Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.",
+   "zh_machine": ""
+  },
+  {
+   "key": "c14b44729d48e624",
+   "desc": "Fully equipped Technical SEO & AEO for busy Nuxters.",
+   "zh_machine": ""
+  },
+  {
+   "key": "f7ea22aac88249b4",
+   "desc": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.",
+   "zh_machine": ""
+  },
+  {
+   "key": "fbe431ef4ac54e50",
+   "desc": "Open-source GEO engine by Auriti Labs, behind GeoReady (geoready.dev): audits how ready a site is for AI answer engines (crawler access, structured data, content, discovery) and samples citations. CLI, Python, MCP.",
+   "zh_machine": ""
+  },
+  {
+   "key": "4b581f1586d408e8",
+   "desc": "Free, open-source Postiz alternative: self-host a social media scheduler with an AI post writer, content calendar, and publishing across 8 platforms. MIT licensed; external provider charges may apply.",
+   "zh_machine": "免費、開源的 Postiz 替代方案：自行託管一個社交媒體調度程序，其中包含人工智慧貼文撰寫器、內容日曆和跨 8 個平台的發布。麻省理工學院許可；外部提供者可能會收取費用。"
+  },
+  {
+   "key": "b19f7ceebd7e860c",
+   "desc": "Github Actions采集RSS, 打造无广告内容优质的头版头条超赞宝藏页",
+   "zh_machine": ""
+  },
+  {
+   "key": "ca76bac5ca4cb326",
+   "desc": "基于 Asp.Net Core 9.0、Uni-App开发，支持可视化布局的小程序商城系统，前后端分离，支持分布式部署，跨平台运行，拥有分销、代理、团购、拼团、秒杀、直播、优惠券、自定义表单等众多营销功能，拥有完整SKU、下单、售后、物流流程。支持一套代码编译发布微信小程序版、H5版、Android版、iOS版、支付宝小程序版、字节跳动小程序版、QQ小程序版等共10个平台。",
+   "zh_machine": ""
+  },
+  {
+   "key": "44eb30a0208a45e3",
+   "desc": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
+   "zh_machine": ""
+  },
+  {
+   "key": "b785c8026f50ce44",
+   "desc": "Responsive, Multi-Vendor, MultiLanguage Online Store Platform (shopping cart solution)",
+   "zh_machine": ""
+  },
+  {
+   "key": "2b4b321b1e93c552",
+   "desc": "合成大西瓜（daxigua）开源魔改与快速发布项目由程序员鱼皮整理制作，基于 Cocos2d-js 物理引擎与 Canvas 刚体碰撞实现经典的合成大西瓜 H5 休闲网页小游戏，并提供开箱即用的零代码魔改配置方案。开发者与普通玩家无需修改复杂源码，只需调整 extraSettings.js 配置文件并配合专属在线改图工具替换图片音频素材，即可轻松实现自定义水果图案、替换背景与音乐、修改分数倍率、开启无敌模式、大水果合成小水果、调节弹性与下落速度、选分弹窗以及去除广告等十五种玩法。仓库附带中文注释的 project.js 源码、Serve 与 Docker 本地运行脚本以及 Vercel 与腾讯",
+   "zh_machine": ""
+  },
+  {
+   "key": "6ab73c3ff72581b4",
+   "desc": "A Model Context Protocol (MCP) server that enables secure interaction with MySQL databases",
+   "zh_machine": ""
+  },
+  {
+   "key": "04be60ce49bf1824",
+   "desc": "Self-hosted optimization, monitoring (NMS), and security audit tool for UniFi Networks. Includes Wi-Fi Optimizer for wireless health scoring and channel optimization, advanced DNS/VLAN/firewall security checks, config optimization suggestions, centralized WAN and LAN speed test server w/ L2 tracing,",
+   "zh_machine": ""
+  },
+  {
+   "key": "7b9ee1e9a726db38",
+   "desc": "亚马逊选品 之 Listing全维度穿透分析报告  加上 全品类分析 ，关键词分析，差评分析 ，市场调研 等等。codex/claude code agent skill, amazon sorftime  MCP/西柚mcp/sif mcp/卖家精灵sellersprite 智能体skill.   亚马逊跨境电商skill工具集。",
+   "zh_machine": ""
+  },
+  {
+   "key": "6ecc7c4a8f2d095e",
+   "desc": "KwaiMind, an image editing model for general-purpose and e-commerce editing.",
+   "zh_machine": ""
+  },
+  {
+   "key": "1f4e4e3c069a5e75",
+   "desc": "Claude Code skill for improving website AEO (AI Engine Optimization) and GEO (Generative Engine Optimization) scores — 16 foundational checks, 6 intelligence dimensions, framework-specific fixes",
+   "zh_machine": ""
+  },
+  {
+   "key": "f0c82c522b24b4b7",
+   "desc": "Use Web Scraper API to extract data from Google Finance, including stock titles, pricing, and price changes in percentages.",
+   "zh_machine": ""
+  },
+  {
+   "key": "34b7a9560dafdc99",
+   "desc": "IDE to develop native code iOS apps and utilities on stock iOS it self just via a certificate and a custom micro kernel for those apps.",
+   "zh_machine": ""
+  },
+  {
+   "key": "c0bdcbe0ee18b912",
+   "desc": "Notebooks for the third edition of Think Stats",
+   "zh_machine": ""
+  },
+  {
+   "key": "d726e925fe663313",
+   "desc": "The Powerful Friendly Uptodate AD Blocking Hosts  最新强大而友善的去广告",
+   "zh_machine": ""
+  },
+  {
+   "key": "52ec3d36426d69f0",
+   "desc": "Personal Finance Tracker",
+   "zh_machine": "個人財務追蹤器"
+  },
+  {
+   "key": "c71c8721228133f8",
+   "desc": "Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Telegram, Zalo, Email, API, and Webchat 🤖",
+   "zh_machine": ""
+  },
+  {
+   "key": "69c049d0ccf1cbba",
+   "desc": "从选题到剪映草稿的一站式 AI 短视频内容创作 Agent Skill",
+   "zh_machine": ""
+  },
+  {
+   "key": "ca5aff9aa4d6c394",
+   "desc": "🪐 🔧 Model Context Protocol (MCP) Server for Jupyter.",
+   "zh_machine": ""
+  },
+  {
+   "key": "20ccc6ae5982a9de",
+   "desc": "TYPO3 e-commerce distribution for high performance web shops",
+   "zh_machine": ""
+  },
+  {
+   "key": "056c00030bf70947",
+   "desc": "Bayesian marketing toolbox in PyMC. Media Mix (MMM), customer lifetime value (CLV), buy-till-you-die (BTYD) models and more.",
+   "zh_machine": ""
+  },
+  {
+   "key": "e0ecdf8e9030146d",
+   "desc": "Virto's Commerce Innovation Platform. Source-available, modular .NET commerce backend built on Virto Atomic Architecture™.",
+   "zh_machine": ""
+  },
+  {
+   "key": "2627cc60613e7e46",
+   "desc": "Create/Sell courses and digital downloads and publish blogs on your own branded website. An open source alternative to Teachable, Thinkific, Podia and the likes.",
+   "zh_machine": ""
+  },
+  {
+   "key": "e21f9e08ebce8c60",
+   "desc": "Books / PDFS / EPUBS for different fields of programming  . READ GROW AND ENJOY 😊😊😊😊",
+   "zh_machine": ""
+  },
+  {
+   "key": "2ca6369af74b4d87",
+   "desc": "411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.",
+   "zh_machine": ""
+  },
+  {
+   "key": "224a17e5d5fc951f",
+   "desc": "A terminal-based AWS cost and resource dashboard built with Python and the Rich library. It provides an overview of AWS spend by account, service-level breakdowns, budget tracking, and EC2 instance summaries.",
+   "zh_machine": ""
+  },
+  {
+   "key": "6efbeedd54789fbd",
+   "desc": "Headless e-commerce administration built with Laravel to create and manage online store.",
+   "zh_machine": ""
+  },
+  {
+   "key": "8e38207760f15a8a",
+   "desc": "RhinoMCP connects Rhino 3D to AI Agent through the Model Context Protocol (MCP)",
+   "zh_machine": ""
+  },
+  {
+   "key": "578eeebce76f0a00",
+   "desc": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
+   "zh_machine": ""
+  },
+  {
+   "key": "c81b7811882d4f77",
+   "desc": "RxJava Essentials 中文翻译版 仅供交流学习使用，严禁商业用途",
+   "zh_machine": ""
+  },
+  {
+   "key": "16e2a4e089a47e2d",
+   "desc": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical indicators and trading insights. You'll need this essential data in the investment tools that you're building for algorithmic trading, technica",
+   "zh_machine": ""
+  },
+  {
+   "key": "2d01138efd3daf10",
+   "desc": "Full-color SVG icons of homelab-related software, products, and brands",
+   "zh_machine": ""
+  },
+  {
+   "key": "0e32d9be81cc0e87",
+   "desc": "A repository of servers and clients from the Model Context Protocol tutorials",
+   "zh_machine": ""
+  },
+  {
+   "key": "4d20c4b8fd9e754a",
+   "desc": "The Stockfish chess engine for web browsers",
+   "zh_machine": ""
+  },
+  {
+   "key": "fe2919e24132eccb",
+   "desc": "Provides advanced unified lighting across many different brands RGB peripherals",
+   "zh_machine": ""
+  },
+  {
+   "key": "c86c597ca6bf65fc",
+   "desc": "歸藏设计 · DeepSeek Harness 插件：网页 PPT、图文卡片、网页排版、去 AI 味四个 skill，一套设计系统；作品库、内容生产工作流、语气档案",
+   "zh_machine": ""
+  },
+  {
+   "key": "dc1df8c5634062e3",
+   "desc": "ABP/ublock 广告过滤规则（每周一早上 8 点更新）",
+   "zh_machine": ""
+  },
+  {
+   "key": "fc9927d6521a1016",
+   "desc": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+   "zh_machine": ""
+  },
+  {
+   "key": "d5ca45524401f7f2",
+   "desc": "免費開源的投資反詐、交易統計與自動化交易程式工具：預設 PaperBroker，提供 14 種券商／交易所選項；交易紀錄分析在本機執行。",
+   "zh_machine": ""
+  },
+  {
+   "key": "a90d14f175d12ef0",
+   "desc": "Human-led MAS toolkit: 16 roles, 6 group templates, four platform bundles, evidence-based review and handoff. 一人成队：一个人统筹多智能体协作。",
+   "zh_machine": ""
+  },
+  {
+   "key": "9dd472501f30236b",
+   "desc": "基于C#/.NET10+vue3的 masuit.org个人博客站项目源码，https://masuit.org ，供参考、学习、引用、非商业性质的部署。",
+   "zh_machine": ""
+  },
+  {
+   "key": "fb3a06a9963dd2bf",
+   "desc": "基于 ZipZipPipe（胖次狐）AI 娘立绘的横版完整设定图补全：拆解为三视图/表情/服装/道具独立素材，推定补全侧背面，原生像素 1:1 拼接。CC BY-NC-SA 4.0 非商业。",
+   "zh_machine": ""
+  },
+  {
+   "key": "daf278ae7763034a",
+   "desc": "NGA 去广告Xposed模块 支持 Lspatch",
+   "zh_machine": ""
+  },
+  {
+   "key": "c646e5d2ddda700a",
+   "desc": "Okou connects to the tools your team already uses and does the work — across marketing, sales, engineering, and operations, under your control.",
+   "zh_machine": ""
+  },
+  {
+   "key": "0f0eea6e671e6f24",
+   "desc": "Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools.",
+   "zh_machine": ""
+  },
+  {
+   "key": "e1bcdfa3fbc8deb5",
+   "desc": "Stack-agnostic Claude Skills covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Build, ship, audit, optimize.",
+   "zh_machine": ""
+  },
+  {
+   "key": "d2120fb865f99e0f",
+   "desc": "The largest open-source B2B cold outreach and email warmup service.",
+   "zh_machine": ""
+  },
+  {
+   "key": "18d11bf231929122",
+   "desc": "一款轻量、简约、省电的微信读书 koreader 插件，在 koreader 里阅读微信读书里的书籍、公众号文章，支持阅读进度同步，阅读时长上报和统计，本地书籍支持获取微信读书划线和想法内容，支持Kindle、Kobo等所有能安装 koreader 的设备。",
+   "zh_machine": ""
+  },
+  {
+   "key": "059200b267fc9fd2",
+   "desc": "mpv-Yaozhi 自制整合包 -重构mpv播放内核 - 自制 UI 优化、可视化配置脚本、弹幕、中文 stats",
+   "zh_machine": ""
+  },
+  {
+   "key": "264c7cb00d676d26",
+   "desc": "The marketing and docs site for all TanStack projects",
+   "zh_machine": ""
+  },
+  {
+   "key": "bed386dd247de056",
+   "desc": "Custom brand icons for Home Assistant",
+   "zh_machine": ""
+  },
+  {
+   "key": "986c1d0aa432c887",
+   "desc": "21 个题材的 AI 漫剧全流程 Skill：一句点子生成企划案、资产图提示词、分集剧本、分镜与视频提示词。可用于 Claude Code、WorkBuddy、DeepSeek",
+   "zh_machine": ""
+  },
+  {
+   "key": "042264ec682e315f",
+   "desc": "Collect and display information and stats from a running PostgreSQL server",
+   "zh_machine": ""
+  },
+  {
+   "key": "9f81cd8e50143e8e",
+   "desc": "Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules.",
+   "zh_machine": ""
+  },
+  {
+   "key": "2ea2d74c6a4f5a9d",
+   "desc": "Aimeos e-commerce Vue.js+Bootstrap based admin interface",
+   "zh_machine": ""
+  },
+  {
+   "key": "cda40c00c0622c32",
+   "desc": "Social Media OSINT collection containing - tools, techniques & tradecraft.",
+   "zh_machine": ""
+  },
+  {
+   "key": "e871428cb6cabff7",
+   "desc": "Give your agent a target, a bar and time, then let it cook. An agent skill for visual builds that have to match reference images or videos.",
+   "zh_machine": ""
+  },
+  {
+   "key": "b0dc58c019a5abec",
+   "desc": "Aimeos e-commerce HTML client components",
+   "zh_machine": ""
+  },
+  {
+   "key": "0577afcbaa418eaf",
+   "desc": "电商智能客服系统，支持AI客服回复，关键词转人工",
+   "zh_machine": ""
+  },
+  {
+   "key": "d36408222e873a76",
+   "desc": "一款开源、无广告、极简的课程表 APP，支持教务导入",
+   "zh_machine": ""
+  },
+  {
+   "key": "4421a9c4e5f0a544",
+   "desc": "Vibe 知识大赏：一个知识点 → 一条有旁白、每句有出处的精品知识短片（Claude Code skill · 44 套风格 · 代码逐帧成片）",
+   "zh_machine": ""
+  },
+  {
+   "key": "bf317ae81df7a30a",
+   "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+   "zh_machine": ""
+  },
+  {
+   "key": "a22545af95a1b4e0",
+   "desc": "卡世界开放平台 API 官方文档与调用示例（PHP / Python / Node.js / curl）—— 200+ 品牌卡券货源，公开查货、签名下单、自动发货",
+   "zh_machine": ""
+  },
+  {
+   "key": "f6a70c11cca31021",
+   "desc": "Laravel adapter for Aimeos web shops and e-commerce solutions",
+   "zh_machine": ""
+  },
+  {
+   "key": "bb814bd0a3cf0aab",
+   "desc": "Aimeos e-commerce job controllers",
+   "zh_machine": ""
+  },
+  {
+   "key": "8b6f825b68d5ded9",
+   "desc": "“红色警戒2”网页仿版源代码 Red Alert2 Source Code. 基本实现了功能复刻，而且可以平替一些商业化项目",
+   "zh_machine": ""
+  },
+  {
+   "key": "64f98e6d64f150ba",
+   "desc": "Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking.",
+   "zh_machine": ""
+  },
+  {
+   "key": "e2962665bbd44e34",
+   "desc": "仿IOS圆角对话框、进度条、列表框、输入框，ad广告框，支持横竖屏切换",
+   "zh_machine": ""
+  },
+  {
+   "key": "da8eba0670edcf4f",
+   "desc": "TYPO3 adapter for Aimeos web shops and e-commerce solutions",
+   "zh_machine": ""
+  },
+  {
+   "key": "36e09e46f6a23dba",
+   "desc": "开源的竖屏微短剧分发平台：短剧系统 / 短剧分销 / 短剧源码全开放，面向短剧出海。Open-source vertical micro-drama distribution platform (drama CMS + H5 + App). 同时提供短剧出海全链路服务：收款通道 / 短剧制作 / 系统定制 / 广告投放，欢迎咨询。",
+   "zh_machine": ""
+  },
+  {
+   "key": "99b9811a3752559f",
+   "desc": "AI吟美-人工智能主播-Vtuber-桌宠-智能体",
+   "zh_machine": ""
+  },
+  {
+   "key": "6a0242be0a8320bd",
+   "desc": ":tractor: Collect of CAN IDs and its payloads for various car brands/models in one place. Might be useful  for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.",
+   "zh_machine": ""
+  },
+  {
+   "key": "b9df345ad76420d3",
+   "desc": "JASP aims to be a complete statistical package for both Bayesian and Frequentist statistical methods, that is easy to use and familiar to users of SPSS",
+   "zh_machine": ""
+  },
+  {
+   "key": "3a4425fac16f2cf3",
+   "desc": "Fire your SEO·GEO agency 🔥 A Claude Code skill that audits and optimizes SEO·AEO·GEO·LLMO·NEO(Naver) by itself — 월 50~350만 원짜리 'AI 검색 최적화' 대행, AI 에이전트가 대체합니다",
+   "zh_machine": ""
+  },
+  {
+   "key": "cd5e183827b59185",
+   "desc": "AdCraft — 首个面向营销广告的 Agentic 视频制作平台。无限画布 · 拉片复刻 · 全流程自动化，从创意到成片一站直达。AdCraft — The first agentic video production platform for marketing and advertising. Infinite canvas · shot-by-shot replication · fully automated, from idea to final cut.",
    "zh_machine": ""
   }
  ]
