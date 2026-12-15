@@ -49,7 +49,7 @@ class UpdateTests(unittest.TestCase):
             with patch.multiple(r, DATA_JS=root/"data.js", DATA_PREV=root/"prev.js",
                                 LEGENDS_FILE=root/"legends.json", LOG_DIR=root), \
                  patch.object(r, "load_history", return_value={}), \
-                 patch.object(r, "load_legends", return_value={"x/missing":cached, "x/former":dict(cached, full_name="x/former")}), \
+                 patch.object(r, "load_legends", return_value={"x/stale":dict(cached, full_name="x/stale", pushed_at="2020-01-01T00:00:00Z"), "x/missing":cached, "x/former":dict(cached, full_name="x/former")}), \
                  patch.object(r, "fetch_trending", return_value={name:{"trend_gain":150} for name in
                      ("x/growth","x/top","x/older","x/former","x/small")}), \
                  patch.object(r, "run_searches", return_value=(pool,177,0)), \
@@ -66,7 +66,27 @@ class UpdateTests(unittest.TestCase):
             self.assertIn("x/former", sections["legends"])
             self.assertIn("x/missing", sections["legends"])
             saved=json.loads((root/"legends.json").read_text())
+            self.assertIn("x/stale", saved)
             self.assertEqual(saved["x/missing"]["checked_at"], "2026-01-01")
+
+    def test_inactive_archive_is_hidden_but_can_return(self):
+        old = {"full_name":"a/b", "stars":16000, "pushed_at":"2020-01-01T00:00:00Z"}
+        archive = {"a/b":old}
+        self.assertEqual(r.visible_legends(archive), [])
+        self.assertIn("a/b", archive)
+        old["pushed_at"] = r.NOW.isoformat()
+        self.assertEqual(len(r.visible_legends(archive)), 1)
+        day = r.date(2026, 12, 15)
+        self.assertFalse(r.inactive({"pushed_at":"2024-12-14T16:00:00Z"}, day))
+        self.assertTrue(r.inactive({"pushed_at":"2024-12-14T15:59:59Z"}, day))
+        self.assertFalse(r.inactive({"pushed_at":"2022-02-28T00:00:00Z"}, r.date(2024,2,29)))
+
+    def test_topic_synonyms(self):
+        for text, category, key in [("AI video-editor", "create", "內容製作"),
+                                    ("食譜助手", "life", "生活應用"),
+                                    ("habit_tracker app", "life", "生活應用")]:
+            self.assertEqual(r.classify_category({"description":text}), category)
+            self.assertIn(key, r.match_keywords({"description":text}))
 
     def test_only_seven_day_baseline(self):
         history = {'owner/repo': {(r.TODAY - timedelta(days=10)).isoformat(): 100,

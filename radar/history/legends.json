@@ -1052,17 +1052,13 @@
   "url": "https://github.com/harry0703/MoneyPrinterTurbo",
   "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
   "lang": "Python",
-  "stars": 149220,
-  "gain": null,
-  "gain_days": null,
-  "gain_source": null,
-  "pushed_at": "2026-12-15T03:38:26Z",
+  "stars": 149232,
+  "pushed_at": "2026-12-15T08:32:11Z",
   "created_at": "2024-03-11T02:57:34Z",
   "keywords": [
-   "AI"
+   "AI",
+   "內容製作"
   ],
-  "category": "agent",
-  "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
   "topics": [
    "ai-video-generator",
    "content-creation",
@@ -1071,10 +1067,14 @@
    "llm",
    "python"
   ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
   "section": "legends",
   "qualified_at": "2026-12-04T11:04:53+08:00",
-  "checked_at": "2026-12-15T15:48:16+08:00",
-  "desc_zh": "輸入主題或關鍵字，就能透過自動化 AI 工作流一鍵生成高畫質短影音，適合需要大量產出短影片素材的行銷團隊。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "Shubhamsaboo/awesome-llm-apps": {
   "full_name": "Shubhamsaboo/awesome-llm-apps",
@@ -1945,21 +1945,17 @@
   "url": "https://github.com/heygen-com/hyperframes",
   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
   "lang": "TypeScript",
-  "stars": 105198,
-  "gain": null,
-  "gain_days": null,
-  "gain_source": null,
-  "pushed_at": "2026-12-15T07:49:46Z",
+  "stars": 105377,
+  "pushed_at": "2026-12-15T08:57:54Z",
   "created_at": "2026-03-10T01:51:06Z",
   "keywords": [
    "Skill",
    "AI",
    "Codex",
    "Claude",
-   "MCP"
+   "MCP",
+   "內容製作"
   ],
-  "category": "eco",
-  "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
   "topics": [
    "agent-skills",
    "ai",
@@ -1968,10 +1964,14 @@
    "ai-video-editor",
    "animation"
   ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
   "section": "legends",
   "qualified_at": "2026-12-04T11:04:53+08:00",
-  "checked_at": "2026-12-15T15:48:16+08:00",
-  "desc_zh": "HeyGen 推出的開源 AI 影片編輯器：可剪輯自己的素材，或搭配 Claude Code、Codex 或免費的 Studio App 製作、翻拍影片；做法是撰寫 HTML 後輸出成 MP4。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "deepseek-ai/DeepSeek-V3": {
   "full_name": "deepseek-ai/DeepSeek-V3",
@@ -2460,18 +2460,14 @@
   "url": "https://github.com/bytedance/deer-flow",
   "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
   "lang": "Python",
-  "stars": 86482,
-  "gain": null,
-  "gain_days": null,
-  "gain_source": null,
-  "pushed_at": "2026-12-15T04:04:17Z",
+  "stars": 86484,
+  "pushed_at": "2026-12-15T07:53:29Z",
   "created_at": "2025-05-07T02:50:19Z",
   "keywords": [
    "Skill",
-   "AI"
+   "AI",
+   "內容製作"
   ],
-  "category": "eco",
-  "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
   "topics": [
    "agent",
    "agentic",
@@ -2480,10 +2476,14 @@
    "ai",
    "ai-agents"
   ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
   "section": "legends",
   "qualified_at": "2026-12-04T11:37:30+08:00",
-  "checked_at": "2026-12-15T15:48:16+08:00",
-  "desc_zh": "整合沙箱、記憶、工具、技能、子代理與訊息通道的開源代理執行框架，面向研究、寫程式及內容製作等較長任務。實際可完成範圍取決於工具與設定。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "DopplerHQ/awesome-interview-questions": {
   "full_name": "DopplerHQ/awesome-interview-questions",
@@ -3574,10 +3574,7 @@
   "url": "https://github.com/coreyhaines31/marketingskills",
   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
   "lang": "JavaScript",
-  "stars": 66395,
-  "gain": null,
-  "gain_days": null,
-  "gain_source": null,
+  "stars": 66399,
   "pushed_at": "2026-12-14T19:10:48Z",
   "created_at": "2026-01-15T19:45:23Z",
   "keywords": [
@@ -3589,10 +3586,9 @@
    "行銷",
    "內容行銷",
    "SEO",
-   "分析"
+   "分析",
+   "內容製作"
   ],
-  "category": "mkt",
-  "usage": "把專案連結貼給 Claude Code 請它安裝技能檔即可使用；內含 CRO、SEO、文案、廣告等數十個行銷技能，以 product-marketing 技能為共同基礎，行銷人可直接受益。",
   "topics": [
    "agent-skills",
    "ai-agents",
@@ -3601,10 +3597,14 @@
    "claude-code",
    "claude-code-plugin"
   ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
   "section": "legends",
   "qualified_at": "2026-12-04T11:04:53+08:00",
-  "checked_at": "2026-12-15T15:48:16+08:00",
-  "desc_zh": "一套給 Claude Code 與 AI 代理使用的行銷技能包，涵蓋轉換率優化（CRO）、文案寫作、SEO、數據分析與成長工程。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "webpack/webpack": {
   "full_name": "webpack/webpack",
@@ -6040,22 +6040,29 @@
   "url": "https://github.com/Anil-matcha/Open-Generative-AI",
   "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
   "lang": "JavaScript",
-  "stars": 37583,
+  "stars": 38993,
+  "pushed_at": "2026-12-14T03:30:07Z",
+  "created_at": "2023-05-09T14:12:37Z",
+  "keywords": [
+   "AI",
+   "內容製作"
+  ],
+  "topics": [
+   "ai-image-generation",
+   "ai-video-generation",
+   "fal-ai-alternative",
+   "generative-ai",
+   "image-to-video",
+   "invideo-alternative"
+  ],
+  "category": "create",
+  "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
   "gain": null,
   "gain_days": null,
   "gain_source": null,
-  "pushed_at": "2026-12-04T03:08:18Z",
-  "created_at": null,
-  "keywords": [
-   "AI"
-  ],
-  "category": "app",
-  "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
-  "topics": [],
   "section": "legends",
   "qualified_at": "2026-12-04T11:04:53+08:00",
-  "checked_at": "2026-12-04T11:37:30+08:00",
-  "desc_zh": "可自行部署的 AI 圖片與影片生成介面，作者宣稱可串接多種模型，並標示 MIT 授權及不設內容過濾。模型的實際存取權、費用與生成內容使用條件仍需另行確認。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "0voice/interview_internal_reference": {
   "full_name": "0voice/interview_internal_reference",
@@ -7842,19 +7849,15 @@
   "url": "https://github.com/HBAI-Ltd/Toonflow-app",
   "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-base",
   "lang": "TypeScript",
-  "stars": 24515,
-  "gain": null,
-  "gain_days": null,
-  "gain_source": null,
+  "stars": 24521,
   "pushed_at": "2026-12-12T08:26:37Z",
   "created_at": "2026-01-29T10:25:45Z",
   "keywords": [
    "AI",
    "Plugin",
-   "MCP"
+   "MCP",
+   "內容製作"
   ],
-  "category": "eco",
-  "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
   "topics": [
    "ai-agents",
    "ai-comic",
@@ -7863,10 +7866,14 @@
    "ai-short-drama",
    "generative-ai"
   ],
+  "category": "create",
+  "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
   "section": "legends",
   "qualified_at": "2026-12-04T11:37:30+08:00",
-  "checked_at": "2026-12-15T15:48:16+08:00",
-  "desc_zh": "製作短劇與漫劇的 AI 影片創作平台，整合劇本、分鏡、角色及場景資產、圖片與影片生成。提供畫布、代理與視覺化流程，原文並列出自行部署、自選模型與插件擴充能力。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "rahuldkjain/github-profile-readme-generator": {
   "full_name": "rahuldkjain/github-profile-readme-generator",
@@ -8243,23 +8250,31 @@
   "url": "https://github.com/zhouxiaoka/autoclip",
   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
   "lang": "Python",
-  "stars": 22769,
+  "stars": 24209,
+  "pushed_at": "2026-12-15T08:41:11Z",
+  "created_at": "2025-07-08T04:51:15Z",
+  "keywords": [
+   "AI",
+   "Claude",
+   "MCP",
+   "內容製作"
+  ],
+  "topics": [
+   "ai-agent",
+   "ai-video-editor",
+   "claude-code",
+   "content-repurposing",
+   "desktop-app",
+   "douyin"
+  ],
+  "category": "create",
+  "usage": "到專案頁 Releases 區下載安裝檔使用",
   "gain": null,
   "gain_days": null,
   "gain_source": null,
-  "pushed_at": "2026-12-07T05:26:47Z",
-  "created_at": null,
-  "keywords": [
-   "AI",
-   "MCP"
-  ],
-  "category": "eco",
-  "usage": "提供桌面版下載，也可用 Docker 架設網頁介面，或用 CLI／MCP 串接自動化；一般使用者直接下載桌面應用程式安裝即可匯入影片自動剪出精華片段。",
-  "topics": [],
   "section": "legends",
   "qualified_at": "2026-12-04T11:04:53+08:00",
-  "checked_at": "2026-12-07T13:36:06+08:00",
-  "desc_zh": "開源的 AI 影片剪輯桌面工具（OpusClip 的替代品）：貼上連結即可把 Podcast、訪談、課程等長影片自動剪成短影音，並產生字幕、封面與發佈文案，適用抖音、小紅書、TikTok、Reels、YouTube Shorts。主打本機執行、免訂閱，也提供 MCP 伺服器。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "jnMetaCode/agency-agents-zh": {
   "full_name": "jnMetaCode/agency-agents-zh",
@@ -8646,16 +8661,12 @@
   "desc": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-",
   "lang": "Java",
   "stars": 21535,
-  "gain": null,
-  "gain_days": null,
-  "gain_source": null,
   "pushed_at": "2026-11-23T01:40:27Z",
   "created_at": "2016-11-13T12:34:31Z",
   "keywords": [
-   "廣告"
+   "廣告",
+   "內容製作"
   ],
-  "category": "app",
-  "usage": "Android 開發元件：工程師在專案 gradle 加入依賴即可整合多核心影片播放（彈幕、字幕、濾鏡、廣告等）；非開發者看功能表評估即可。",
   "topics": [
    "16k",
    "android",
@@ -8664,10 +8675,14 @@
    "gsy",
    "ijkplayer"
   ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
   "section": "legends",
   "qualified_at": "2026-12-04T11:04:53+08:00",
-  "checked_at": "2026-12-15T15:48:16+08:00",
-  "desc_zh": "影片播放器整合方案：支援多種播放核心（IJKplayer、ExoPlayer、MediaPlayer），彈幕、外掛字幕、濾鏡浮水印、GIF 截圖、片頭片中廣告、多影片同播、音量亮度調整等功能一應俱全。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "cube-js/cube": {
   "full_name": "cube-js/cube",
@@ -9147,18 +9162,14 @@
   "url": "https://github.com/laoma528/awesome-zhuiju-free",
   "desc": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
   "lang": "JavaScript",
-  "stars": 18511,
-  "gain": null,
-  "gain_days": null,
-  "gain_source": null,
+  "stars": 18524,
   "pushed_at": "2026-12-15T01:18:06Z",
   "created_at": "2026-06-05T18:14:45Z",
   "keywords": [
    "awesome",
-   "廣告"
+   "廣告",
+   "內容製作"
   ],
-  "category": "list",
-  "usage": "點開 GitHub 網頁直接閱讀，免安裝",
   "topics": [
    "awesome-list",
    "bt-search",
@@ -9167,10 +9178,14 @@
    "free",
    "free-streaming"
   ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
   "section": "legends",
   "qualified_at": "2026-12-04T11:04:53+08:00",
-  "checked_at": "2026-12-15T15:48:16+08:00",
-  "desc_zh": "一份彙整免費、無廣告追劇資源的清單，內容包含線上影視連結、App、網路硬碟搜尋、磁力 BT、字幕、IPTV 直播源等，由社群共同維護並每日檢測連結有效性。提醒：內容多指向第三方非官方影視資源，可能涉及版權與合法性爭議，使用需自行評估風險。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "arc53/DocsGPT": {
   "full_name": "arc53/DocsGPT",
@@ -9756,21 +9771,17 @@
   "url": "https://github.com/JuneYaooo/rea-video",
   "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
   "lang": "Python",
-  "stars": 16803,
-  "gain": null,
-  "gain_days": null,
-  "gain_source": null,
-  "pushed_at": "2026-12-07T05:36:13Z",
+  "stars": 19240,
+  "pushed_at": "2026-12-15T05:34:12Z",
   "created_at": "2026-10-29T16:15:01Z",
   "keywords": [
    "Skill",
    "AI",
    "Codex",
    "Claude",
-   "分析"
+   "分析",
+   "內容製作"
   ],
-  "category": "eco",
-  "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
   "topics": [
    "agent-skills",
    "ai-video",
@@ -9779,10 +9790,14 @@
    "codex",
    "ffmpeg"
   ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
   "section": "legends",
   "qualified_at": "2026-12-04T11:37:30+08:00",
-  "checked_at": "2026-12-07T13:36:06+08:00",
-  "desc_zh": "能「逆向拆解」任何影片的工具：逐個鏡頭判斷是實拍、AI 生成或程式製作，並說明如何複刻，結果以開放的 VIDEO.md 格式輸出。可用來研究競品或爆紅影片的製作手法。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "h2y/Shadowrocket-ADBlock-Rules": {
   "full_name": "h2y/Shadowrocket-ADBlock-Rules",
@@ -9961,19 +9976,14 @@
   "url": "https://github.com/liketrek/TREK",
   "desc": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
   "lang": "TypeScript",
-  "stars": 16342,
-  "gain": null,
-  "gain_days": null,
-  "gain_source": null,
+  "stars": 16346,
   "pushed_at": "2026-12-14T20:40:51Z",
   "created_at": "2026-03-19T11:51:54Z",
   "keywords": [
    "AI",
    "MCP",
-   "理財"
+   "生活應用"
   ],
-  "category": "fin",
-  "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
   "topics": [
    "budget-tracker",
    "collaborative",
@@ -9982,10 +9992,14 @@
    "mcp-server",
    "offline-first"
   ],
+  "category": "life",
+  "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
   "section": "legends",
   "qualified_at": "2026-12-04T11:04:53+08:00",
-  "checked_at": "2026-12-15T15:48:16+08:00",
-  "desc_zh": "開源旅行規劃工具，整合多人協作、預訂、預算、打包清單與旅遊日誌，並提供離線網頁應用、單一登入及 MCP 介面，適合整理團隊或個人行程。"
+  "checked_at": "2026-12-15T17:04:14+08:00"
  },
  "organicmaps/organicmaps": {
   "full_name": "organicmaps/organicmaps",
@@ -10416,5 +10430,340 @@
   "qualified_at": "2026-12-04T11:37:30+08:00",
   "checked_at": "2026-12-15T15:48:16+08:00",
   "desc_zh": "定位為資料科學線上學習導師的資源。原始描述沒有列出完整課程或功能，適合先查看專案內容，評估是否能協助安排自己的資料科學學習路線。"
+ },
+ "GraphiteEditor/Graphite": {
+  "full_name": "GraphiteEditor/Graphite",
+  "url": "https://github.com/GraphiteEditor/Graphite",
+  "desc": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
+  "lang": "Rust",
+  "stars": 28243,
+  "pushed_at": "2026-12-15T07:24:22Z",
+  "created_at": "2020-04-26T07:29:29Z",
+  "keywords": [
+   "內容製作"
+  ],
+  "topics": [
+   "2d-graphics",
+   "animation",
+   "art",
+   "creative-coding",
+   "design",
+   "graphic-design"
+  ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "storytold/filmcraft": {
+  "full_name": "storytold/filmcraft",
+  "url": "https://github.com/storytold/filmcraft",
+  "desc": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+  "lang": "Rust",
+  "stars": 19943,
+  "pushed_at": "2026-12-15T08:20:48Z",
+  "created_at": "2026-09-30T13:41:20Z",
+  "keywords": [
+   "內容製作"
+  ],
+  "topics": [
+   "art",
+   "rust",
+   "video",
+   "video-editing",
+   "video-editor",
+   "video-processing"
+  ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "kajisho5/ffmpeg-skill": {
+  "full_name": "kajisho5/ffmpeg-skill",
+  "url": "https://github.com/kajisho5/ffmpeg-skill",
+  "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+  "lang": "Python",
+  "stars": 16830,
+  "pushed_at": "2026-12-12T12:51:23Z",
+  "created_at": "2026-09-03T14:33:38Z",
+  "keywords": [
+   "Skill",
+   "AI",
+   "Codex",
+   "Claude",
+   "MCP",
+   "內容製作"
+  ],
+  "topics": [
+   "agent-skills",
+   "ai-agents",
+   "audio-processing",
+   "captions",
+   "claude-code",
+   "codex"
+  ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "mltframework/shotcut": {
+  "full_name": "mltframework/shotcut",
+  "url": "https://github.com/mltframework/shotcut",
+  "desc": "cross-platform (Qt), open-source (GPLv3) video editor",
+  "lang": "C++",
+  "stars": 15951,
+  "pushed_at": "2026-12-15T03:24:10Z",
+  "created_at": "2012-04-23T22:37:04Z",
+  "keywords": [
+   "內容製作"
+  ],
+  "topics": [
+   "cross-platform",
+   "gplv3",
+   "mlt",
+   "shotcut",
+   "video-editor"
+  ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "invoke-ai/InvokeAI": {
+  "full_name": "invoke-ai/InvokeAI",
+  "url": "https://github.com/invoke-ai/InvokeAI",
+  "desc": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation ",
+  "lang": "TypeScript",
+  "stars": 29353,
+  "pushed_at": "2026-12-15T04:16:25Z",
+  "created_at": "2022-08-17T01:04:27Z",
+  "keywords": [
+   "AI",
+   "內容製作"
+  ],
+  "topics": [
+   "ai-art",
+   "artificial-intelligence",
+   "generative-art",
+   "image-generation",
+   "img2img",
+   "inpainting"
+  ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "duixcom/Duix-Avatar": {
+  "full_name": "duixcom/Duix-Avatar",
+  "url": "https://github.com/duixcom/Duix-Avatar",
+  "desc": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
+  "lang": "C",
+  "stars": 16810,
+  "pushed_at": "2026-04-21T07:06:36Z",
+  "created_at": "2024-12-24T03:00:26Z",
+  "keywords": [
+   "AI",
+   "內容製作"
+  ],
+  "topics": [
+   "ai-avatar",
+   "ai-avatars",
+   "cloning",
+   "cloning-tool",
+   "digital-human",
+   "multimodal-ai"
+  ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "gztchan/awesome-design": {
+  "full_name": "gztchan/awesome-design",
+  "url": "https://github.com/gztchan/awesome-design",
+  "desc": "🌟 Curated design resources from all over the world.",
+  "lang": null,
+  "stars": 17902,
+  "pushed_at": "2024-07-04T18:17:39Z",
+  "created_at": "2016-07-22T08:06:02Z",
+  "keywords": [
+   "awesome",
+   "內容製作"
+  ],
+  "topics": [
+   "adobe",
+   "awesome",
+   "creative",
+   "curated",
+   "design",
+   "design-system"
+  ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "advplyr/audiobookshelf": {
+  "full_name": "advplyr/audiobookshelf",
+  "url": "https://github.com/advplyr/audiobookshelf",
+  "desc": "Self-hosted audiobook and podcast server",
+  "lang": "JavaScript",
+  "stars": 15337,
+  "pushed_at": "2026-12-14T22:58:35Z",
+  "created_at": "2021-08-17T22:00:40Z",
+  "keywords": [
+   "內容製作"
+  ],
+  "topics": [
+   "audiobook-manager",
+   "audiobooks",
+   "audiobookshelf",
+   "podcasts",
+   "self-hosted"
+  ],
+  "category": "create",
+  "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "jianchang512/pyvideotrans": {
+  "full_name": "jianchang512/pyvideotrans",
+  "url": "https://github.com/jianchang512/pyvideotrans",
+  "desc": "Translate the video from one language to another and embed dubbing & subtitles.",
+  "lang": "Python",
+  "stars": 20093,
+  "pushed_at": "2026-12-15T08:35:42Z",
+  "created_at": "2023-10-02T16:13:19Z",
+  "keywords": [
+   "內容製作"
+  ],
+  "topics": [
+   "speech-to-text",
+   "stt",
+   "subtitle-translation",
+   "text-to-speech",
+   "tts",
+   "video-transition"
+  ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "sparanoid/chinese-copywriting-guidelines": {
+  "full_name": "sparanoid/chinese-copywriting-guidelines",
+  "url": "https://github.com/sparanoid/chinese-copywriting-guidelines",
+  "desc": "Chinese copywriting guidelines for better written communication／中文文案排版指北",
+  "lang": null,
+  "stars": 15885,
+  "pushed_at": "2026-10-12T09:37:50Z",
+  "created_at": "2014-03-17T08:27:16Z",
+  "keywords": [
+   "內容製作"
+  ],
+  "topics": [
+   "chinese",
+   "chinese-simplified",
+   "chinese-traditional",
+   "copywriting",
+   "css",
+   "documentation"
+  ],
+  "category": "create",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "home-assistant/core": {
+  "full_name": "home-assistant/core",
+  "url": "https://github.com/home-assistant/core",
+  "desc": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+  "lang": "Python",
+  "stars": 92872,
+  "pushed_at": "2026-12-15T08:59:00Z",
+  "created_at": "2013-09-17T07:29:48Z",
+  "keywords": [
+   "生活應用"
+  ],
+  "topics": [
+   "asyncio",
+   "hacktoberfest",
+   "home-automation",
+   "internet-of-things",
+   "iot",
+   "mqtt"
+  ],
+  "category": "life",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
+ },
+ "tastejs/todomvc": {
+  "full_name": "tastejs/todomvc",
+  "url": "https://github.com/tastejs/todomvc",
+  "desc": "Helping you select a JavaScript framework - Todo apps for React.js, Angular, Vue and many more",
+  "lang": "JavaScript",
+  "stars": 28977,
+  "pushed_at": "2026-06-06T23:35:53Z",
+  "created_at": "2011-06-03T19:56:33Z",
+  "keywords": [
+   "生活應用"
+  ],
+  "topics": [],
+  "category": "life",
+  "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+  "gain": null,
+  "gain_days": null,
+  "gain_source": null,
+  "section": "legends",
+  "qualified_at": "2026-12-15T17:04:14+08:00",
+  "checked_at": "2026-12-15T17:04:14+08:00"
  }
 }

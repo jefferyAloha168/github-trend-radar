@@ -1,140 +1,285 @@
 {
- "generated_at": "2026-12-15T16:01:53+08:00",
+ "generated_at": "2026-12-15T17:05:24+08:00",
  "items": [
+  {
+   "key": "4a546291f3dd245d",
+   "desc": "OpenShot Video Editor arranges multitrack clips and keyframes scale and position.",
+   "zh_machine": "OpenShot 影片編輯器可安排多軌剪輯以及關鍵影格的比例和位置。"
+  },
+  {
+   "key": "eaae0ce0b1754ade",
+   "desc": "SPlayer decodes video with hardware acceleration—match subtitles and inspect frames precisely",
+   "zh_machine": "SPlayer 透過硬體加速解碼影片 — 匹配字幕並精確檢查幀"
+  },
+  {
+   "key": "68c89bf76f17dd32",
+   "desc": "Play MP4, MKV, AVI files while adjusting subtitles and filters VLC",
+   "zh_machine": "播放 MP4、MKV、AVI 文件，同時調整字幕和濾鏡 VLC"
+  },
+  {
+   "key": "8c593b4c331aa5ba",
+   "desc": "Dial in video quality, subtitles, and playback preferences before streaming with Nova TV Config.",
+   "zh_machine": "在使用 Nova TV Config 進行串流傳輸之前，請調整視訊品質、字幕和播放首選項。"
+  },
+  {
+   "key": "e9c422a96abe3b77",
+   "desc": "Drag subtitle lines against audio peaks and convert caption formats in Subtitle Edit.",
+   "zh_machine": "將字幕行拖曳到音訊峰值並在字幕編輯中轉換字幕格式。"
+  },
+  {
+   "key": "55a83ecb6d2aebc5",
+   "desc": "Queue video links, select format and resolution, then save media for offline playback.",
+   "zh_machine": "對影片連結進行排隊，選擇格式和分辨率，然後儲存媒體以供離線播放。"
+  },
+  {
+   "key": "a93c8636bae20955",
+   "desc": "Arrange clips and drag transitions on Movavi's multitrack timeline to control pacing.",
+   "zh_machine": "在 Movavi 的多軌時間軸上排列剪輯並拖曳過渡以控制節奏。"
+  },
+  {
+   "key": "e8685053b7e1fa8d",
+   "desc": "Trim clips, generate multilingual captions, and remove background noise on a video timeline.",
+   "zh_machine": "修剪剪輯、產生多語言字幕並消除影片時間軸上的背景噪音。"
+  },
+  {
+   "key": "e37e923fdcecaf3f",
+   "desc": "Set video segment boundaries and export cuts without re-encoding.",
+   "zh_machine": "設定影片片段邊界並匯出剪輯，無需重新編碼。"
+  },
+  {
+   "key": "9ba4d71491ce07fd",
+   "desc": "Isolate skin, sky and shadows with PowerWindows and render a finished color grade.",
+   "zh_machine": "使用 PowerWindows 隔離皮膚、天空和陰影並渲染最終的顏色等級。"
+  },
+  {
+   "key": "49e062c3a3a5eda8",
+   "desc": "Auto-caption dialogue and animate clip position in Capcut Pro Novelen Video Editor.",
+   "zh_machine": "Capcut Pro Novelen 影片編輯器中的自動字幕對話和動畫剪輯位置。"
+  },
+  {
+   "key": "c46c13ffc33b2902",
+   "desc": "Pin titles to moving subjects in Filmora, then refine subtitles on a separate track.",
+   "zh_machine": "在 Filmora 中將字幕固定在移動主題上，然後在單獨的軌道上最佳化字幕。"
+  },
   {
    "key": "a00e56c5789adffc",
    "desc": "Well Architected is a complete architectural framework for mission-critical software: principles, references, decision records, SLIs and error budgets, deterministic checks, tools, guardrails and a CLI that cover design, verification and operation through regional failure, data corruption, overload",
-   "zh_machine": ""
+   "zh_machine": "Well Architected 是關鍵任務軟體的完整架構框架：原理、參考、決策記錄、SLI 和錯誤預算、確定性檢查、工具、護欄和 CLI，涵蓋區域故障、資料損壞、過載的設計、驗證和操作"
   },
   {
    "key": "eaf97cd019da823a",
    "desc": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
-   "zh_machine": ""
+   "zh_machine": "最初的 OmniGet。 YouTube、音樂和您購買的課程的免費下載器（Hotmart、Udemy、Kiwify）以及本地 MCP 伺服器，以便 Claude Code、Codex 和 Cursor 可以使用您的登入帳戶、內建瀏覽器和檔案。開源，適用於 Windows、macOS 和 Linux。"
+  },
+  {
+   "key": "690c197ee18918f9",
+   "desc": "A habit tracker app which treats your goals like a Role Playing Game.",
+   "zh_machine": "一個習慣追蹤應用程序，它像角色扮演遊戲一樣對待您的目標。"
+  },
+  {
+   "key": "c59b2b9074ba6590",
+   "desc": "Mealie is a self hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend application built in Vue for a pleasant user experience for the whole family. Easily add recipes into your database by providing the url and mealie will automatically import the relevant data or ad",
+   "zh_machine": "Mealie 是一款自架式食譜管理器和膳食計劃器，具有 RestAPI 後端和 Vue 內建的反應式前端應用程序，可為全家人提供愉快的用戶體驗。透過提供網址輕鬆將食譜新增至您的資料庫中，mealie 將自動匯入相關資料或廣告"
   },
   {
    "key": "77dfbc0fb7cfaf25",
    "desc": "Agentic Development Environment based on OpenCode AI agent",
-   "zh_machine": ""
+   "zh_machine": "基於OpenCode AI智能體的智能體開發環境"
+  },
+  {
+   "key": "981beb095643d5a9",
+   "desc": "Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube download, Demucs vocal isolation, and multilingual translation.",
+   "zh_machine": "創作者和開發者的 Gradio WebUI，具有關鍵 TTS（Edge-TTS、kokoro）和零樣本語音克隆（E2 和 F5-TTS、CosyVoice），以及 Whisper 音訊處理、YouTube 下載、Demucs 聲音隔離和多語言翻譯。"
+  },
+  {
+   "key": "d2dbdf8fe038021d",
+   "desc": "\"ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)\"",
+   "zh_machine": "“ViMax：代理視頻生成（導演、編劇、製片人和視頻生成器一體化）”"
   },
   {
    "key": "d19a073a3cd50392",
    "desc": "APIs for browser automation, E2E testing, and evading bot-detection. Includes CDP Mode: A stealthy configuration for chromium that passes every bot detection test.",
-   "zh_machine": ""
+   "zh_machine": "用於瀏覽器自動化、E2E 測試和逃避機器人偵測的 API。包含 CDP 模式：Chromium 的隱密配置，可透過所有機器人偵測測試。"
   },
   {
    "key": "1902223ce51c560d",
    "desc": "multiplayer coding agent workspace",
-   "zh_machine": ""
+   "zh_machine": "多人編碼代理工作區"
+  },
+  {
+   "key": "e1092b6a4fdb47ca",
+   "desc": "HunyuanVideo: A Systematic Framework For Large Video Generation Model",
+   "zh_machine": "混源視訊：大視訊生成模型的系統框架"
+  },
+  {
+   "key": "2e08c65f5c91e698",
+   "desc": "Python library and CLI for Microsoft Edge's online text-to-speech: neural voices, MP3 output, SRT subtitles. No Edge or API key needed.",
+   "zh_machine": "用於 Microsoft Edge 線上文字轉語音的 Python 庫和 CLI：神經語音、MP3 輸出、SRT 字幕。無需 Edge 或 API 金鑰。"
   },
   {
    "key": "c98db8d5ed35fd28",
    "desc": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
-   "zh_machine": ""
+   "zh_machine": "全端開發人員的 72 項專業技能。將 Claude Code 轉變為您的專家配對程式設計師。"
   },
   {
    "key": "6cfe6be7ce159d74",
    "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-   "zh_machine": ""
+   "zh_machine": "代理技能：將任何流程、想法或問題設計到 ICM 工作區（資料夾結構作為代理架構），或將現有資料夾重組為一個"
+  },
+  {
+   "key": "ddcb63199769e025",
+   "desc": "ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automation systems.",
+   "zh_machine": "ESPHome 是一個透過簡單且強大的設定檔控制 ESP32、ESP8266、BK72xx、RP2040 的系統，並透過家庭自動化系統遠端控制它們。"
+  },
+  {
+   "key": "cec7873bc7c4fed0",
+   "desc": "A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.",
+   "zh_machine": "一款美觀、無損、GPU 加速的 RAW 影像編輯器，在建置時充分考慮了效能。"
+  },
+  {
+   "key": "5320bca019261e20",
+   "desc": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
+   "zh_machine": "AI 編碼代理程式過濾通用 AI 產生的 UI 設計、文字和程式碼的規則。"
+  },
+  {
+   "key": "222296d527b02432",
+   "desc": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
+   "zh_machine": "從 1000 多個網站下載視訊和音頻，使用演講者標籤進行本地轉錄，並使用您首選的 AI 提供者對您的媒體進行總結、翻譯或聊天。"
   },
   {
    "key": "ca376d7d88b14b7c",
    "desc": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-   "zh_machine": ""
+   "zh_machine": "用於代理工具的 OpenRouter。在此加入社群：https://discord.gg/6mQYYfFMAn"
+  },
+  {
+   "key": "7ecc041cf8ff9f46",
+   "desc": "Loop Habit Tracker, a mobile app for creating and maintaining long-term positive habits",
+   "zh_machine": "Loop Habit Tracker，一款用於創建和維持長期積極習慣的行動應用程式"
+  },
+  {
+   "key": "40d6eb92a8fefc74",
+   "desc": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
+   "zh_machine": "一個用於圖像和視頻生成的工作室 - 一個提示欄，每個模型自己的設置，以及一個畫廊中的每個完成的運行。"
+  },
+  {
+   "key": "39f04a459c2b534f",
+   "desc": "视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files.",
+   "zh_machine": "影片硬字幕擷取，產生srt檔。無需申請第三方API，本地實現文本識別。基於深度學習的視訊字幕擷取框架，包含字幕區域偵測、字幕內容擷取。 A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files."
   },
   {
    "key": "712dfc210de80652",
    "desc": "Manage multiple AI terminal agents like Claude Code, Codex, OpenCode, and Amp.",
-   "zh_machine": ""
+   "zh_machine": "管理多個 AI 終端代理，例如 Claude Code、Codex、OpenCode 和 Amp。"
+  },
+  {
+   "key": "b8cddd78887b1a99",
+   "desc": "This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other selenium based solutions do!",
+   "zh_machine": "這是一個 Python API，可讓您取得給定 YouTube 影片的文字記錄/字幕。它也適用於自動產生的字幕，並且不需要 API 金鑰，也不需要無頭瀏覽器，就像其他基於 Selenium 的解決方案一樣！"
+  },
+  {
+   "key": "3aa96f281209e4c9",
+   "desc": "A podcast manager for Android",
+   "zh_machine": "適用於 Android 的播客管理器"
   },
   {
    "key": "27f7327574e9470e",
    "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-   "zh_machine": ""
+   "zh_machine": "除了 Linux、CUDA 和作業系統之外：裸機 UEFI Ring-0 自進化 AI 作業系統在純 x86-64 NASM 和 SM86 SASS 中的單一 RTX 3090 上運行 Qwen4-35B-A3B（150 tok/s，22 GB VRAM 中的 64Kctx 重載）。"
   },
   {
    "key": "53e6ff55ffcab1c6",
    "desc": "Portfolio analytics for quants, written in Python",
-   "zh_machine": ""
+   "zh_machine": "用 Python 編寫的量化投資組合分析"
+  },
+  {
+   "key": "d58f86cea2ec4143",
+   "desc": "快图设计-基于fabric.js和Vue的开源图片编辑器，可自定义字体、素材、设计模板。fabric.js and Vue based image editor, can customize fonts, materials, design templates.",
+   "zh_machine": "快圖設計-基於fabric.js和Vue的開源圖片編輯器，可自訂字體、素材、設計模板。 fabric.js and Vue based image editor, can customize fonts, materials, design templates."
   },
   {
    "key": "19750a1702fdd126",
    "desc": "OWASP dependency-check is a software composition analysis utility that detects publicly disclosed vulnerabilities in application dependencies.",
-   "zh_machine": ""
+   "zh_machine": "OWASP 依賴性檢查是一種軟體組合分析實用程序，可檢測應用程式依賴性中公開揭露的漏洞。"
   },
   {
    "key": "77cb0b73e8265c67",
    "desc": "Local-first chat history analyzer with AI. | 本地优先的 AI 聊天记录分析工具",
-   "zh_machine": ""
+   "zh_machine": "Local-first chat history analyzer with AI. | 本地優先的 AI 聊天記錄分析工具"
   },
   {
    "key": "7a7cf09050b67b21",
    "desc": "零反射全动态Android插件框架",
-   "zh_machine": ""
+   "zh_machine": "零反射全動態Android外掛框架"
+  },
+  {
+   "key": "d91e38707ffec1e8",
+   "desc": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation.",
+   "zh_machine": "開源 AI短劇生成與短劇製作工作台，支援劇本拆解、短劇分鏡、角色一致性管理和影片生成。 Open-source AI short drama studio for storyboarding and video generation."
   },
   {
    "key": "185422552a6a3761",
    "desc": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
-   "zh_machine": ""
+   "zh_machine": "修復那 5% 的緩慢問題。給它一個感覺很慢的命令：它分析運行，嘗試在私人副本中進行更改，並通過差異和內存成本證明節省的時間。 CLI、MCP 伺服器和編碼代理插件。"
   },
   {
    "key": "51fee0aa5dd0f4b2",
    "desc": "A Zotero add-on to retrive CNKI meta data. 一个简单的Zotero 插件，用于识别中文元数据",
-   "zh_machine": ""
+   "zh_machine": "A Zotero add-on to retrive CNKI meta data. 一個簡單的Zotero 插件，用於識別中文元數據"
   },
   {
    "key": "914ffc042ac86b64",
    "desc": "OpenPanel is an open-source web and product analytics platform, an open-source alternative to Mixpanel with optional self-hosting.",
-   "zh_machine": ""
+   "zh_machine": "OpenPanel 是一個開源網路和產品分析平台，是 Mixpanel 的開源替代品，具有可選的自託管功能。"
   },
   {
    "key": "44c89eefbaa8b403",
    "desc": "⚡ A Simple, Speedy, Secure, and Serverless Link Shortener with Analytics, Running Entirely on Cloudflare.",
-   "zh_machine": ""
+   "zh_machine": "⚡ 一個簡單、快速、安全、無伺服器的連結縮短器，具有分析功能，完全在 Cloudflare 上運作。"
   },
   {
    "key": "1f89475f6e8ce5d1",
    "desc": "🔥 基于大模型和 RAG 的智能问数系统，对话式数据分析神器。Text-to-SQL Generation via LLMs using RAG.",
-   "zh_machine": ""
+   "zh_machine": "🔥 基於大模型和 RAG 的智慧問數系統，對話式資料分析神器。 Text-to-SQL Generation via LLMs using RAG."
   },
   {
    "key": "1ccfba86659180d4",
    "desc": "Static analysis for GitHub Actions (and more)",
-   "zh_machine": ""
+   "zh_machine": "GitHub Actions 的靜態分析（及更多）"
   },
   {
    "key": "1c006d4c82e80fb1",
    "desc": "A static analysis security vulnerability scanner for Ruby on Rails applications",
-   "zh_machine": ""
+   "zh_machine": "用於 Ruby on Rails 應用程式的靜態分析安全漏洞掃描器"
   },
   {
    "key": "612708fbc9078ef3",
    "desc": "一站式云原生实时流数据平台，通过0侵入、插件化构建企业级Kafka服务，极大降低操作、存储和管理实时流数据门槛",
-   "zh_machine": ""
+   "zh_machine": "一站式雲端原生即時串流資料平台，透過0侵入、插件建構企業級Kafka服務，大幅降低營運、儲存和管理即時串流資料門檻"
   },
   {
    "key": "ac7d98ff36f23084",
    "desc": "一款轻量级、高度可定制的 Windows桌面和任务栏硬件性能监控工具，支持监测 CPU、GPU、内存、磁盘、网速、FPS 计数、插件扩展及内存清理。A lightweight, customizable hardware monitor for the Windows desktop & taskbar. Features CPU/GPU/RAM/Network monitoring, FPS counter, plugin support, and memory optimization.",
-   "zh_machine": ""
+   "zh_machine": "一款輕量級、高度可自訂的 Windows桌面和工作列硬體效能監控工具，支援監測 CPU、GPU、記憶體、磁碟、網路速度、FPS 計數、插件擴充及記憶體清理。 A lightweight, customizable hardware monitor for the Windows desktop & taskbar. Features CPU/GPU/RAM/Network monitoring, FPS counter, plugin support, and memory optimization."
   },
   {
    "key": "da622687a1feeaff",
    "desc": "Static code analysis for Kotlin",
-   "zh_machine": ""
+   "zh_machine": "Kotlin 的靜態程式碼分析"
   },
   {
    "key": "e6d3d1911d9fba2d",
    "desc": "An interactive Formula 1 race visualisation and data analysis tool built with Python! 🏎️",
-   "zh_machine": ""
+   "zh_machine": "用 Python 建立的互動式一級方程式比賽視覺化和數據分析工具！ 🏎️"
   },
   {
    "key": "240122607475c8e7",
    "desc": "The leader in Customer Data Infrastructure",
-   "zh_machine": ""
+   "zh_machine": "客戶資料基礎設施的領導者"
   },
   {
    "key": "02f7a56a67d9fd24",
    "desc": "Firebase SDK for Apple App Development",
-   "zh_machine": ""
+   "zh_machine": "用於 Apple 應用開發的 Firebase SDK"
   },
   {
    "key": "f1b469330e92fb4f",
@@ -142,99 +287,139 @@
    "zh_machine": "免費克勞德技能：病毒式動畫故事短片（3D 世界中的 2D 角色）與 Three.js + Remotion"
   },
   {
+   "key": "52d54888dcaebde9",
+   "desc": "OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world.",
+   "zh_machine": "OpenShot Video Editor 是一款屢獲殊榮的免費開源影片編輯器，適用於 Linux、Mac 和 Windows，致力於向世界提供高品質的影片編輯和動畫解決方案。"
+  },
+  {
    "key": "087c4e91e6530269",
    "desc": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
-   "zh_machine": ""
+   "zh_machine": "針對複雜軟體系統的生產級客戶端追蹤、分析和分析。"
+  },
+  {
+   "key": "7ead44fffc9344eb",
+   "desc": "Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension.",
+   "zh_machine": "指向任何 URL/YouTube/Podcast 或檔案。掌握要點。 CLI 和 Chrome 擴充功能。"
   },
   {
    "key": "2e8dc1d93c12eb6d",
    "desc": "The user infrastructure platform. You choose the frontend, backend, and database. Hexclave handles everything else.",
-   "zh_machine": ""
+   "zh_machine": "用戶基礎設施平台。您選擇前端、後端和資料庫。 Hexclave 負責處理其他一切。"
   },
   {
    "key": "effb9a6d233b62e3",
    "desc": "MusicPlayer2是一款功能强大的本地音乐播放软件，旨在为用户提供最佳的本地音乐播放体验。它支持歌词显示、歌词卡拉OK样式显示、歌词在线下载、歌词编辑、歌曲标签识别、专辑封面显示、专辑封面在线下载、频谱分析、音效设置、任务栏缩略图按钮、主题颜色、格式转换等功能，支持高度自定义的界面布局，支持多种播放内核（BASS和FFMpeg）。播放器支持大部分常见的音频格式。",
-   "zh_machine": ""
+   "zh_machine": "MusicPlayer2是一款功能強大的本地音樂播放軟體，專為使用者提供最佳的本地音樂播放體驗。它支援歌詞顯示、歌詞卡拉OK樣式顯示、歌詞線上下載、歌詞編輯、歌曲標籤識別、專輯封面顯示、專輯封面線上下載、頻譜分析、音效設定、任務欄縮圖按鈕、主題顏色、格式轉換等功能，支援高度自訂的介面佈局，支援多種播放核心（BASS和FFMpeg）。播放器支援大部分常見的音訊格式。"
   },
   {
    "key": "0ee07c96b1409454",
    "desc": "static analysis of C/C++ code",
-   "zh_machine": ""
+   "zh_machine": "C/C++程式碼靜態分析"
   },
   {
    "key": "ab480584077c9976",
    "desc": "🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market.",
-   "zh_machine": ""
+   "zh_machine": "🔬 金融市場中出色的法學碩士以及深度學習策略和工具的精選清單。"
   },
   {
    "key": "c09ed17671d60f7f",
    "desc": "💎 Android application following best practices:  Kotlin, Coroutines, JetPack, Clean Architecture, Feature Modules, Tests, MVVM, DI, Static Analysis...",
-   "zh_machine": ""
+   "zh_machine": "💎 Android 應用程式遵循最佳實踐：Kotlin、協程、JetPack、乾淨架構、功能模組、測試、MVVM、DI、靜態分析..."
+  },
+  {
+   "key": "9d4375902bdb647e",
+   "desc": "OpenReel Video - Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, no installation, no cloud uploads, no watermarks.",
+   "zh_machine": "OpenReel Video - 基於瀏覽器的專業影片編輯器。開源 CapCut 替代方案。 100%基於瀏覽器，無需安裝，無雲端上傳，無浮水印。"
   },
   {
    "key": "74e4568b845a2c81",
    "desc": "Web-based notebook that enables data-driven, interactive data analytics and collaborative documents with SQL, Scala and more.",
-   "zh_machine": ""
+   "zh_machine": "基於 Web 的筆記本，支援使用 SQL、Scala 等進行資料驅動、互動式資料分析和協作文件。"
+  },
+  {
+   "key": "6b4f555b1dce4bba",
+   "desc": "Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc.",
+   "zh_machine": "Claude Skill：NotebookLM 的多來源內容處理器。支援微信文章、網頁、YouTube、PDF、Markdown、搜尋查詢→播客/PPT/心智圖/測驗等。"
   },
   {
    "key": "db995377b52539c2",
    "desc": "🍀 Local git statistics including GitHub-like contributions calendars.",
-   "zh_machine": ""
+   "zh_machine": "🍀 本地 git 統計數據，包括類似 GitHub 的貢獻日曆。"
   },
   {
    "key": "18b5007a6f5b1b80",
    "desc": "⚗️ Adds code analysis to Laravel improving developer productivity and code quality.",
-   "zh_machine": ""
+   "zh_machine": "⚗️ 為 Laravel 加入程式碼分析，提高開發人員的工作效率和程式碼品質。"
   },
   {
    "key": "62c664c714a45819",
    "desc": "腾讯柠檬清理是针对macOS系统专属制定的清理工具。主要功能包括重复文件和相似照片的识别、软件的定制化垃圾扫描、可视化的全盘空间分析、内存释放、浏览器隐私清理以及设备实时状态的监控等。重点聚焦清理功能，对上百款软件提供定制化的清理方案，提供专业的清理建议，帮助用户轻松完成一键式清理。",
-   "zh_machine": ""
+   "zh_machine": "騰訊檸檬清理是針對macOS系統專屬制定的清理工具。主要功能包括重複檔案和類似照片的識別、軟體的客製化垃圾掃描、可視化的全盤空間分析、記憶體釋放、瀏覽器隱私清理以及設備即時狀態的監控等。重點聚焦清理功能，對上百款軟體提供客製化的清理方案，提供專業的清理建議，幫助使用者輕鬆完成一鍵式清理。"
   },
   {
    "key": "0ad3f571cf1f0246",
    "desc": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时",
-   "zh_machine": ""
+   "zh_machine": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底層操作工具插件，旨在減少 Token 消耗與任務耗時"
+  },
+  {
+   "key": "055cdbf75514e742",
+   "desc": "Generate audiobooks from EPUBs, PDFs and text with synchronized captions.",
+   "zh_machine": "從 EPUB、PDF 和有同步字幕的文字產生有聲書。"
+  },
+  {
+   "key": "6581c851b0460eb2",
+   "desc": "视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。Free, open-source desktop app to generate, translate, dub & burn video subtitles — local Whisper speech-to-text, AI dubbing & voice cloning, offline, GPU-accelerated.",
+   "zh_machine": "視訊轉字幕、字幕翻譯、AI 配音與聲音克隆、字幕燒錄——免費開源的一站式桌面工具。基於 Whisper / FunASR 等本機模型離線語音轉文字，批次處理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。 Free, open-source desktop app to generate, translate, dub & burn video subtitles — local Whisper speech-to-text, AI dubbing & voice cloning, offline, GPU-accelerated."
   },
   {
    "key": "5f94714219e4286f",
    "desc": "Rainbond is an open-source container platform that requires no Kubernetes expertise. Its core capabilities are 100% open source.  It abstracts away infrastructure complexity and provides a unified way to deploy and manage business applications, AI-generated projects, open-source AI software, and lar",
-   "zh_machine": ""
+   "zh_machine": "Rainbond 是一個開源容器平台，不需要 Kubernetes 專業知識。其核心能力100%开源。它抽象化了基礎設施的複雜性，並提供了一種統一的方式來部署和管理業務應用程式、AI 生成的專案、開源 AI 軟體和 lar"
   },
   {
    "key": "b59e287e0e29a514",
    "desc": "🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓",
-   "zh_machine": ""
+   "zh_machine": "🧊 开源LLM可观察平台。一行代码即可监控、评估和实验。 YC W23 🍓"
+  },
+  {
+   "key": "dd977139f88a2fe3",
+   "desc": "Free and open source video editor, based on MLT Framework and KDE Frameworks",
+   "zh_machine": "免費開源影片編輯器，基於 MLT 框架和 KDE 框架"
+  },
+  {
+   "key": "95c3655eb71ab8c3",
+   "desc": "BibiGPT v1 · one-Click AI Summary for Audio/Video & Chat with Learning Content: Bilibili | YouTube | Tweet丨TikTok丨Dropbox丨Google Drive丨Local files | Websites丨Podcasts | Meetings | Lectures, etc. 音视频内容 AI 一键总结 & 对话：哔哩哔哩丨YouTube丨推特丨小红书丨抖音丨快手丨百度网盘丨阿里云盘丨网页丨播客丨会议丨本地文件等 (原 BiliGPT 省流神器 & AI课代表)",
+   "zh_machine": "BibiGPT v1 · one-Click AI Summary for Audio/Video & Chat with Learning Content: Bilibili | YouTube | Tweet丨TikTok丨Dropbox丨Google Drives, etc. files | Websites 和Podcasts |對話：嗶哩嗶哩丨YouTube丨推特丨小紅書丨抖音丨快手丨百度網盤丨阿里雲盤丨網頁丨播客丨會議丨本地文件等 (原 BiliGPT 省流神器 & AI課代表)"
   },
   {
    "key": "af5071d757746701",
    "desc": "Cloud-native SIEM for intelligent security analytics for your entire enterprise.",
-   "zh_machine": ""
+   "zh_machine": "用於整個企業智慧安全分析的雲端原生 SIEM。"
   },
   {
    "key": "89488367df898a61",
    "desc": "Agentic BI. Analytics at the speed of code ⚡️",
-   "zh_machine": ""
+   "zh_machine": "代理 BI。以代码速度进行分析⚡️"
   },
   {
    "key": "e4bfdb4d13904192",
    "desc": "Python Audio Analysis Library: Feature Extraction, Classification, Segmentation and Applications",
-   "zh_machine": ""
+   "zh_machine": "Python音訊分析庫：特徵提取、分類、分割與應用"
   },
   {
    "key": "b881075137a5cfe5",
    "desc": "Easy web analytics. No tracking of personal data.",
-   "zh_machine": ""
+   "zh_machine": "簡單的網路分析。不追蹤個人資料。"
   },
   {
    "key": "3438599776ee2238",
    "desc": "Apache Pinot: a real-time analytics database for low-latency SQL and vector search, serving user-facing and agent-facing applications",
-   "zh_machine": ""
+   "zh_machine": "Apache Pinot：用於低延遲 SQL 和向量搜尋的即時分析資料庫，為面向使用者和麵向代理的應用程式提供服務"
   },
   {
    "key": "606079502c454b50",
    "desc": "面试鸭 - 持续维护的程序员面试题库，1 万多道企业高频面试真题与大厂面试官打磨的题解，帮你拿到满意 offer！⭐️ 2026 最新 AI 大模型面试题、AI 应用开发面试题、AI Agent 面试题、RAG 面试题、Java 后端面试题、前端面试题，以及 Python、Go、C++、MySQL、Redis、Spring、JVM、计算机网络、操作系统、系统设计、场景题、测试、运维等 300+ 题库，覆盖八股文和大厂面经。网页 / 小程序 / IDE 插件多端刷题 💎 开源版为 React + Node.js + 云开发全栈项目 by 程序员鱼皮",
-   "zh_machine": ""
+   "zh_machine": "面試鴨 - 持續維護的程式設計師面試題庫，1 萬多道企業高頻面試真題與大廠面試官打磨的題解，幫你拿到滿意 offer！ ⭐️ 2026 最新 AI 大模型面試題、AI 應用開發面試題、AI Agent 面試題、RAG 面試題、Java 後端面試題、前端面試題，以及 Python、Go、C++、MySQL、Redis、Spring、JVM、電腦網路、作業系統、系統設計、題目、測驗、維圖等題目網頁 / 小程式 / IDE 外掛程式多端刷題 💎 開源版為 React + Node.js + 雲端開發全端專案 by 程式設計師魚皮"
   },
   {
    "key": "b44199b2b71d40a7",
@@ -244,82 +429,122 @@
   {
    "key": "615f12f240e56ee2",
    "desc": "Code samples for YouTube APIs, including the YouTube Data API, YouTube Analytics API, and YouTube Live Streaming API. The repo contains language-specific directories that contain the samples.",
-   "zh_machine": ""
+   "zh_machine": "YouTube API 的程式碼範例，包括 YouTube 資料 API、YouTube Analytics API 和 YouTube Live Streaming API。該存儲庫包含特定於語言的目錄，其中包含範例。"
+  },
+  {
+   "key": "a8274237b0a03f49",
+   "desc": "Advanced real-time screen translator for games, hardcoded subtitles in videos, static text and etc.",
+   "zh_machine": "先進的遊戲即時螢幕翻譯、視訊硬編碼字幕、靜態文字等。"
+  },
+  {
+   "key": "baf468d6d8172d7f",
+   "desc": "A curated list of recent diffusion models for video generation, editing, and various other applications.",
+   "zh_machine": "用於影片生成、編輯和各種其他應用的最新擴散模型的精選清單。"
   },
   {
    "key": "1aa0bbb6979c581d",
    "desc": "DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。",
-   "zh_machine": ""
+   "zh_machine": "DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推薦的上下文洞察插件，透視上下文組成與演進，以及多Agent 協作與通訊。"
   },
   {
    "key": "328417067c4c1861",
    "desc": "斗鱼直播间增强插件（Tampermonkey）",
-   "zh_machine": ""
+   "zh_machine": "鬥魚直播間增強插件（Tampermonkey）"
   },
   {
    "key": "07bfcd820a797e79",
    "desc": "⭐️⭐️⭐️ 电商商城 小程序电商商城系统 PC商城 H5商城 APP商城 Java商城 O2O商城 跨境商城",
-   "zh_machine": ""
+   "zh_machine": "⭐️⭐️⭐️ 電商商城 小程式電商商城系統 PC商城 H5商城 APP商城 Java商城 O2O商城 跨境商城"
   },
   {
    "key": "3f0298ce4b3dd2e4",
    "desc": "🛒 Solidus, the open-source eCommerce framework for industry trailblazers.",
-   "zh_machine": ""
+   "zh_machine": "🛒 Solidus，產業拓荒者的開源電子商務架構。"
   },
   {
    "key": "38dfb7dfcbd4cb7f",
    "desc": "【免费社区版】【企业版】Webfunny是一款集全链路监控和用户行为分析（埋点）系统于一体的大数据分析系统，我们致力于解决线上的疑难杂症和精细化分析业务数据；监控系统面向技术、埋点系统面向业务，两者配合使用，相得益彰。",
-   "zh_machine": ""
+   "zh_machine": "【免費社群版】【企業版】Webfunny是一款集全鏈路監控和用戶行為分析（埋點）系統於一體的大數據分析系統，我們致力於解決線上的疑難雜症和精細化分析業務數據；監控系統面向技術、埋點系統面向業務，兩者配合使用，相得益彰。"
+  },
+  {
+   "key": "72701577d25bf3b7",
+   "desc": "轻量、灵活、易上手的Python剪映草稿生成及导出工具，构建全自动化视频剪辑/混剪流水线。本项目的CapCut版本正于 https://github.com/GuanYixuan/pyCapCut 内开发",
+   "zh_machine": "輕量、靈活、易上手的Python剪映草稿生成及匯出工具，建構全自動化影片剪輯/混剪管線。本專案的CapCut版本正於 https://github.com/GuanYixuan/pyCapCut 內開發"
   },
   {
    "key": "b525c22eee474c72",
    "desc": "可莉的Loon资源库 | 插件 | 脚本 | 规则",
-   "zh_machine": ""
+   "zh_machine": "可莉的Loon資源庫 | 外掛 | 腳本 | 規則"
   },
   {
    "key": "c6d42dc0ea216e1a",
    "desc": "阿里云盘命令行客户端，支持JavaScript插件，支持同步备份功能。",
-   "zh_machine": ""
+   "zh_machine": "阿里雲盤命令列客戶端，支援JavaScript插件，支援同步備份功能。"
   },
   {
    "key": "4507d5e941e53e3e",
    "desc": "👻 在Windows上统计软件使用时长和网站浏览时长",
-   "zh_machine": ""
+   "zh_machine": "👻 在Windows上統計軟體使用時長和網站瀏覽時長"
   },
   {
    "key": "860d71aa64e05945",
    "desc": "迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various scenarios like generate posters, making design easier!",
-   "zh_machine": ""
+   "zh_machine": "迅排設計 - 圖片編輯器、AI 線上海報設計，仿稿定設計，適用於多種場景：海報生成、電商產品圖、文章長圖、影片/公眾號封面等。 A beautiful online image designer, suitable for various scenarios like generate posters, making design easier!"
   },
   {
    "key": "376c470cad3c9e9a",
    "desc": "Lightning ⚡️ fast forecasting with statistical and econometric models.",
-   "zh_machine": ""
+   "zh_machine": "利用統計和計量經濟模型進行閃電⚡️快速預測。"
+  },
+  {
+   "key": "bfa57a4df7e907da",
+   "desc": "A unified inference and post-training framework for accelerated video generation.",
+   "zh_machine": "用於加速視訊產生的統一推理和後訓練框架。"
+  },
+  {
+   "key": "c4b30b9a616ee865",
+   "desc": "The media player for language learning, with dual subtitles, AI-generated subtitles, real-time translation, and more!",
+   "zh_machine": "用於語言學習的媒體播放器，具有雙字幕、人工智慧生成字幕、即時翻譯等！"
   },
   {
    "key": "b7d83ef4c8233a99",
    "desc": "这是一份入门AI/LLM大模型的逐步指南，包含教程和演示代码，带你从API走进本地大模型部署和微调，代码文件会提供Kaggle或Colab在线版本，即便没有显卡也可以进行学习。项目中还开设了一个小型的代码游乐场🎡，你可以尝试在里面实验一些有意思的AI脚本。同时，包含李宏毅 (HUNG-YI LEE）2024生成式人工智能导论课程的完整中文镜像作业。",
-   "zh_machine": ""
+   "zh_machine": "這是一份入門AI/LLM大模型的逐步指南，包含教學和示範程式碼，帶你從API走進本地大模型部署和微調，程式碼檔案會提供Kaggle或Colab線上版本，即使沒有顯示卡也可以進行學習。專案中也開設了一個小型的程式碼遊樂場🎡，你可以嘗試在裡面實驗一些有趣的AI腳本。同時，包含李宏毅 (HUNG-YI LEE）2024生成式人工智慧導論課程的完整中文鏡像作業。"
   },
   {
    "key": "459047d5a6fd521a",
    "desc": "A highly performant e-commerce template using Next.js",
-   "zh_machine": ""
+   "zh_machine": "使用 Next.js 的高效能電子商務模板"
   },
   {
    "key": "239f2bbb592f09e4",
    "desc": "DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI数据分析师，自动分析大量数据，一键生成专业分析报告！",
-   "zh_machine": ""
+   "zh_machine": "DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI資料分析師，自動分析大量數據，一鍵產生專業分析報告！"
   },
   {
    "key": "29fc8a7aed1ac7f4",
    "desc": "The FlutterShop template makes it easier to develop an e-commerce app using Flutter. It includes all the necessary pages to build a shopping app for both Android and iOS using flutter.",
-   "zh_machine": ""
+   "zh_machine": "FlutterShop 範本讓使用 Flutter 開發電子商務應用程式變得更加容易。它包含使用 flutter 為 Android 和 iOS 建立購物應用程式所需的所有頁面。"
+  },
+  {
+   "key": "d7f2bbc10bf29ffb",
+   "desc": "cliamp - Terminal music player inspired by winamp",
+   "zh_machine": "cliamp - 受 winamp 啟發的終端音樂播放器"
   },
   {
    "key": "12f239537d49cca2",
    "desc": "Typora Plugin. Feature Enhancement Tool | Typora 插件，功能增强工具",
-   "zh_machine": ""
+   "zh_machine": "Typora Plugin. Feature Enhancement Tool | Typora 插件，功能增強工具"
+  },
+  {
+   "key": "937650b1359347b6",
+   "desc": "Modern desktop YouTube downloader with a clean interface. Choose from available video formats, download playlists, extract audio, fetch subtitles, and use SponsorBlock. Also supports other yt-dlp-compatible sites",
+   "zh_machine": "現代桌面 YouTube 下載器，介面簡潔。從可用的視訊格式中進行選擇、下載播放清單、提取音訊、獲取字幕以及使用 SponsorBlock。也支援其他 yt-dlp 相容網站"
+  },
+  {
+   "key": "33f4a67f273da61b",
+   "desc": "YouTube (Video) Browser-Extension. [Top1 FOSS.]  Enrich your experience & choice! 🧰Smart features📌set & forget📌100s of tweaks. Longest-standing. Join🧩us?👨‍👩‍👧‍👧 ⋮  ⋮  ⋮  ⋮  ⋮   {playback|discovery|extra player buttons|quality|codec|full tab|full screen|no distraction|shorts}",
+   "zh_machine": "YouTube（影片）瀏覽器擴充功能。 [Top1 FOSS.] 豐富您的體驗與選擇！ 🧰智能功能📌設定後忘記📌100 次調整。歷史最悠久。加入🧩我們？ 👨‍👩‍👧‍👧 ⋮ ⋮ ⋮ ⋮ ⋮ {播放|發現|額外播放器按鈕|品質|編解碼器|全標籤|全螢幕|無幹擾|短褲}}"
   },
   {
    "key": "41656cb7bebc56ba",
@@ -327,94 +552,109 @@
    "zh_machine": "用於資料科學的 Python 資源精選清單。"
   },
   {
+   "key": "dddbe24876d15754",
+   "desc": "On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.",
+   "zh_machine": "裝置上字幕產生可直接連接 DaVinci Resolve、Premiere 和 After Effects。"
+  },
+  {
    "key": "b7f50e0c0463afd2",
    "desc": "微信 4.x 数据库解密与分析，支持实时更新、聊天记录与朋友圈导出、年度总结。",
-   "zh_machine": ""
+   "zh_machine": "微信 4.x 資料庫解密與分析，支援即時更新、聊天記錄與朋友圈匯出、年度總結。"
   },
   {
    "key": "c88969657d3a38fb",
    "desc": "🌈 一个专注于前端视觉效果的集合应用，包含CSS动效、Canvas动画、Three.js3D、人工智能应用等上百个案例（持续更新）",
-   "zh_machine": ""
+   "zh_machine": "🌈 一個專注於前端視覺效果的集合應用，包含CSS動效、Canvas動畫、Three.js3D、人工智慧應用等上百個案例（持續更新）"
   },
   {
    "key": "be9573858acadf20",
    "desc": "程序员鱼皮编程导航原创开源项目，一款免费且纯前端实现的闯关交互式 SQL 自学教程网站（Interactive SQL Learning Platform），帮助零基础用户、程序员与数据分析师通过实战快速掌握 MySQL、SQLite、PostgreSQL 等常用 SQL 数据库语法。项目内置 30 个体系化主线关卡、15 个趣味实战自定义关卡和自由运行的 SQL 练习广场，基于 Vue 3 + TypeScript + Vite + Ant Design Vue + Pinia + Monaco Editor + sql.js（WebAssembly）+ ByteMD 构建，无需后端与本地安",
-   "zh_machine": ""
+   "zh_machine": "程式設計師魚皮程式設計導航原創開源項目，一個免費且純前端實現的闖關互動式 SQL 自學教學網站（Interactive SQL Learning Platform），幫助零基礎使用者、程式設計師與資料分析師透過實戰快速掌握 MySQL、SQLite、PostgreSQL 等常用 SQL 資料庫語法。專案內建 30 個體系化主線關卡、15 個趣味實戰自訂關卡和自由運行的 SQL 練習廣場，基於 Vue 3 + TypeScript + Vite + Ant Design Vue + Pinia + Monaco Editor + sql.js（WebAssembly）+ ByteMD 構建，無需後端與本地安"
   },
   {
    "key": "97eb00902521b060",
    "desc": "Aimeos PHP e-commerce framework for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce",
-   "zh_machine": ""
+   "zh_machine": "Aimeos PHP 電子商務框架，適用於超快速的線上商店、可擴展的市場、複雜的 B2B 應用程式和#gigacommerce"
+  },
+  {
+   "key": "1285e05d0de767b0",
+   "desc": "Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.",
+   "zh_machine": "Bazarr 是 Sonarr 和 Radarr 的配對應用程式。它根據您的要求管理和下載字幕。您可以透過電視節目或電影來定義您的偏好，Bazarr 會為您處理一切。"
   },
   {
    "key": "f25cd88529809113",
    "desc": "📊 A minimalist, self-hosted WakaTime-compatible backend for coding statistics",
-   "zh_machine": ""
+   "zh_machine": "📊 一個極簡的、自架的 WakaTime 相容後端，用於編碼統計"
   },
   {
    "key": "24ed7c1bffb5fa93",
    "desc": ":helicopter::rocket:基于Flink实现的商品实时推荐系统。flink统计商品热度，放入redis缓存，分析日志信息，将画像标签和实时记录放入Hbase。在用户发起推荐请求后，根据用户画像重排序热度榜，并结合协同过滤和标签两个推荐模块为新生成的榜单的每一个产品添加关联产品，最后返回新的用户列表。",
-   "zh_machine": ""
+   "zh_machine": ":helicopter::rocket:基於Flink實現的商品即時推薦系統。 flink統計商品熱度，放入redis緩存，分析日誌訊息，將畫像標籤和即時記錄放入Hbase。在用戶發起推薦請求後，根據用戶畫像重排序熱度榜，並結合協同過濾和標籤兩個推薦模組為新生成的榜單的每一個產品添加關聯產品，最後返回新的用戶列表。"
   },
   {
    "key": "f6b550fac2f7334c",
    "desc": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentations, PDF, code) continue there with the MRNote AI workspace: notebooks, canvas, databases, calendar. Copilot edits real Word, Excel and PowerPoint fi",
-   "zh_machine": ""
+   "zh_machine": "MR Office 現在是 MRNote 的一部分 → github.com/mrnote-ai/MRNote。最接近 Microsoft Office 的開源編輯器（文件、電子表格、簡報、PDF、程式碼）繼續使用 MRNote AI 工作區：筆記本、畫布、資料庫、日曆。 Copilot 編輯真實的 Word、Excel 和 PowerPoint fi"
   },
   {
    "key": "5157cbde31427042",
    "desc": "Probabilistic reasoning and statistical analysis in TensorFlow",
-   "zh_machine": ""
+   "zh_machine": "TensorFlow 中的機率推理與統計分析"
   },
   {
    "key": "57867a8884d04162",
    "desc": "Data Science Roadmap from A to Z",
-   "zh_machine": ""
+   "zh_machine": "從 A 到 Z 的數據科學路線圖"
   },
   {
    "key": "3ecaca3944cf7743",
    "desc": "A simple, cross platform, modulith ecommerce system built on .NET",
-   "zh_machine": ""
+   "zh_machine": "一個基於 .NET 建構的簡單、跨平台、模組化電子商務系統"
   },
   {
    "key": "a72d0c8bc7d7944f",
    "desc": "《专 业 团 队》🕺🏿 🕺🏿 🕺🏿 🕺🏿 ⚰️🕺🏿 🕺🏿 🕺🏿 🕺🏿 | 专治 CSDN 广告与各种灵魂打击 | 🐵 油猴脚本 | TamperMonkey | Chrome | FireFox | CSDN 页面浮窗广告完全过滤净化 | 国服最强 CSDN 绿化脚本",
-   "zh_machine": ""
+   "zh_machine": "《專 業 團 隊》🕺🏿 🕺🏿 🕺🏿 🕺🏿 ⚰️🕺🏿 🕺🏿 🕺DN🏿🕺 腳本 🏿 🕺🏿 🕺DN🏿 靈魂油腳本 🏿 FireFox | CSDN 頁面浮窗廣告完全過濾淨化 | 國服最強 CSDN 綠化腳本"
   },
   {
    "key": "4e6d251a3ab7e7bd",
    "desc": "Text and supporting code for Think Stats, 2nd Edition",
-   "zh_machine": ""
+   "zh_machine": "Think Stats 第二版的文字和支援程式碼"
   },
   {
    "key": "ad22126e75676200",
    "desc": "An open-source implementation of uTools, a high-performance, scalable application launcher and plugin platform | Supports macOS and Windows, 一个高性能、可扩展的应用启动器和插件平台  uTools 的开源实现 | 支持 macOS 和 Windows",
-   "zh_machine": ""
+   "zh_machine": "An open-source implementation of uTools, a high-performance, scalable application launcher and plugin platform | Supports macOS and Windows, 一個高效能、可擴展的應用啟動器和插件平台 uTools 的開源實作 | 支援 macOS 和 Windows"
   },
   {
    "key": "b028ba26574a531c",
    "desc": "本插件可以用于CSDN/知乎/脚本之家/博客园/掘金等网站,一键下载文章html或markdown文件;实现无需登录一键复制代码;支持选中代码;或者代码右上角按钮的一键复制;解除关注博主即可阅读全文提示;去除登录弹窗;去除跳转APP弹窗.",
-   "zh_machine": ""
+   "zh_machine": "此插件可用於CSDN/知乎/腳本之家/博客園/掘金等網站,一鍵下載文章html或markdown文件;實現無需登錄一鍵複製代碼;支持選中代碼;或代碼右上角按鈕的一鍵複製;解除關注博主即可閱讀全文提示;去除登錄彈窗;去除跳轉APP彈窗."
+  },
+  {
+   "key": "a062a9df153bb160",
+   "desc": "an agentic cms self-hosted on cloudflare, for podcasts, blogs, photos, videos, documents, and curated urls.",
+   "zh_machine": "一個在 cloudflare 上自架的代理 cms，用於播客、部落格、照片、影片、文件和精選 URL。"
   },
   {
    "key": "db391a2cdbdc4aff",
    "desc": "Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存",
-   "zh_machine": ""
+   "zh_machine": "Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 攬盡萬象（桌面版） —— 致力於讓數百個DSH插件和諧共存"
   },
   {
    "key": "010bfb9134081287",
    "desc": "Corda is an open source blockchain project, designed for business from the start. Only Corda allows you to build interoperable blockchain networks that transact in strict privacy. Corda's smart contract technology allows businesses to transact directly, with value.",
-   "zh_machine": ""
+   "zh_machine": "Corda 是一個開源區塊鏈項目，從一開始就為商業而設計。只有 Corda 允許您建立可互通的區塊鏈網絡，並在嚴格隱私的情況下進行交易。 Corda 的智慧合約技術讓企業直接進行有價值的交易。"
   },
   {
    "key": "6ae3384ff1b7c07b",
    "desc": "Google Maps Scraper & Lead Generation Tool. Extract 50+ data points including business emails, phone numbers, and social profiles. Includes enrichment features, API access, and a generous free plan with 200 searches/month.",
-   "zh_machine": ""
+   "zh_machine": "谷歌地圖抓取工具和潛在客戶生成工具。 Extract 50+ data points including business emails, phone numbers, and social profiles. Includes enrichment features, API access, and a generous free plan with 200 searches/month."
   },
   {
    "key": "0632ac4485647832",
    "desc": "有关burpsuite的插件(非商店),文章以及使用技巧的收集(此项目不再提供burpsuite破解文件,如需要请在博客mrxn.net下载)---Collection of burpsuite plugins (non-stores), articles and tips for using Burpsuite, no crack version file",
-   "zh_machine": ""
+   "zh_machine": "有關burpsuite的插件(非商店),文章以及使用技巧的收集(此項目不再提供burpsuite破解文件,如需要請在博客mrxn.net下載)---Collection of burpsuite plugins (non-stores), articles and tips for using Burpsuite, no crack version file crack version file"
   },
   {
    "key": "da7e058416413436",
@@ -422,24 +662,14 @@
    "zh_machine": "此 GitHub 操作有助於將很酷的開發指標添加到您的 github 設定檔自述文件中"
   },
   {
-   "key": "9700df31973ea744",
-   "desc": "A framework for collecting and analyzing prediction market data, including the largest publicly available dataset of Polymarket and Kalshi market and trade data.",
-   "zh_machine": ""
-  },
-  {
-   "key": "7b4e942f3694c7a6",
-   "desc": "Windrecorder is a memory search app by records everything on your screen in small size, to let you rewind what you have seen, query through OCR text or image description, and get activity statistics, like Microsoft's Windows Recall or Rewind.",
-   "zh_machine": ""
-  },
-  {
    "key": "24ed72116a53031a",
    "desc": "全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",
-   "zh_machine": ""
+   "zh_machine": "全能協定分析工具：瀏覽器抓包 + MITM 代理 + 指紋偽裝 + AI 分析 + MCP Server 無縫對接 AI Agent/IDE | All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI 零 spoofing & MMers CP )"
   },
   {
    "key": "6c9789acb4c37987",
    "desc": "Visual profiler for Python",
-   "zh_machine": ""
+   "zh_machine": "Python 可视化分析器"
   },
   {
    "key": "085c74e393bc8227",
@@ -447,164 +677,189 @@
    "zh_machine": "用於人工智慧驅動的資料存取和工具整合的官方 Microsoft MCP（模型上下文協定）伺服器實作目錄"
   },
   {
-   "key": "dc640d2e2fdd0c52",
-   "desc": "An API Client package to access the APIs for NBA.com",
-   "zh_machine": ""
+   "key": "613de322ca4dede6",
+   "desc": "KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping list before you go shopping. You can also create recipes and add items based on what you want to cook.",
+   "zh_machine": "KitchenOwl 是一個自架的雜貨清單和食譜管理器。後端使用 Flask 製作，前端使用 Flutter 製作。在購物前輕鬆將商品添加到您的購物清單中。您還可以創建食譜並根據您想要烹飪的內容添加項目。"
   },
   {
    "key": "8be34c77fd23a017",
    "desc": "你的全网内容推荐 Personal Agent：开源、跑在你自己电脑上，持续理解你，替你从 B站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个平台和任意网站找值得看的内容（支持 DeepSeek Harness 插件）。| Your personal agent for content recommendation across the web: open source, runs on your machine, learns who you are, and finds what's worth your time across 14 platforms.",
-   "zh_machine": ""
-  },
-  {
-   "key": "155d3fa937ffd8c9",
-   "desc": "Blazing-fast, Neuro-symbolic Data-Wrangling toolkit",
-   "zh_machine": ""
+   "zh_machine": "你的全網內容推薦 Personal Agent：開源、跑在你自己電腦上，持續理解你，替你從 B站、小紅書、抖音、YouTube、X、知乎、Reddit 等 14 個平台和任何網站找值得看的內容（支援 DeepSeek Harness 插件）。 | Your personal agent for content recommendation across the web: open source, runs on your machine, learns who you are, and finds what's worth your time across 14 platforms."
   },
   {
    "key": "3febac0f2b34e196",
    "desc": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-   "zh_machine": ""
+   "zh_machine": "您的應用程式看起來是人工智慧生成的。文森特·梵高注意到了。 An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites."
   },
   {
    "key": "f36f2032927f71d1",
    "desc": "白霜拼音：蒹葭苍苍，白露为霜。白霜拼音使用高质量语料，进行分词，重新统计字频、词频，归一化，打造纯净、词频准确、智能的词库。白霜词库是目前rime方案下最好的开源词库，经评测准确性已经不输于商业输入法。在墨奇输入法内置，欢迎使用。",
-   "zh_machine": ""
+   "zh_machine": "白霜拼音：蒹葭蒼蒼，白露為霜。白霜拼音使用高品質語料，進行分詞，重新統計字頻、詞頻，歸一化，打造純淨、詞頻準確、智慧的詞庫。白霜詞庫是目前rime方案下最好的開源字庫，經評測準確性已經不輸於商業輸入法。在墨奇輸入法內置，歡迎使用。"
   },
   {
    "key": "a817f6b2c404cba0",
    "desc": "Core Framework for the Open Core Data & Experience Management Platform (PIM, MDM, CDP, DAM, DXP/CMS & Digital Commerce)",
-   "zh_machine": ""
+   "zh_machine": "開放核心資料和體驗管理平台的核心架構（PIM、MDM、CDP、DAM、DXP/CMS 和數位商務）"
+  },
+  {
+   "key": "c4983d740dceef61",
+   "desc": "Free open source home automation system for Linux, Windows, Raspberry Pi. Supports Z-Wave, Zigbee, MQTT, and 150+ devices.",
+   "zh_machine": "適用於 Linux、Windows、Raspberry Pi 的免費開源家庭自動化系統。支援 Z-Wave、Zigbee、MQTT 和 150 多個設備。"
   },
   {
    "key": "97ce03276efb9342",
    "desc": "An open-source, high-performance quantitative trading framework in C++/Python focused on strategy analysis and backtesting Trading model R&D · Ultra-fast engine · Efficient backtesting",
-   "zh_machine": ""
+   "zh_machine": "專注於策略分析與回測的開源高效能C++/Python量化交易框架 交易模型研發 · 超快引擎 · 高效回測"
   },
   {
    "key": "b727188fe7b81ec6",
    "desc": "A charting and data visualization library for Unity.   Unity数据可视化图表插件。",
-   "zh_machine": ""
+   "zh_machine": "A charting and data visualization library for Unity. Unity資料視覺化圖表插件。"
   },
   {
    "key": "bbdb22640451ad22",
    "desc": "An open-source package that brings the power of modern headless e-commerce functionality to Laravel.",
-   "zh_machine": ""
+   "zh_machine": "一個開源包，為 Laravel 帶來了現代無頭電子商務功能的強大功能。"
   },
   {
    "key": "1dd1d65e2dcb1719",
    "desc": "A collection of scientific methods, processes, algorithms, and systems to build stories & models.",
-   "zh_machine": ""
+   "zh_machine": "用於建構故事和模型的科學方法、流程、演算法和系統的集合。"
   },
   {
    "key": "6f5ce056b4f297e1",
    "desc": "The official Java SDK for Model Context Protocol servers and clients. Maintained in collaboration with Spring AI",
-   "zh_machine": ""
+   "zh_machine": "用於模型上下文協定伺服器和客戶端的官方 Java SDK。與 Spring AI 合作維護"
   },
   {
    "key": "de395e5e68722aeb",
    "desc": "Java dataframe and visualization library",
-   "zh_machine": ""
+   "zh_machine": "Java 資料框架與視覺化函式庫"
   },
   {
    "key": "4b7924e06e781a7c",
    "desc": "Fortio load testing library, command line tool, advanced echo server and web UI in go (golang). Allows to specify a set query-per-second load and record latency histograms and other useful stats.",
-   "zh_machine": ""
+   "zh_machine": "Fortio 負載測試庫、命令列工具、進階 echo 伺服器和 go (golang) 中的 Web UI。允許指定一組每秒查詢負載並記錄延遲直方圖和其他有用的統計資料。"
+  },
+  {
+   "key": "ea8d9d067e4deddb",
+   "desc": "📷 A composable image editor using Core Image and Metal.",
+   "zh_machine": "📷 使用 Core Image 和 Metal 的可組合影像編輯器。"
   },
   {
    "key": "c84ecc0dcb5d7d30",
    "desc": "A framework helps you quickly build AI Native IDE products. MCP Client, supports Model Context Protocol (MCP) tools via MCP server.",
-   "zh_machine": ""
+   "zh_machine": "框架幫助您快速建立AI Native IDE產品。 MCP 用戶端，透過 MCP 伺服器支援模型上下文協定 (MCP) 工具。"
   },
   {
    "key": "3d2528960ee99c92",
    "desc": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
-   "zh_machine": ""
+   "zh_machine": "winc 是一個使用 Rust 和 CPUI（我們自己的 UI 工具包）建立的桌面編輯器。它在大約十分之一秒內啟動，在打開大檔案時保持輕便，並立即響應每次擊鍵和滾動。"
   },
   {
    "key": "c07cc94ed8d8945e",
    "desc": "Visualise Go runtime metrics in real time",
-   "zh_machine": ""
+   "zh_machine": "即時視覺化 Go 運行時指標"
   },
   {
    "key": "082f0fe6b0a85bb7",
    "desc": "MNE: Magnetoencephalography (MEG) and Electroencephalography (EEG) in Python",
-   "zh_machine": ""
+   "zh_machine": "MNE：Python 中的腦磁圖 (MEG) 和腦電圖 (EEG)"
+  },
+  {
+   "key": "f6b41356412662f1",
+   "desc": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
+   "zh_machine": "開源、本地優先的對話式 AI 影片編輯器，具有專業的多軌時間軸、代理技能、MCP 整合和 Remotion 渲染。"
   },
   {
    "key": "52d9da72e1813ac3",
    "desc": "基于 Spring Boot 4.1、Java 25、Spring AI 2.0、React、PostgreSQL/pgvector、Redis 和 RustFS 构建的开源 AI 面试平台，支持简历智能分析、模拟面试、语音面试和知识库 RAG。",
-   "zh_machine": ""
+   "zh_machine": "基於 Spring Boot 4.1、Java 25、Spring AI 2.0、React、PostgreSQL/pgvector、Redis 和 RustFS 建立的開源 AI 面試平台，支援簡歷智慧分析、模擬面試、語音面試和知識庫 RAG。"
   },
   {
    "key": "7c83fea98b82b5db",
    "desc": "毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，Clash订阅转换。",
-   "zh_machine": ""
+   "zh_machine": "毒奶自用，懶人設定檔（Quantumult X）：去廣告分流規則、blackmatrix7分流規則，Clash訂閱轉換。"
   },
   {
    "key": "171f57aa23ed81a3",
    "desc": "Better GitHub statistics images for your profile, with stats from private repos too",
-   "zh_machine": ""
+   "zh_machine": "為您的個人資料提供更好的 GitHub 統計圖像，還包含來自私人存儲庫的統計信息"
   },
   {
    "key": "77faed8f9927e678",
    "desc": "simple statistics for node & browser javascript",
-   "zh_machine": ""
+   "zh_machine": "節點和瀏覽器 javascript 的簡單統計"
+  },
+  {
+   "key": "031a76c636698ff3",
+   "desc": "online image editor",
+   "zh_machine": "線上圖像編輯器"
   },
   {
    "key": "aa504fb6b94809cf",
    "desc": "Shopware 6 is an open commerce platform based on Symfony Framework and Vue and supported by a worldwide community and more than 3.100 community extensions",
-   "zh_machine": ""
+   "zh_machine": "Shopware 6 是一個基於 Symfony 框架和 Vue 的開放商務平台，並得到全球社區和 3,100 多個社區擴展的支持"
+  },
+  {
+   "key": "6fb36fb385cf18c6",
+   "desc": "Transcribe and summarize videos and podcasts using AI. Open-source, multi-platform, and supports multiple languages.",
+   "zh_machine": "使用 AI 轉錄和總結影片和播客。開源、多平台、支援多種語言。"
   },
   {
    "key": "f07619e2919f4035",
    "desc": "The advanced business logic framework for Ruby.",
-   "zh_machine": ""
+   "zh_machine": "Ruby 的高階業務邏輯架構。"
   },
   {
    "key": "ba7ed3f3c1fd8b07",
    "desc": "基于QuantumultX，Loon，Surge的配置重写，脚本，插件",
-   "zh_machine": ""
+   "zh_machine": "基於QuantumultX，Loon，Surge的配置重寫，腳本，插件"
   },
   {
    "key": "668b55198fc57728",
    "desc": "Drag and Drop Website Builder and CMS with E-commerce",
-   "zh_machine": ""
+   "zh_machine": "透過電子商務拖放網站產生器和 CMS"
+  },
+  {
+   "key": "fc3c4663e5bf16ae",
+   "desc": "A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native rendering, and a frame-accurate timeline — all free and open source under MIT.",
+   "zh_machine": "基於 Rust、Tauri v2 和 React 19 構建的硬體加速影片編輯器。低於 10 毫秒的幀解碼、GPU 原生渲染和幀精確的時間軸 — 全部在 MIT 下免費開源。"
   },
   {
    "key": "cad4974597fe4089",
    "desc": "结构化复杂 SQL 生成器（SQL Generator）是由程序员鱼皮开源的纯前端在线工具，支持用 JSON 模板以类似函数调用与嵌套传参的方式编写结构化语句并一键生成完整的复杂 SQL，也可作为通用重复代码生成器使用。项目面向大数据离线分析、Hive 与 Spark 数仓开发及日常 MySQL 查询场景，内置静态参数替换、参数透传、括号嵌套子查询解析与可视化调用树分析功能，有效降低上千行重复 SQL 的维护成本。技术栈基于 Vue 3、TypeScript、Vite、Ant Design Vue 与 Monaco Editor 构建，代码轻量清晰、重逻辑轻页面，适合前端开发者学习递归解析算法",
-   "zh_machine": ""
+   "zh_machine": "結構化複雜 SQL 產生器（SQL Generator）是由程式設計師魚皮開源的純前端線上工具，支援以 JSON 範本以類似函數呼叫與巢狀傳參的方式編寫結構化語句並一鍵產生完整的複雜 SQL，也可作為通用重複程式碼產生器使用。專案針對大數據離線分析、Hive 與 Spark 數倉開發及日常 MySQL 查詢場景，內建靜態參數替換、參數透傳、括號巢狀子查詢解析與視覺化呼叫樹分析功能，有效降低上千行重複 SQL 的維護成本。技術堆疊基於 Vue 3、TypeScript、Vite、Ant Design Vue 與 Monaco Editor 構建，程式碼輕量清晰、重邏輯輕頁面，適合前端開發者學習遞歸解析演算法"
   },
   {
    "key": "475491f277e0889e",
    "desc": "The official repository for ROOT: analyzing, storing and visualizing big data, scientifically",
-   "zh_machine": ""
+   "zh_machine": "ROOT 官方儲存庫：科學地分析、儲存和視覺化大數據"
   },
   {
    "key": "529dd9f1f7e6b2fb",
    "desc": "The system statistics collection daemon. Please send Pull Requests here!",
-   "zh_machine": ""
+   "zh_machine": "系統統計收集守護程式。請在此處發送請求請求！"
   },
   {
    "key": "776fe6ce37d46546",
    "desc": "使用flutter构建的漫画阅读器，通过插件提供漫画支持。",
-   "zh_machine": ""
+   "zh_machine": "使用flutter建構的漫畫閱讀器，透過外掛提供漫畫支援。"
   },
   {
    "key": "3b46f948e3106565",
    "desc": "Statistical and Algorithmic Investing Strategies for Everyone",
-   "zh_machine": ""
+   "zh_machine": "適合所有人的統計和演算法投資策略"
   },
   {
    "key": "77c22f54ea0f3755",
    "desc": "DeepSeek Harness 的 Agent Teams 多智能体协作插件，支持多个 AI Agent 组成团队，协同完成复杂任务，实现任务分配、并行执行、成员通信与团队协作。 AgentTeams plugin for DeepSeek Harness",
-   "zh_machine": ""
+   "zh_machine": "DeepSeek Harness 的 Agent Teams 多智能體協作插件，支援多個 AI Agent 組成團隊，協同完成複雜任務，實現任務分配、並行執行、成員通訊與團隊合作。 AgentTeams plugin for DeepSeek Harness"
   },
   {
    "key": "c4f7d77967676c90",
    "desc": "Python 3 API wrapper for Garmin Connect to get statistics and set activities",
-   "zh_machine": ""
+   "zh_machine": "Garmin Connect 的 Python 3 API 包裝器用於取得統計資料和設定活動"
   },
   {
    "key": "e44d77815049378d",
@@ -612,69 +867,109 @@
    "zh_machine": "NextDNS（具有進階功能的 DoH 代理程式）的設定指南"
   },
   {
+   "key": "85a9f572d60a7930",
+   "desc": "用 Claude Code Skills 做的视频剪辑 Agent",
+   "zh_machine": "用 Claude Code Skills 做的影片剪輯 Agent"
+  },
+  {
    "key": "ca53bd534d96c8f9",
    "desc": "A Django based shop system",
-   "zh_machine": ""
+   "zh_machine": "基於 Django 的商店系統"
   },
   {
    "key": "e5a42ffdae2f27cd",
    "desc": "A secure REST API and Model Context Protocol (MCP) server for your vault.",
-   "zh_machine": ""
+   "zh_machine": "適用於您的保管庫的安全性 REST API 和模型上下文協定 (MCP) 伺服器。"
   },
   {
    "key": "0c61c9b733fdef04",
    "desc": "面向 A 股日K、分钟K与ETF分钟数据的本地量化引擎，集成增量同步、本地缓存、复权、批量查询、回测与指标计算。",
-   "zh_machine": ""
+   "zh_machine": "面向 A 股日K、分鐘K與ETF分鐘資料的本地量化引擎，整合增量同步、本地快取、複權、大量查詢、回測與指標計算。"
   },
   {
    "key": "7ff3361aa9291c92",
    "desc": "A Laravel package to retrieve pageviews and other data from Google Analytics",
-   "zh_machine": ""
+   "zh_machine": "用於從 Google Analytics 檢索頁面瀏覽量和其他資料的 Laravel 套件"
   },
   {
    "key": "10ec47e78dcfb00b",
    "desc": "CookieCloud是一个和自架服务器同步浏览器Cookie和LocalStorage的小工具，支持端对端加密，可设定同步时间间隔。本仓库包含了插件和服务器端源码。CookieCloud is a small tool for synchronizing browser cookies and LocalStorage with a self-hosted server. It supports end-to-end encryption and allows for setting the synchronization interval. This repository contains",
-   "zh_machine": ""
+   "zh_machine": "CookieCloud是一個和自架伺服器同步瀏覽器Cookie和LocalStorage的小工具，支援端對端加密，可設定同步時間間隔。本倉庫包含了插件和伺服器端源碼。 CookieCloud is a small tool for synchronizing browser cookies and LocalStorage with a self-hosted server. It supports end-to-end encryption and allows for setting the synchronization interval. This repository contains"
   },
   {
    "key": "ea9b4759c2e1ee29",
    "desc": "The open SVG brand library: 8,000+ brand logos and cloud icons (AWS, Azure, GCP) as official SVG. Search, copy, ship via npm, CDN, CLI, React, Vue, Svelte, Figma, VS Code, Raycast and MCP. Free, MIT, no gatekeeping.",
-   "zh_machine": ""
+   "zh_machine": "開放的 SVG 品牌庫：8,000 多個品牌標誌和雲端圖示（AWS、Azure、GCP）作為官方 SVG。透過 npm、CDN、CLI、React、Vue、Svelte、Figma、VS Code、Raycast 和 MCP 搜尋、複製和發布。免費，麻省理工學院，沒有看門人。"
   },
   {
    "key": "51343a1f2054f1a7",
    "desc": "Free open source office suite with business productivity tools: document and project management, CRM, mail aggregator.",
-   "zh_machine": ""
+   "zh_machine": "免費開源辦公室套件，附企業生產力工具：文件和專案管理、CRM、郵件聚合器。"
+  },
+  {
+   "key": "deff095a9b4aedfa",
+   "desc": "全能翻译 AGENT Harness · 漫画 游戏 音视频 电子书 · PDF EPUB ASMR MANGA COMIC RPGGAME GALGAME · 一键 · 高质量 · 全格式",
+   "zh_machine": "全能翻譯 AGENT Harness · 漫畫 遊戲 影音 電子書 · PDF EPUB ASMR MANGA COMIC RPGGAME GALGAME · 一鍵 · 高品質 · 全格式"
+  },
+  {
+   "key": "c8a1b666e7feb6dd",
+   "desc": "A framework for presenting view controllers as popups of other view controllers, much like the Apple Music and Podcasts apps.",
+   "zh_machine": "用於將視圖控制器呈現為其他視圖控制器的彈出視窗的框架，很像 Apple Music 和 Podcasts 應用程式。"
   },
   {
    "key": "35cea595cd471b1f",
    "desc": "Tianji: Insight into everything, Website Analytics + Uptime Monitor + Server Status. not only another GA alternatives",
-   "zh_machine": ""
+   "zh_machine": "天機：洞悉一切，網站分析+正常運作監控+伺服器狀態。不僅僅是另一種 GA 替代方案"
+  },
+  {
+   "key": "8e2bc1859ce1470b",
+   "desc": "Video Editor for Linux",
+   "zh_machine": "Linux 影片編輯器"
+  },
+  {
+   "key": "64c9cd12354bdd3a",
+   "desc": "Turn audio and video into subtitles with an easy-to-use web UI. Everything runs on your own machine. Formerly Whishper.",
+   "zh_machine": "透過易於使用的 Web UI 將音訊和視訊轉換為字幕。一切都在您自己的機器上運行。前身為威瑟爾。"
   },
   {
    "key": "3dc0c9b6cd8a933f",
    "desc": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
-   "zh_machine": ""
+   "zh_machine": "使用基於 VPN 的本機 DNS 過濾在 Android 系統範圍內攔截廣告。無需root。沒有數據收集。"
+  },
+  {
+   "key": "5e206268e5f41734",
+   "desc": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
+   "zh_machine": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地優先的跨端記帳 · 自建雲 + iCloud/WebDAV/S3 同步 · AI 記帳 · MCP"
+  },
+  {
+   "key": "1b8965263075a010",
+   "desc": "Home automation firmware for ESP8266-based devices",
+   "zh_machine": "適用於基於 ESP8266 的設備的家庭自動化韌體"
   },
   {
    "key": "80be60a4aec3a3a1",
    "desc": "Code Push for Flutter and other tools for Flutter businesses.",
-   "zh_machine": ""
+   "zh_machine": "Flutter 程式碼推送和其他 Flutter 業務工具。"
+  },
+  {
+   "key": "16890d56d03ecca1",
+   "desc": "视频字幕长图 Agent Skill：台词定位、精确取帧、拼图与逐张质检；原生字幕直接取自画面像素，不做 OCR 重绘",
+   "zh_machine": "視訊字幕長圖 Agent Skill：台詞定位、精確取幀、拼圖與逐張質檢；原生字幕直接取自畫面像素，不做 OCR 重繪"
   },
   {
    "key": "92bddeb68d564537",
    "desc": "A well tested and comprehensive Golang statistics library package with no dependencies.",
-   "zh_machine": ""
+   "zh_machine": "一個經過充分測試且全面的 Golang 統計庫包，沒有相依性。"
   },
   {
    "key": "15cf287ceeff84e5",
    "desc": "SaaS Boilerplate - Open Source and free SaaS stack that lets you build SaaS products faster in React, Django and AWS. Focus on essential business logic instead of coding repeatable features!",
-   "zh_machine": ""
+   "zh_machine": "SaaS Boilerplate - 開源且免費的 SaaS 堆疊，可讓您在 React、Django 和 AWS 中更快地建立 SaaS 產品。專注於基本的業務邏輯，而不是編寫可重複的功能！"
   },
   {
    "key": "4b482a634ac606cf",
    "desc": "The fastest business intelligence tool for humans and agents.",
-   "zh_machine": ""
+   "zh_machine": "適用於人類和代理的最快的商業智慧工具。"
   },
   {
    "key": "c6b8081535f43d68",
@@ -684,102 +979,107 @@
   {
    "key": "d8999688e6097175",
    "desc": "A media streaming server based on nginx-rtmp-module. In addtion to the features nginx-rtmp-module provides, HTTP-FLV, GOP cache, VHosts (one IP for multi domain names) and JSON style statistics are supported now.",
-   "zh_machine": ""
+   "zh_machine": "基於nginx-rtmp-module的媒體串流伺服器。除了nginx-rtmp-module提供的功能外，現在也支援HTTP-FLV、GOP快取、VHosts（一IP多網域）和JSON風格的統計。"
+  },
+  {
+   "key": "d67b993c98c0f128",
+   "desc": "Awesome RSS feeds - A curated list of RSS feeds (and OPML files) used in Recommended Feeds and local news sections of Plenary - an RSS reader, article downloader and a podcast player app for android",
+   "zh_machine": "Awesome RSS feeds - Plenary 的推薦提要和本地新聞部分中使用的 RSS 提要（和 OPML 文件）的精選列表 - 適用於 Android 的 RSS 閱讀器、文章下載器和播客播放器應用程序"
   },
   {
    "key": "7d9322c347ad3cd4",
    "desc": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
-   "zh_machine": ""
+   "zh_machine": "適用於 Windows、Linux 和 Android 的原生 YouTube 用戶端，內建 SponsorBlock、DeArrow 和 Return YouTube Dislike。无广告，无跟踪。"
   },
   {
    "key": "788876c38faabc6b",
    "desc": "Free and open-source webshop solution for hostings",
-   "zh_machine": ""
+   "zh_machine": "免費開源線上商店託管解決方案"
   },
   {
    "key": "36b3da5ac05d4449",
    "desc": "Kotlin Multiplatform lifecycle-aware business logic components (aka BLoCs) with routing (navigation) and pluggable UI (Jetpack Compose, SwiftUI, JS React, etc.)",
-   "zh_machine": ""
+   "zh_machine": "Kotlin 多平台生命週期感知業務邏輯元件（又稱 BLoC），具有路由（導航）和可插拔 UI（Jetpack Compose、SwiftUI、JS React 等）"
+  },
+  {
+   "key": "2308a0afdabac2a3",
+   "desc": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
+   "zh_machine": "適用於 Apple Silicon 的本機 LLM 推理伺服器。相容於 OpenAI + Anthropic API。沒有Python。 Zig 後端、Swift 前端 macOS 應用程序，具有聊天、音樂、語音、視訊生成功能。"
+  },
+  {
+   "key": "39f08de19c96db04",
+   "desc": "Feed reader (podcast player, basic XMPP client and also Gemini protocol client) which supports RSS/ATOM/JSON and many web-based feed services.",
+   "zh_machine": "Feed 閱讀器（Podcast播放器、基本 XMPP 用戶端以及 Gemini 協定用戶端），支援 RSS/ATOM/JSON 和許多基於 Web 的 Feed 服務。"
   },
   {
    "key": "afb49b3eefc1ccf3",
    "desc": "HyperFormula is a headless spreadsheet for business web apps. It comes with over 400 formulas, CRUD operations, undo-redo, clipboard support, and sorting.",
-   "zh_machine": ""
+   "zh_machine": "HyperFormula 是一款適用於商業網路應用程式的無頭電子表格。它配備了 400 多個公式、CRUD 操作、撤消重做、剪貼簿支援和排序。"
   },
   {
    "key": "6fcd0e94b8289688",
    "desc": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
-   "zh_machine": ""
-  },
-  {
-   "key": "5e95a428628e4dce",
-   "desc": "A frontend library for React and Vue that helps developers quickly build fast, accessible, and beautiful storefronts. Made with 💚 by Vue Storefront team and contributors.",
-   "zh_machine": ""
+   "zh_machine": "視覺化破甲製作工作流程---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research."
   },
   {
    "key": "22398815bc08699c",
    "desc": "Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTube, X) to CSV. No API key, runs locally. 2,068 leads in 19 min from one home IP. Flags who already pays for Meta or Googl",
-   "zh_machine": ""
-  },
-  {
-   "key": "f9320e99e50ead21",
-   "desc": "A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access.",
-   "zh_machine": ""
+   "zh_machine": "Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTube, X) to CSV.沒有 API 金鑰，在本地運行。 19 分鐘內來自一個家庭 IP 的 2,068 個線索。標記已支付 Meta 或 Googl 費用的人"
   },
   {
    "key": "b57374a557cb0339",
    "desc": "MLNLP：本仓库整理人工智能会议（如 ACL、EMNLP、NAACL、COLING、AAAI、IJCAI、ICLR、NeurIPS、ICML 等）中开源代码的论文。",
-   "zh_machine": ""
+   "zh_machine": "MLNLP：本倉庫整理人工智慧會議（如 ACL、EMNLP、NAACL、COLING、AAAI、IJCAI、ICLR、NeurIPS、ICML 等）中開源程式碼的論文。"
   },
   {
    "key": "e567c90ef062692a",
    "desc": "Boss直聘助手-优化UI去除广告,批量投递简历,高级筛选,GPT自动打招呼,多账号管理...",
-   "zh_machine": ""
+   "zh_machine": "Boss直聘助手-最佳化UI去除廣告,大量投遞履歷,進階篩選,GPT自動打招呼,多帳號管理..."
   },
   {
    "key": "79205ea751d68535",
    "desc": "轻量级 Nginx 访问日志分析与可视化面板，提供实时统计、PV 过滤、IP 归属地与客户端解析。",
-   "zh_machine": ""
+   "zh_machine": "輕量級 Nginx 存取日誌分析與視覺化面板，提供即時統計、PV 過濾、IP 歸屬地與客戶端解析。"
   },
   {
    "key": "bb6d3e3be7a33a50",
    "desc": "Simple and powerful Unity3d game workflow!  简单、高效、高度工业化的商业级unity3d 工作流。",
-   "zh_machine": ""
-  },
-  {
-   "key": "b36698bfda9983bc",
-   "desc": "QDirStat - Qt-based directory statistics (KDirStat without any KDE - from the original KDirStat author)",
-   "zh_machine": ""
+   "zh_machine": "Simple and powerful Unity3d game workflow! 簡單、有效率、高度工業化的商業級unity3d 工作流程。"
   },
   {
    "key": "a7f7651061622526",
    "desc": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜盯盘侠：覆盖 A股/港股/美股的 AI 盯盘、持仓分析、实时提醒与自动报告。",
-   "zh_machine": ""
+   "zh_machine": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜與自盤俠：覆蓋 A股/港股/美倉分析、即時提醒報告。"
+  },
+  {
+   "key": "4eec6154e8542980",
+   "desc": "Subtitles, faster than your thoughts",
+   "zh_machine": "字幕，比你的想法更快"
   },
   {
    "key": "6e2120f2ec945691",
    "desc": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU.",
-   "zh_machine": ""
+   "zh_machine": "3D, VFX and motion graphics engine for AI agents.在 Vulkan 和 Metal 上用 Rust 編寫，可在 GPU 上快速渲染。"
   },
   {
    "key": "aced8f0070515adf",
    "desc": "cubestudio开源云原生一站式机器学习/深度学习/大模型AI平台/MaaS/mlops/人工智能平台/训推平台，算法全链路流程，多租户，算力租赁平台，token中转，拖拉拽任务流pipeline编排，多机多卡分布式训练，超参搜索，推理服务，VGPU虚拟化，云边端协同，边缘计算，自动化标注平台，deepseek等大模型sft微调/奖励模型/强化学习训练，vllm/ollama/mindie大模型多机推理，私有知识库llmops智能体，AI模型市场，支持国产异构算力调度,昇腾/寒武纪/海光/摩尔/沐曦等，支持ib/roce/RDMA，信创支持",
-   "zh_machine": ""
+   "zh_machine": "cubestudio開源雲端原生一站式機器學習/深度學習/大模型AI平台/MaaS/mlops/人工智慧平台/訓推平台，演算法全連結流程，多租戶，算力租賃平台，token中轉，拖曳任務串流pipeline編排，多機多卡分散式訓練，超參搜尋，推理服務，VGPU虛擬化，雲端協同，邊緣運算，自動化標註平台，deepseek等大模型sft微調/獎勵模型/強化學習訓練，vllm/ollama/mindie大模型多機推理，私有知識庫llmops智能體，AI模型市場，支持國產異構算力調度,昇騰/寒武紀/海光/摩爾/沐曦等，支持國產異構算力調度,昇騰/寒武紀/海光/摩爾/沐曦等，支持ib/roce/RDMA"
   },
   {
    "key": "319d3d2598d7f024",
    "desc": "🚀你的私人数据分析助手。通过对话式交互，自动生成可视化报表与商业洞察，让数据决策变得像聊天一样简单。  🚀 Your personal data analysis assistant. Say goodbye to complex SQL and Excel formulas.  An LLM-powered data analysis agent. Chat with your data to instantly generate visualizations and business insights. Making data-driven decisions has never been",
-   "zh_machine": ""
+   "zh_machine": "🚀你的私人資料分析助理。透過對話式交互，自動產生視覺化報表與商業洞察，讓數據決策變得像聊天一樣簡單。 🚀 Your personal data analysis assistant. Say goodbye to complex SQL and Excel formulas. An LLM-powered data analysis agent. Chat with your data to drintly generate visualizations and business insights. Making data-drintly generate visualizations and business insights. Making 數據"
   },
   {
    "key": "517f90c1a61aee97",
    "desc": "Pi-hole Dashboard for stats and more",
-   "zh_machine": ""
+   "zh_machine": "Pi-hole 儀表板用於統計數據等"
   },
   {
    "key": "3acfbb7da3c7fab9",
    "desc": "📈 Beautiful, high-performance Graphs and Charts for React Native built with Skia",
-   "zh_machine": ""
+   "zh_machine": "📈 使用 Skia 建立的 React Native 的漂亮、高效能圖形和圖表"
   },
   {
    "key": "09bd4d67774ecc60",
@@ -789,152 +1089,212 @@
   {
    "key": "41d407c2b2d4922d",
    "desc": "⚡ 需求分析效率提升 200%！全球首个为 AI 编程时代设计的团队协作 MCP 服务器，自动分析需求自动编写前后端代码，下载切图",
-   "zh_machine": ""
+   "zh_machine": "⚡ 需求分析效率提升 200%！全球首個為 AI 程式設計時代設計的團隊協作 MCP 伺服器，自動分析需求自動編寫前後端程式碼，下載切圖"
   },
   {
    "key": "ce81192f63c8e7e8",
    "desc": "📊 Simple package for monitoring and control your NVIDIA Jetson [Orin, Xavier, Nano, TX] series",
-   "zh_machine": ""
+   "zh_machine": "📊 用於監視和控制 NVIDIA Jetson [Orin、Xavier、Nano、TX] 系列的簡單軟體包"
   },
   {
    "key": "9f532d0b34ad71a3",
    "desc": "Awesome Deep Learning papers for industrial Search, Recommendation and Advertisement. They focus on Embedding, Matching, Pre-Ranking, Ranking, Post Ranking, Relevance, LLM and RL. Please cite our paper \"Deep Learning to Rank in Industrial Search Engines, Recommender Systems, and Online Advertising -",
-   "zh_machine": ""
+   "zh_machine": "用於工業搜尋、推薦和廣告的精彩深度學習論文。他們專注於嵌入、匹配、預排名、排名、後排名、相關性、法學碩士和強化學習。請引用我們的論文“工業搜尋引擎、推薦系統和線上廣告中的深度學習排名 -"
+  },
+  {
+   "key": "d6c74ef400233f6b",
+   "desc": "[ICLR 26 Oral] Stable Video Infinity: Infinite-Length Video Generation with Error Recycling",
+   "zh_machine": "【ICLR 26 Oral】穩定影片無限：帶錯誤回收的無限長度影片生成"
   },
   {
    "key": "fa45eeea2a5a8897",
    "desc": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
-   "zh_machine": ""
+   "zh_machine": "Muse4AI — 開源桌面應用程序，為您的 Muse 帳戶提供持久的 AI 員工（身份、記憶、技能），並讓 Claude、ChatGPT、Cursor 和其他代理通過 MCP、REST 或 CLI 向他們通報情況。本地優先。 Windows + 實驗性 Linux。不隸屬於 Meta。"
+  },
+  {
+   "key": "7bce523abdeac892",
+   "desc": "Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.",
+   "zh_machine": "Drift 是一款免費、開源、適合初學者的桌面影片編輯器，使用 Qt 6 和 FFmpeg 建置。"
+  },
+  {
+   "key": "e728392bf0eacdc6",
+   "desc": "一个基于 AI 的 Hacker News 中文播客项目，每天自动抓取 Hacker News 热门文章，通过 AI 生成中文总结并转换为播客内容。",
+   "zh_machine": "一個基於 AI 的 Hacker News 中文播客項目，每天自動抓取 Hacker News 熱門文章，透過 AI 產生中文總結並轉換為播客內容。"
   },
   {
    "key": "157c14962e85320d",
    "desc": "VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchmarking project, built in Go with zero external dependencies.  VPS 融合怪服务器测评项目 · Go 版本 致力于成为最全面和最快速的服务器测评项目，使用 Go 语言实现，零环境依赖零广告",
-   "zh_machine": ""
+   "zh_machine": "VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchmarking project, built in Go with zero external dependencies. VPS 融合版伺服器測評項目 · Go 版本 致力於成為最全面且最快速的伺服器化廣告"
   },
   {
    "key": "151ebebe6a4b9c35",
    "desc": "Documentation compiler for humans and AI agents. One Markdown source to website, search, AI context, and knowledge formats together.",
-   "zh_machine": ""
+   "zh_machine": "適用於人類和人工智慧代理的文檔編譯器。網站、搜尋、AI 上下文和知識格式的一個 Markdown 來源。"
   },
   {
    "key": "1a86fa5de3aa8842",
    "desc": "Aimeos cloud-native, API-first ecommerce headless distribution based on Laravel for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce",
-   "zh_machine": ""
+   "zh_machine": "Aimeos 雲端原生、API 優先的電子商務無頭分發基於 Laravel，適用於超快速的線上商店、可擴展的市場、複雜的 B2B 應用程式和 #gigacommerce"
   },
   {
    "key": "c02b5641c758c45b",
    "desc": "32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks.",
-   "zh_machine": ""
+   "zh_machine": "32 個免費的 Claude Code、Cursor、Codex 和 Antigravity 人工智慧 SEO 技能：技術和頁面 SEO、Google Search Console、GEO/AEO、Ahrefs、DataForSEO 和反向連結。"
+  },
+  {
+   "key": "bed661158d906ef5",
+   "desc": "Emby Server / Jellyfin Server 端字幕插件 ，使用  迅雷影音、 射手网 接口精准匹配视频字幕",
+   "zh_machine": "Emby Server / Jellyfin Server 端字幕外掛程式 ，使用 迅雷影音、 射手網 介面精準搭配視訊字幕"
+  },
+  {
+   "key": "ec3f7fb1d1b4fc25",
+   "desc": "Point it at any web page and it finds the video, transcodes it, and streams it to your TV in real time. It even burns in subtitles.",
+   "zh_machine": "將其指向任何網頁，它就會找到視頻，對其進行轉碼，並將其實時傳輸到您的電視上。它甚至在字幕中燃燒。"
   },
   {
    "key": "72019cff526cd2af",
    "desc": "High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Android · iOS · browser",
-   "zh_machine": ""
+   "zh_machine": "高性能、低延迟远程桌面 QUIC 传输 · 硬件编码和解码 · 高达 120 fps Windows · macOS · Linux · Android · iOS · 浏览器"
   },
   {
    "key": "af4aab4536c9a192",
    "desc": "11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without your yes.",
-   "zh_machine": ""
+   "zh_machine": "克劳德的 11 项技能，包括复制您信任的投资者、关注新闻和国会、根据您的预算调整每笔交易、未经您的同意决不下订单。"
+  },
+  {
+   "key": "ca5e5267e3a3a3ab",
+   "desc": "[ICML 2026] Video generation via code",
+   "zh_machine": "[ICML 2026] 透過程式碼產生視頻"
   },
   {
    "key": "ce786ea1f112fec7",
    "desc": ":bar_chart: The statistical analysis tool for git repositories",
-   "zh_machine": ""
+   "zh_machine": ":bar_chart: git倉庫的統計分析工具"
   },
   {
    "key": "8def57a4fd52cb90",
    "desc": "Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then fine-tune by drag and drop. C#/Blazor.",
-   "zh_machine": ""
+   "zh_machine": "家庭實驗室網路圖的瀏覽器編輯器，了解交換器連接埠、VLAN、伺服器和虛擬機器。描述您的實驗室或讓人工智慧來完成，然後透過拖放進行微調。 C#/Blazor。"
+  },
+  {
+   "key": "b0e80933e8732c16",
+   "desc": "Screenshot, screen recording, and video editor for macOS. Native SwiftUI app with capture deck, 75+ customizable shortcuts, URL scheme automation, and self-hosted cloud sharing. Open-source alternative to CleanShot X and Loom.",
+   "zh_machine": "適用於 macOS 的螢幕截圖、螢幕錄製和影片編輯器。原生 SwiftUI 應用程序，具有捕獲平台、75 多個可自訂快捷方式、URL 方案自動化和自託管雲端共享。 CleanShot X 和 Loom 的開源替代品。"
   },
   {
    "key": "e7159a5e7c035b06",
    "desc": "开放式的缠论python实现框架，支持形态学/动力学买卖点分析计算，多级别K线联立，区间套策略，可视化绘图，多种数据接入，策略开发，交易系统对接；",
-   "zh_machine": ""
+   "zh_machine": "開放式的纏論python實現框架，支持形態學/動力學買賣點分析計算，多級別K線聯立，區間套策略，可視化繪圖，多種數據接入，策略開發，交易系統對接；"
+  },
+  {
+   "key": "70473436c50ad1bc",
+   "desc": "Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting environment",
+   "zh_machine": "Endurain 是一項自架健身追蹤服務，旨在讓使用者完全控制其資料和託管環境"
   },
   {
    "key": "c23fbaf393942004",
    "desc": "AIWriteX - 微信公众号全自动AI工具：全网热搜舆情聚合+趋势分析+爆款选题+文章采集+一键生成排版发布 | AI自动配图 | 去AI味、过朱雀检测 | 支持小红书/百家号/头条等多平台 | 洗稿润色支持多账号 | 专家赛道 | 小绿书贴图 | 短视频文案 | 手机控制 | 小说连载 | 短剧剧本 | 爆文10w+神器",
-   "zh_machine": ""
+   "zh_machine": "AIWriteX - 微信公眾號全自動AI工具：全網熱搜輿情聚合+趨勢分析+爆款選題+文章採集+一鍵生成排版發布 | AI自動配圖 | 去AI味、過朱雀檢測 | 支持小紅書/百家號/頭條等多平台 | 洗稿短版支持多帳專家 | 支持小紅書/百家號/頭條等多文貼簿 |爆文10w+神器"
+  },
+  {
+   "key": "1bc5d8dbe17602f4",
+   "desc": "FreeCut is a professional-grade video editor that runs entirely in your browser. Professional video editing, zero installation. Create stunning videos with multi-track editing, keyframe animations, real-time preview, and high-quality exports.",
+   "zh_machine": "FreeCut 是一款專業級影片編輯器，完全在瀏覽器中運作。專業影片編輯，零安裝。透過多軌編輯、關鍵影格動畫、即時預覽和高品質匯出來創建令人驚嘆的影片。"
   },
   {
    "key": "bfac271bf1021d20",
    "desc": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
-   "zh_machine": ""
+   "zh_machine": "ToolHive 是一個用於運行和管理模型上下文協定 (MCP) 伺服器的企業級平台。"
   },
   {
    "key": "628c85d6d1ad6e65",
    "desc": "好用的Vue低代码可视化 AI 表单设计器，可以通过拖拽的方式快速创建表单，提高开发者对表单的开发效率。支持PC端和移动端，目前在政务系统、OA系统、ERP系统、电商系统、流程管理等系统中已稳定应用。",
-   "zh_machine": ""
+   "zh_machine": "好用的Vue低程式碼視覺化 AI 表單設計器，可以透過拖曳的方式快速建立表單，提高開發者對表單的開發效率。支援PC端和行動端，目前在政務系統、OA系統、ERP系統、電商系統、流程管理等系統中已穩定應用。"
   },
   {
    "key": "8ffdf4a11d5d6f78",
    "desc": "Take the ads, tracking and clutter out of your Fire TV over ADB, no root. Every step can be undone. Comes with its own open-source home screen.",
-   "zh_machine": ""
+   "zh_machine": "透過 ADB 消除 Fire TV 中的廣告、追蹤和混亂，無需 root。每一步都可以撤銷。配備自己的開源主螢幕。"
   },
   {
    "key": "45ec8fb286fef1c2",
    "desc": "A dynamically generated activity graph to show your GitHub activities of last 31 days.",
-   "zh_machine": ""
+   "zh_machine": "動態產生的活動圖表，顯示您過去 31 天的 GitHub 活動。"
   },
   {
    "key": "b0c0c38471cef2b1",
    "desc": "ShizuCallRecorder empowers ADB through Shizuku to record phone calls on non-rooted device! Free, no ads or telemetry.",
-   "zh_machine": ""
+   "zh_machine": "ShizuCallRecorder 透過 Shizuku 使 ADB 能夠在非 root 裝置上錄音！免費，無廣告或遙測。"
+  },
+  {
+   "key": "8596a952143ff375",
+   "desc": "A 0.9B model for long-form transcription in 50+ languages with speaker diarization, timestamps, and acoustic event awareness",
+   "zh_machine": "用於 50 多種語言的長格式轉錄的 0.9B 模型，具有說話者分類、時間戳記和聲學事件感知功能"
   },
   {
    "key": "25342a9c0133925e",
    "desc": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
-   "zh_machine": ""
+   "zh_machine": "適用於 Kubernetes 和 OpenShift 的模型上下文協定 (MCP) 伺服器"
+  },
+  {
+   "key": "83fab422c20bfe62",
+   "desc": "[TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model",
+   "zh_machine": "[TPAMI 2026🔥] Helios：即時長影片產生模型"
   },
   {
    "key": "4e99b258133baab9",
    "desc": "🎬 2000+ curated Seedance 2.0 video generation prompts — cinematic, anime, UGC, ads, meme styles. Includes Seedance API guides, character consistency tips, and advanced video workflows.",
-   "zh_machine": ""
+   "zh_machine": "🎬 2000 多個精選的 Seedance 2.0 影片產生提示 - 電影、動漫、UGC、廣告、迷因風格。包括 Seedance API 指南、字元一致性提示和進階視訊工作流程。"
   },
   {
    "key": "6fbb2a9bff6658a6",
    "desc": "🚀 500+ curated resources for Data Analysis & Data Science: Python, SQL, Statistics, ML, AI, Visualization, Cheatsheets, Roadmaps, Interview Prep. For beginners and experts.",
-   "zh_machine": ""
+   "zh_machine": "🚀 500 多個資料分析和資料科學精選資源：Python、SQL、統計、ML、AI、視覺化、備忘單、路線圖、面試準備。適合初學者和專家。"
   },
   {
    "key": "11da74a25bb7927d",
    "desc": "🍭互联网从业者的灵感数据库，无广告，Github Actions自动检测网站访问速度",
-   "zh_machine": ""
+   "zh_machine": "🍭網路從業者的靈感資料庫，無廣告，Github Actions自動偵測網站存取速度"
   },
   {
-   "key": "dbb6d6bdc65632f5",
-   "desc": ":books: Awesome CS Books(with Digests)/Series(.pdf by git lfs) Warehouse for Geeks, ProgrammingLanguage, SoftwareEngineering, Web, AI, ServerSideApplication, Infrastructure, FE etc. :dizzy: 优秀创业、商业、产品、人文、计算机科学与技术领域相关的书籍归档，以及我的读书笔记。",
-   "zh_machine": ""
+   "key": "9279a3889ea52cda",
+   "desc": "把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与 48h 自动续期。OpenAI-compatible API for Muse.ai with Chat, Image & Video generation.",
+   "zh_machine": "把 Muse(muse.ai) 逆向封裝為 OpenAI 相容接口，支援對話、文生圖、文生影片/圖生影片、多帳號池輪轉與 48h 自動續期。 OpenAI-compatible API for Muse.ai with Chat, Image & Video generation."
   },
   {
    "key": "5144f17ddcd7e871",
    "desc": "CesiumJS2026年最新Examples，200多个原生示例：自定义纹理、地形开挖、可视域分析、洪水淹没、缓冲分析、日照分析、方量分析、通透分析、剖面、单体化、视频融合、视频投射、雨雪雾、天空盒、场景出图、体积云、闪电、视锥体、雷达扫描、水波纹、动态扩散点、电子围栏、粒子效果、物理引擎、克里金、海流、大数据可视化、坐标转换、相机、飞行漫游、瓦片加载、xyz、tms、wms、wmts、天地图、高德、百度、wkt、shp、geojson、pbf、地形、entity、模型、海量数据、Primitive、gif、聚合、czml、字体图标、运动、3Dtiles、模型偏移、等等。。",
-   "zh_machine": ""
+   "zh_machine": "CesiumJS2026年最新Examples，200多個原生範例：自訂紋理、地形開挖、視覺域分析、淹水、緩衝分析、日照分析、方量分析、通透分析、剖面、單體化、視訊融合、視訊投射、雨雪霧、天空盒、場景出圖、體積雲、閃電擴散、單體化、視訊融合、視訊投射、雨雪霧、天空盒、場景出圖、體積雲、閃電擴散、視覺化物壁波、水鏡擎、克里金、海流、大數據視覺化、座標轉換、相機、飛行漫遊、瓦片加載、xyz、tms、wms、wmts、天地圖、高德、百度、wkt、shp、geojson、pbf、地形、entity、模型、海量聚合、Primitive、數據、數據、czojson、pbf、地形、entity、模型、海量聚合、Primitive、數據、數據、cz 。"
   },
   {
    "key": "e9d36f9e14ce9b08",
    "desc": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications.",
-   "zh_machine": ""
+   "zh_machine": "經過修改的 Twitter 應用程序，具有品牌恢復、BHTwitter 和其他 QoL 修改。"
+  },
+  {
+   "key": "d7b80b9dd70cc15f",
+   "desc": "[EMNLP2026] \"VideoAgent: All-in-One Agentic Framework for Video Understanding and Editing, and Remaking\"",
+   "zh_machine": "[EMNLP2026]“VideoAgent：用於視訊理解、編輯和重製的一體化代理框架”"
   },
   {
    "key": "ed7a633dbc5be492",
    "desc": "青听音乐-一款免费无广告的本地音乐播放器。",
-   "zh_machine": ""
+   "zh_machine": "青聽音樂-免費無廣告的本地音樂播放器。"
   },
   {
    "key": "2f4e42b0e96c3299",
    "desc": "GIF 工厂：按风格制作像素、人物与宠物、粘土吉祥物、光栅卡与动态海报的 GIF Skill。",
-   "zh_machine": ""
+   "zh_machine": "GIF 工廠：以風格製作像素、人物與寵物、黏土吉祥物、光柵卡與動態海報的 GIF Skill。"
   },
   {
    "key": "83d16e8425c67b2c",
    "desc": "ChatMCP is an AI chat client implementing the Model Context Protocol (MCP).",
-   "zh_machine": ""
+   "zh_machine": "ChatMCP 是一個實作模型上下文協定 (MCP) 的 AI 聊天用戶端。"
   },
   {
    "key": "1f64808f4685cc14",
    "desc": "Stock market tracker for hackers.",
-   "zh_machine": ""
+   "zh_machine": "駭客的股市追蹤器。"
   },
   {
    "key": "7f2351e8404b73ea",
@@ -944,7 +1304,7 @@
   {
    "key": "37ce239e14f0d1c3",
    "desc": "Jar Analyzer - 一个 JAR 包 GUI 分析工具，内置 AI 助手协助分析，支持 JAR DIFF 分析，方法调用关系搜索，方法调用链 DFS 算法分析，模拟 JVM 的污点分析验证 DFS 结果，字符串搜索，Java Web 组件入口分析，CFG 程序分析，JVM 栈帧分析，自定义表达式搜索等",
-   "zh_machine": ""
+   "zh_machine": "Jar Analyzer - 一個 JAR 套件 GUI 分析工具，內建 AI 助手協助分析，支援 JAR DIFF 分析，方法呼叫關係搜索，方法呼叫鏈 DFS 演算法分析，模擬 JVM 的污點分析驗證 DFS 結果，字串搜尋，Java Web 元件入口分析，CFG 程式分析，JVM 堆疊程式分析，自訂表達式搜尋"
   },
   {
    "key": "e328dfebdf971e01",
@@ -954,97 +1314,112 @@
   {
    "key": "36abf061fc586889",
    "desc": "每天自动更新IPTV直播源，支持IPV4/IPV6双栈访问！自定义频道，高质量直播源，❌不含有广告。Automatically update IPTV live streaming sources every day, supporting IPV4/IPV6 dual stack access! Custom channels, high-quality live streaming sources, ❌ Does not contain advertisements.",
-   "zh_machine": ""
+   "zh_machine": "每天自動更新IPTV直播來源，支援IPV4/IPV6雙堆疊存取！自訂頻道，高品質直播源，❌不含廣告。 Automatically update IPTV live streaming sources every day, supporting IPV4/IPV6 dual stack access! Custom channels, high-quality live streaming sources, ❌ Does not contain advertisements."
   },
   {
    "key": "26699ad3f17f7b08",
    "desc": "复合多AI智能体股票团队分析盯盘系统，基于多个ai智能体，模拟证券分析师团队分析过程，提供全方位的股票投资分析和决策建议，新增游资龙虎榜跟踪分析、板块预警轮动分析，支持批量多线程分析，支持实时监测关键点位，发送警报信息，预留miniqmt接口，支持量化交易，真正做到了ai帮你来炒股，适合大陆A股。下方测试网站请填入deepseek临时key，测试完请删除，否则有泄露风险。注：测试云服务访问过多，数据源有可能会拒绝，如需使用，请部署本地。",
-   "zh_machine": ""
+   "zh_machine": "複合多AI智能體股票團隊分析盯盤系統，基於多個ai智能體，模擬證券分析師團隊分析過程，提供全方位的股票投資分析和決策建議，新增遊資龍虎榜跟踪分析、板塊預警輪動分析，支持批量多線程分析，支持實時監測關鍵點位，發送警報信息，預留，miniqmt接口，支持量化交易，真正做到了幫助你炒股。下方測試網站請填入deepseek臨時key，測試完請刪除，否則有外洩風險。注意：測試雲端服務存取過多，資料來源有可能會拒絕，如需使用，請部署本機。"
+  },
+  {
+   "key": "42b580b749780c7d",
+   "desc": "DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出",
+   "zh_machine": "DeepSeek Harness 本地影片製作與設計外掛：多軌剪輯、範本與設計體系、原生預覽畫布和真實檔案匯出"
   },
   {
    "key": "72534094886568a9",
    "desc": "A股 AI 投研",
-   "zh_machine": ""
-  },
-  {
-   "key": "0dee4f9ce37c3cb8",
-   "desc": "Local Android file converter built with Kotlin and Jetpack Compose. Convert files on device, with no ads, accounts, or upload-based fallback.",
-   "zh_machine": ""
+   "zh_machine": "A股 AI 投研"
   },
   {
    "key": "ca8c6b38fe574597",
    "desc": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys s",
-   "zh_machine": ""
+   "zh_machine": "AI 代理攻擊框架的偵測規則、IOC 和隨機雲誘餌：ARTEX、Cairn、PentAGI、HexStrike、CyberStrikeAI、Strix、Hermes Agent、Agent Zero、RedAmon、Xalgorix、Pentest Swarm AI。 KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.誘餌"
+  },
+  {
+   "key": "6f981628628bcb62",
+   "desc": "AI-powered Xiaohongshu/Rednote content creation and publishing tool with PyQt desktop UI, FastAPI service, login-state reuse, preview publish, and automated browser workflows.",
+   "zh_machine": "基於 AI 的小紅書/Rednote 內容建立和發布工具，具有 PyQt 桌面 UI、FastAPI 服務、登入狀態重複使用、預覽發布和自動化瀏覽器工作流程。"
   },
   {
    "key": "110a0d07af5283ba",
    "desc": "Elasticsearch stats exporter for Prometheus",
-   "zh_machine": ""
+   "zh_machine": "Prometheus 的 Elasticsearch 統計資料匯出器"
+  },
+  {
+   "key": "6e521c7825182b84",
+   "desc": "PageLM is a community driven version of NotebookLM & a education platform that transforms study materials into interactive resources like quizzes, flashcards, notes, and podcasts.",
+   "zh_machine": "PageLM 是 NotebookLM 的社群驅動版本，也是一個教育平台，將學習材料轉化為測驗、抽認卡、筆記和播客等互動資源。"
   },
   {
    "key": "907eab5cb65eec20",
    "desc": "一个面向workbuddy / Codex 等agent 的跨境电商和国内电商通用视觉创作 Skill。我精选25个高质量案例，涵盖纯色底产品主图、场景化生活图、平铺图、电商详情图、真实场景等等，全部配完整提示词，都可以利用 GPT-Image-2 、Seedream 5.5 API生成最终效果。一键生成电商相关图片！输入产品图片和需求描述，自动生成完整的电商主图、详情页图片、社媒推广图、直播间场景图等全套视觉素材。 与众不同之处是：**Campaign Style Lock** 机制 和 **强推广** 和 **重视转化效果**。",
-   "zh_machine": ""
+   "zh_machine": "一個面向workbuddy / Codex 等agent 的跨境電商和國內電商通用視覺創作 Skill。我精選25個高品質案例，涵蓋純色底產品主圖、場景化生活圖、平鋪圖、電商詳情圖、真實場景等等，全部配完整提示詞，都可以利用 GPT-Image-2 、Seedream 5.5 API產生最終效果。一鍵生成電商相關圖！輸入產品圖片與需求描述，自動產生完整的電商主圖、詳情頁圖片、社媒推廣圖、直播間場景圖等全套視覺素材。 與眾不同之處是：**Campaign Style Lock** 機制 和 **強推廣** 和 **重視轉換效果**。"
   },
   {
    "key": "2ac00a67b08cd73f",
    "desc": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
-   "zh_machine": ""
+   "zh_machine": "「什錦鋪」免費開源的內容聚合客戶端：小說、短劇、漫劇、聽書、漫畫一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 無廣告"
   },
   {
    "key": "30cccb4a09783275",
    "desc": "A code for extracting best-selling items, search results, and currently available deals from Amazon using Python and Oxylabs E-Commerce Scraper API.",
-   "zh_machine": ""
+   "zh_machine": "使用 Python 和 Oxylabs 電子商務 Scraper API 從亞馬遜提取暢銷商品、搜尋結果和目前可用交易的程式碼。"
   },
   {
    "key": "88080d3a1cf986bb",
    "desc": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
-   "zh_machine": ""
+   "zh_machine": "適用於 MiniMax-H3 的裸機 C++20/CUDA 推理引擎 — 比 ComfyUI 快 81%、3 GB VRAM 串流、原生 4–16 MP 靜態影像、FL2VA 和無解碼器 pi-H3 1.5"
   },
   {
-   "key": "8115b2c0fcf4b562",
-   "desc": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 5,300+ open-source icons for React, Vue, Svelte, Solid, SwiftUI and SVG, and a website to browse them.",
-   "zh_machine": ""
+   "key": "9b28c2cdd832ff44",
+   "desc": "A comprehensive list of papers for the definition of World Models and using World Models for General Video Generation, Embodied AI, and Autonomous Driving, including papers, codes, and related websites.",
+   "zh_machine": "有關世界模型定義以及使用世界模型進行通用視頻生成、嵌入式人工智慧和自動駕駛的論文的完整列表，包括論文、程式碼和相關網站。"
+  },
+  {
+   "key": "ee4e2064319e0f17",
+   "desc": "Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Perplexity, and more - chat, agents, tools, MCP, plugins, RAG, vision, voice, image and video generation, speech synthesis and speech recognition, web search, memory, presets, canvas, assistants, themes, computer use. Windo",
+   "zh_machine": "由 GPT、Gemini、Claude、Grok、Ollama、DeepSeek、Perplexity 等提供支援的桌面 AI 助理 - 聊天、代理、工具、MCP、插件、RAG、視覺、語音、圖像和視訊生成、語音合成和語音識別、網路搜尋、記憶體、預設、畫布、助理、主題、電腦使用。溫多"
   },
   {
    "key": "bdb12892d44f52b0",
    "desc": "美股与全球市场数据工具包（给 AI 编程助手用）：官方源优先、零鉴权、标注合规级别 | US & global market data for AI coding assistants — zero-auth, official sources. CBOE options, FINRA shorts, SEC filings & 13F, central-bank rates & FX, repo & financial stress, 10-country bond yields, CPI/GDP nowcasts, BLS macro, Taiwan, energy. 18 layers,",
-   "zh_machine": ""
+   "zh_machine": "美股與全球市場資料工具包（給 AI 程式設計助理使用）：官方來源優先、零鑑權、標註合規等級 | US & global market data for AI coding assistants — zero-auth, official sources. CBOE options, FINRA shorts, SEC filings & 13F, 13. yields, CPI/GDP nowcasts, BLS macro, Taiwan, energy. 18 layers,"
   },
   {
    "key": "37bef601f3029e64",
    "desc": "引流宝致力于为个人、团队提供基于微信私域流量的推广、引流的效率工具。可减轻人力，有效降低资源损失、流量流失的几率。引流宝完全开源，免费，可商用、可任意二次开发。引流宝可以辅助你更好地开展营销活动推广！降低运营成本，提高工作效率，获取更多资源。",
-   "zh_machine": ""
+   "zh_machine": "引流寶致力於為個人、團隊提供基於微信私域流量的推廣、引流的效率工具。可減輕人力，有效降低資源損失、流量流失的幾率。引流寶完全開源，免費，可商用、可任意二次開發。引流寶可以輔助你更好地進行行銷活動推廣！降低營運成本，提高工作效率，取得更多資源。"
   },
   {
    "key": "2d1e3fb3d96ac951",
    "desc": "Scarlet is an AI video editor for macOS and Windows.",
-   "zh_machine": ""
+   "zh_machine": "Scarlet 是一款適用於 macOS 和 Windows 的 AI 影片編輯器。"
   },
   {
    "key": "2c6f995037f90bcd",
    "desc": "Laravel FREE E-Commerce Software",
-   "zh_machine": ""
+   "zh_machine": "Laravel 免费电子商务软件"
   },
   {
    "key": "d8e748145e6779d5",
    "desc": "An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, stats and various other features with a custom theme engine, developed with purely custom UI design and reproducible build.",
-   "zh_machine": ""
+   "zh_machine": "优雅而美丽的高级 Android 应用程序管理器，支持 Root 和 Shizuku，内置终端、分析、病毒总数、反膨胀、统计和各种其他功能，带有自定义主题引擎，采用纯自定义 UI 设计和可复制构建开发。"
   },
   {
    "key": "79999fae3c4ef586",
    "desc": "为前端设计的无需 Python、无需后端服务、零依赖的获取股票数据 JavaScript SDK。",
-   "zh_machine": ""
+   "zh_machine": "為前端設計的無需 Python、無需後端服務、零依賴的取得股票資料 JavaScript SDK。"
   },
   {
    "key": "fc9927d6521a1016",
    "desc": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-   "zh_machine": ""
+   "zh_machine": "一种代理技能，可将一行请求转化为逐步的视觉解释：根据运行模型检查的图形、解释它的声音以及预测和练习的读者。"
   },
   {
    "key": "78439cd8d08ab523",
    "desc": "查询 A 股、美股、港股与场内基金行情，并通过 Node.js、浏览器、CLI 或 MCP 快速接入。",
-   "zh_machine": ""
+   "zh_machine": "查詢 A 股、美股、港股與場內基金行情，並透過 Node.js、瀏覽器、CLI 或 MCP 快速接取。"
   },
   {
    "key": "4bd1c980ce534172",
@@ -1054,462 +1429,532 @@
   {
    "key": "fecab6b225ddaf3f",
    "desc": "Astroship is a starter template for startups, marketing websites, landing pages & blog. Built with Astro & TailwindCSS",
-   "zh_machine": ""
+   "zh_machine": "Astroship is a starter template for startups, marketing websites, landing pages & blog.使用 Astro 和 TailwindCSS 构建"
   },
   {
    "key": "1f4646f9d46eed29",
    "desc": "Free and Open-Source, Easy-to-Use Laravel eCommerce Platform,It supports multiple languages and currencies, Integrates AI agents and MCP.The platform features customizable visual design and a rich plugins on marketplace.",
-   "zh_machine": ""
+   "zh_machine": "免费开源、易于使用的 Laravel 电子商务平台，支持多种语言和货币，集成 AI 代理和 MCP。該平台具有可自訂的視覺設計和豐富的市場插件。"
   },
   {
-   "key": "ee6243a314cd9a9f",
-   "desc": "Provides an improved webinterface for use with ADS-B decoders readsb / dump1090-fa",
-   "zh_machine": ""
+   "key": "66ec149d8c0eb80b",
+   "desc": "Turn YouTube or Vimeo channels, users, or playlists into podcast feeds",
+   "zh_machine": "將 YouTube 或 Vimeo 頻道、使用者或播放清單轉換為播客來源"
+  },
+  {
+   "key": "58e1de863b243fc0",
+   "desc": "BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate.",
+   "zh_machine": "BaoCut：具有可編輯時間軸的人工智慧視訊代理。轉錄、字幕、翻譯、配音、剪輯和動畫。"
   },
   {
    "key": "544df306b679512f",
    "desc": "明日方舟「卫戍协议：盟约」非官方同人复刻：浏览器自走棋塔防，单人或 1–4 人联机合作（非商业）",
-   "zh_machine": ""
+   "zh_machine": "明日方舟「衛戍協定：盟約」非官方同人復刻：瀏覽器自走棋塔防，單人或 1–4 人聯機合作（非商業）"
   },
   {
    "key": "efa58d6fd40d00f9",
    "desc": "百度贴吧云签到，在服务器上配置好就无需进行任何操作便可以实现贴吧的全自动签到。配合插件使用还可实现云灌水、点赞、封禁、删帖、审查等功能。注意：Gitee (原Git@osc) 仓库将不再维护，目前唯一指定的仓库为 Github。本项目没有官方交流群，如需交流可以直接使用Github的Discussions。没有商业版本，目前贴吧云签到由社区共同维护，不会停止更新（PR 通常在一天内处理）。",
-   "zh_machine": ""
+   "zh_machine": "百度貼吧雲簽到，在伺服器上配置好就無需進行任何操作便可以實現貼吧的全自動簽到。配合插件使用還可實現雲端灌水、按讚、封鎖、刪帖、審查等功能。注意：Gitee (原Git@osc) 倉庫將不再維護，目前唯一指定的倉庫為 Github。本計畫沒有官方交流群，如需交流可以直接使用Github的Discussions。沒有商業版本，目前貼吧雲簽到由社群共同維護，不會停止更新（PR 通常在一天內處理）。"
   },
   {
    "key": "3e2aab3ec8cbca0d",
    "desc": "适用于AdGuard、Quantumult X、SmartDNS的去广告规则，合并优质上游规则并去重整理排列。",
-   "zh_machine": ""
+   "zh_machine": "適用於AdGuard、Quantumult X、SmartDNS的去廣告規則，合併優質上游規則並去重整理排列。"
   },
   {
    "key": "5d7ded564d13f74f",
    "desc": "An MCP adapter that bridges the Abilities API to the Model Context Protocol, enabling MCP clients to discover and invoke WordPress plugin, theme, and core abilities programmatically.",
-   "zh_machine": ""
+   "zh_machine": "一个 MCP 适配器，将功能 API 桥接到模型上下文协议，使 MCP 客户端能够以编程方式发现和调用 WordPress 插件、主题和核心功能。"
   },
   {
    "key": "4974118e07d9a196",
    "desc": "ASN / RPKI validity / BGP stats / IPv4v6 / Prefix / URL / ASPath / Organization / IP reputation / IP geolocation / IP fingerprinting / Network recon / lookup API server / Web traceroute server",
-   "zh_machine": ""
+   "zh_machine": "ASN / RPKI 有效性 / BGP 統計資料 / IPv4v6 / 前綴 / URL / ASPath / 組織 / IP 信譽 / IP 地理位置 / IP 指紋 / 網路偵查 / 尋找 API 伺服器 / Web 追蹤路由伺服器"
   },
   {
    "key": "18e090531fbb12f2",
    "desc": "智能求职 Agent（source-available，PolyForm 非商业许可；商业使用需另行书面授权）",
-   "zh_machine": ""
+   "zh_machine": "智慧求職 Agent（source-available，PolyForm 非商業許可；商業使用需另行書面授權）"
   },
   {
    "key": "8a540c256c07801b",
    "desc": "The complete open source platform to run your entire marketplace. Storefront, vendor panel, admin console, and integrations in one enterprise-grade platform you own.",
-   "zh_machine": ""
+   "zh_machine": "用於運行整個市場的完整開源平台。店面、供應商面板、管理控制台以及您擁有的一個企業級平台中的整合。"
   },
   {
    "key": "8594a10d841db3cf",
    "desc": "Easy app for managing your files without ads, respecting your privacy & security",
-   "zh_machine": ""
+   "zh_machine": "簡單的應用程序，用於管理您的文件，沒有廣告，尊重您的隱私和安全"
   },
   {
    "key": "c169e4c76ee0b185",
    "desc": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜",
-   "zh_machine": ""
+   "zh_machine": "DeepSeek Harness 自媒體工作台外掛：一句話記靈感，一鍵生成腳本、封面、配圖和分鏡"
   },
   {
    "key": "db61ab08907e72e6",
    "desc": "Broadleaf Commerce CE - an eCommerce framework based on Java and Spring",
-   "zh_machine": ""
+   "zh_machine": "Broadleaf Commerce CE - 基於Java和Spring的電子商務框架"
   },
   {
    "key": "25f02b32edaa6194",
    "desc": "精选社交媒体下载工具与字幕工具，覆盖 YouTube、B 站、抖音、TikTok 和 Instagram。 Curated social media downloaders and subtitle tools for YouTube, Bilibili, Douyin, TikTok and Instagram.",
-   "zh_machine": ""
+   "zh_machine": "精選社群媒體下載工具與字幕工具，涵蓋 YouTube、B 站、抖音、TikTok 和 Instagram。 Curated social media downloaders and subtitle tools for YouTube, Bilibili, Douyin, TikTok and Instagram."
   },
   {
    "key": "889692335017ab15",
    "desc": "一键监控今日头条、百度热搜、微博、抖音、知乎、B站等35个平台，智能关键词筛选，自动生成热点分析报告。支持企业微信、飞书、钉钉、Telegram推送，30秒网页部署，1分钟手机通知，无需编程基础。还有文字和图片版api可调用",
-   "zh_machine": ""
+   "zh_machine": "一鍵監控今日頭條、百度熱搜、微博、抖音、知乎、B站等35個平台，智慧關鍵字篩選，自動產生熱點分析報告。支援企業微信、飛書、釘釘、Telegram推送，30秒網頁部署，1分鐘手機通知，無需編程基礎。還有文字和圖片版api可調用"
   },
   {
    "key": "090b801c49d357d1",
    "desc": "蓝队分析研判工具箱，功能包括内存马反编译分析、各种代码格式化、网空资产测绘功能、溯源辅助、解密冰蝎流量、解密哥斯拉流量、解密Shiro/CAS/Log4j2的攻击payload、IP/端口连接分析、各种编码/解码功能、蓝队分析常用网址、java反序列化数据包分析、Java类名搜索、Fofa搜索、Hunter搜索等。",
-   "zh_machine": ""
+   "zh_machine": "藍隊分析研判工具箱，功能包括記憶體馬反編譯分析、各種程式碼格式化、網空資產測繪功能、溯源輔助、解密冰蠍流量、解密哥吉拉流量、解密Shiro/CAS/Log4j2的攻擊payload、IP/連接埠連線分析、各種編碼/解碼功能、藍隊分析常用網址、反序列化資料包、IP/埠連線分析、各種編碼/解碼功能、藍隊分析常用網址、反序列化資料包搜尋、javaf、FterFet等。"
   },
   {
    "key": "ed8177a94a622a7c",
    "desc": "Agent skill for narrated cinematic films built entirely from code.",
-   "zh_machine": ""
+   "zh_machine": "完全由程式碼建構的敘事電影的代理技能。"
   },
   {
    "key": "9d01a7468fbd3905",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-   "zh_machine": ""
+   "zh_machine": "無審查 NSFW AI 圖像與視訊工具導航（簡體中文漢化版，含 54 款工具與 8 款精選模型教程，18+）"
   },
   {
    "key": "f3c3af7161b22cdc",
    "desc": "TTV LOL PRO removes most livestream ads from Twitch.",
-   "zh_machine": ""
+   "zh_machine": "TTV LOL PRO 刪除了 Twitch 上的大部分直播廣告。"
+  },
+  {
+   "key": "108af7354abe4496",
+   "desc": "A free weekly newsletter featuring noteworthy articles, tutorials, open-source projects, podcasts, videos, trending topics, and more.Python 潮流周刊，分享文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
+   "zh_machine": "A free weekly newsletter featuring noteworthy articles, tutorials, open-source projects, podcasts, videos, trending topics, and more.Python 潮流周刊，分享文章、教程、開源專案、軟體工具、播客和影片、熱門話題等內容。"
   },
   {
    "key": "da9c8d051e9ae384",
    "desc": "A complete guide to 3DS custom firmware, from stock to boot9strap.",
-   "zh_machine": ""
+   "zh_machine": "3DS 自訂韌體的完整指南，從庫存到 boot9strap。"
   },
   {
    "key": "d08306be7fa62c46",
    "desc": "浏览器检测 - Useragent分析/浏览器识别/浏览器判断/用户代理信息/浏览器指纹/Useragent analysis tool/Browser detection",
-   "zh_machine": ""
+   "zh_machine": "瀏覽器偵測 - Useragent分析/瀏覽器辨識/瀏覽器判斷/使用者代理資訊/瀏覽器指紋/Useragent analysis tool/Browser detection"
   },
   {
    "key": "b7bef20c0612fb40",
    "desc": "Find big moving stocks before they move using machine learning and anomaly detection",
-   "zh_machine": ""
+   "zh_machine": "使用機器學習和異常檢測在大的行動股票發生變化之前發現它們"
   },
   {
    "key": "29dcc9611e3f43bd",
    "desc": "可能是全网最完整的 C# 版微信 SDK，封装全部已知的微信 OpenAPI，包含微信公众平台（订阅号+服务号+小程序+小游戏+小商店+视频号）、微信开放平台、微信商户平台（微信支付+微企付）、企业微信、微信广告平台、微信智能对话开放平台等模块，可跨平台。持续随官方更新，欢迎 Star/Fork/PR。QQ 交流群 875580418【满】、930461548【满】、611974621。",
-   "zh_machine": ""
+   "zh_machine": "可能是全網最完整的 C# 版微信 SDK，封裝全部已知的微信 OpenAPI，包含微信公眾平台（訂閱號+服務號+小程式+小遊戲+小商店+視訊號碼）、微信開放平台、微信商家平台（微信支付+微商戶）、企業微信、微信廣告平台、微信商家平台等模組，可跨信平台。持續隨官方更新，歡迎 Star/Fork/PR。 QQ 交流群 875580418【滿】、930461548【滿】、611974621。"
   },
   {
    "key": "626fec3068be7f28",
    "desc": "DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）",
-   "zh_machine": ""
+   "zh_machine": "DeepSeek Harness 破甲一體化安全分析外掛：Android · Web · Native · Protocol · Malware · AI-Security 全領域聚合（9 bundle + 1 preset）"
+  },
+  {
+   "key": "a8740a64f5bd0860",
+   "desc": "Open-source, agent-driven editing pipeline: create subtitles, motion graphics, slides, edit and render videos.",
+   "zh_machine": "開源、代理驅動的編輯管道：創建字幕、動態圖形、幻燈片、編輯和渲染影片。"
   },
   {
    "key": "a757e65770cae822",
    "desc": "哔咔漫画(PicACG/Bika/Pica)第三方跨平台客户端，清爽无广告",
-   "zh_machine": ""
+   "zh_machine": "嗶咔漫畫(PicACG/Bika/Pica)第三方跨平台客戶端，清爽無廣告"
   },
   {
    "key": "d1bffcb5d3b88172",
    "desc": "Ever® Demand™ - Open Commerce Platform - https://everdemand.co",
-   "zh_machine": ""
+   "zh_machine": "Ever® Demand™ - 開放商務平台 - https://everdemand.co"
   },
   {
    "key": "0bfca48eec614f00",
    "desc": ":green_book: Example tmux configuration - screen + vim key-bindings, system stat, cpu load bar.",
-   "zh_machine": ""
+   "zh_machine": ":green_book: tmux 設定範例 - 螢幕 + vim 鍵綁定、系統統計、CPU 負載列。"
+  },
+  {
+   "key": "8e6c43ad16722a72",
+   "desc": "A self-hosted habit tracking app without \"Goals\"",
+   "zh_machine": "一個沒有「目標」的自託管習慣追蹤應用程式"
   },
   {
    "key": "aa1dcb01241fac39",
    "desc": "Simple, native and efficient local ad blocker. Only Bash.",
-   "zh_machine": ""
+   "zh_machine": "簡單、原生且高效的本地廣告攔截器。只有巴什。"
   },
   {
    "key": "d4463c2593cd389d",
    "desc": "Security, performance, marketing, and design tools — Jetpack is made by WordPress experts to make WP sites safer and faster, and help you grow your traffic.",
-   "zh_machine": ""
+   "zh_machine": "安全性、效能、行銷和設計工具 — Jetpack 由 WordPress 專家製作，旨在使 WP 網站更安全、更快，並幫助您增加流量。"
+  },
+  {
+   "key": "0a87aa4dda1376f5",
+   "desc": "A Raspberry Pi jukebox, playing local music, podcasts, web radio and streams triggered by RFID cards, web app or home automation. All plug and play via USB. GPIO scripts available.",
+   "zh_machine": "Raspberry Pi 自動點唱機，播放本地音樂、播客、網路廣播和由 RFID 卡、網路應用程式或家庭自動化觸發的串流媒體。全部透過 USB 即插即用。 GPIO 腳本可用。"
   },
   {
    "key": "352a7de320bedc59",
    "desc": "鱼了个鱼（yulegeyu）是程序员鱼皮基于 Vue 3、TypeScript、Vite 与 Ant Design Vue 实现的纯前端开源三消 H5 网页小游戏，完整复刻了热门叠层消除游戏羊了个羊的核心玩法。游戏内置 4 种预设难度并支持深度自定义关卡参数，允许玩家自由替换方块图案、无广告畅玩、无限使用撤回移出洗牌等辅助道具且保证可以顺利通关。项目在核心算法层面清晰实现了全局参数抽取、24x24 虚拟棋盘网格定位、洗牌随机方块分布以及生成阶段直接绑定上下层覆盖关系的高效碰撞检测逻辑，代码精炼易读且无后端依赖，适合前端初学者学习 Vue 3 游戏开发、组件状态管理与创意魔改，在线试玩地址为 h",
-   "zh_machine": ""
+   "zh_machine": "魚了個魚（yulegeyu）是程式設計師魚皮基於 Vue 3、TypeScript、Vite 與 Ant Design Vue 實現的純前端開源三消 H5 網頁小遊戲，完整復刻了熱門疊層消除遊戲羊了個羊的核心玩法。遊戲內建 4 種預設難度並支援深度自訂關卡參數，讓玩家可以自由替換方塊圖案、無廣告暢玩、無限使用撤回移出洗牌等輔助道具且保證可以順利通關。專案在核心演算法層面清晰實現了全局參數抽取、24x24 虛擬棋盤網格定位、洗牌​​隨機方塊分佈以及生成階段直接綁定上下層覆蓋關係的高效碰撞檢測邏輯，代碼精煉易讀且無後端依賴，適合前端初學者學習 Vue 3 遊戲開發、組件狀態管理與創意魔改，在線試玩地址為 h"
   },
   {
    "key": "c2258db0d8f1f850",
    "desc": "Open-source headless SvelteKit storefront for 26 commerce backends — Medusa, Shopify, Saleor, Vendure, WooCommerce, Litekart and more — plus GoCommerce via an early connector.",
-   "zh_machine": ""
+   "zh_machine": "開源無頭 SvelteKit 店面，適用於 26 個商業後端 - Medusa、Shopify、Saleor、Vendure、WooCommerce、Litekart 等 - 以及透過早期連接器的 GoCommerce。"
+  },
+  {
+   "key": "5a9d387b42aa0abb",
+   "desc": "Open a video. Subtitles follow. Windows player with live dual-language subtitles.",
+   "zh_machine": "打開視頻。字幕如下。帶有即時雙語字幕的 Windows 播放器。"
   },
   {
    "key": "0cbf2c7e0e08e951",
    "desc": "fuint会员营销系统是基于Java开发，集线上商城、线下门店收银管理与会员营销的系统，整合POS收银、二级分销、大转盘抽奖、线上积分商城等营销功能，支持小程序H5商城。具有会员分享奖励、优惠券、预存卡、实体卡、次卡、储值卡、电子券、会员积分、会员等级、员工提成、分销裂变等完整营销工具。系统采用SpringBoot3、Vue3、Uniapp主流技术栈，支持微信小程序、H5端、后台管理端。适用生鲜、零售超市、汽车4S店、健身场馆、花店、甜品店、餐饮、干洗店等各类实体门店，可单独作为收银系统，打通线下收银和线上商城。",
-   "zh_machine": ""
+   "zh_machine": "fuint會員行銷系統是基於Java開發，集線上商城、線下門市收銀管理與會員行銷的系統，整合POS收銀、二級分銷、大轉盤抽獎、線上積分商城等行銷功能，支援小程式H5商城。有會員分享獎勵、優惠券、預存卡、實體卡、次卡、儲值卡、電子券、會員積分、會員等級、員工提成、分銷裂變等完整行銷工具。系統採用SpringBoot3、Vue3、Uniapp主流技術棧，支援微信小程式、H5端、後台管理端。適用生鮮、零售超市、汽車4S店、健身場館、花店、甜點店、餐飲、乾洗店等各類實體門市，可單獨作為收銀系統，打通線下收銀、線上商城。"
   },
   {
    "key": "b11394e34599e29a",
    "desc": "PLC4X The Industrial IoT adapter",
-   "zh_machine": ""
+   "zh_machine": "PLC4X 工業物聯網轉接器"
   },
   {
    "key": "7b61064a37512da1",
    "desc": "Bypass ad counter if possible.",
-   "zh_machine": ""
+   "zh_machine": "如果可能的话，绕过广告计数器。"
   },
   {
    "key": "2ce7759d7d1abe4c",
    "desc": "SpringBlade 5.0 架构核心工具包，SpringBlade 是一个由商业级项目升级优化而来的微服务架构，采用Spring Boot 4 、Spring Cloud 2025 等核心技术构建，完全遵循阿里巴巴编码规范。提供基于React和Vue的两个前端框架用于快速搭建企业级的SaaS多租户微服务平台。  官网：https://bladex.cn",
-   "zh_machine": ""
+   "zh_machine": "SpringBlade 5.0 架構核心工具包，SpringBlade 是一個由商業級專案升級優化而來的微服務架構，採用Spring Boot 4 、Spring Cloud 2025 等核心技術構建，完全遵循阿里巴巴編碼規範。提供基於React和Vue的兩個前端框架用於快速建立企業級的SaaS多租戶微服務平台。 官網：https://bladex.cn"
   },
   {
    "key": "2b6cdac236f0f361",
    "desc": "电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts.",
-   "zh_machine": ""
+   "zh_machine": "電商視覺文案設計SOP Skill - 讓電商設計小白也能一鍵做出5年資深設計經驗的商品圖片.相容於 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main maining, PDP/powered e-commerce visual strategy skill for main mainware, PDP/Awion, fpyance, nvidic, ​​Um​​wence, 管, n. image prompts."
   },
   {
    "key": "ea75ca860aa0a815",
    "desc": "A lightweight Model Context Protocol (MCP) server for safe Obsidian vault access",
-   "zh_machine": ""
+   "zh_machine": "用於安全存取黑曜石金庫的輕量級模型上下文協定 (MCP) 伺服器"
   },
   {
    "key": "0b55f7b7b473be4b",
    "desc": "The open-source skills that turn your agent into a full PR team.",
-   "zh_machine": ""
+   "zh_machine": "開源技能可將您的代理商轉變為完整的公關團隊。"
+  },
+  {
+   "key": "6b3f4d0593130c78",
+   "desc": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design, and support for Android, iOS, Windows, macOS, and Linux.",
+   "zh_machine": "開源 Flutter 習慣追蹤器，具有智慧評分、WebDAV 同步、本地優先儲存、注重隱私的設計，並支援 Android、iOS、Windows、macOS 和 Linux。"
+  },
+  {
+   "key": "efca70bc76d973ac",
+   "desc": "Agent skill that turns a topic into a narrated explainer video.",
+   "zh_machine": "將主題轉化為解說影片的代理技能。"
   },
   {
    "key": "fd9df5fb038f968e",
    "desc": "看海量化回测平台 khQuant 开源版 V2.2：免费开源的 A 股量化回测桌面软件。不用开户、不用装 QMT，BaoStock / Tushare 下载数据到本地 DuckDB，Python 写策略，一键出回测报告。",
-   "zh_machine": ""
-  },
-  {
-   "key": "95fa14741e9e6b62",
-   "desc": "A modular, scalable and ultra-fast open-source all-in-one eCommerce platform built on ASP.NET Core 10",
-   "zh_machine": ""
-  },
-  {
-   "key": "8bf209414a1464c3",
-   "desc": "📈 Get insights about your Laravel or Lumen Project",
-   "zh_machine": ""
+   "zh_machine": "看海量化回測平台 khQuant 開源版 V2.2：免費開源的 A 股量化回測桌面軟體。不用開戶、不用裝 QMT，BaoStock / Tushare 下載資料到本地 DuckDB，Python 寫策略，一鍵出回測報表。"
   },
   {
    "key": "da8e38bd5a2a6d1a",
    "desc": "A native music player you extend with plugins",
-   "zh_machine": ""
+   "zh_machine": "您可以使用插件擴充的本機音樂播放器"
   },
   {
    "key": "77da1441eecbd699",
    "desc": "Open source order router connecting sales channels to fulfillment, built on Next.js and Keystone.js",
-   "zh_machine": ""
+   "zh_machine": "連接銷售管道和履行的開源訂單路由器，基於 Next.js 和 Keystone.js 構建"
+  },
+  {
+   "key": "e06dbcda37338a4f",
+   "desc": "梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示词 + HTML 工作台；实际生成依赖可用图像/视频后端。",
+   "zh_machine": "梵想美學 CINEMA DNA｜電影感影像生成、分鏡與影片生成前期 Skill：AI 導演、影視攝影、底片濾鏡質感與色彩設計。 Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示詞 + HTML 工作台；實際產生依賴可用圖片/視訊後端。"
   },
   {
    "key": "c35cf67d76f962a0",
    "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-   "zh_machine": ""
-  },
-  {
-   "key": "ae40d7329aba30f6",
-   "desc": "Use Facebook to track your friends’ sleeping habits",
-   "zh_machine": ""
+   "zh_machine": "Vidu S3 的開源儲存庫：即時互動、編輯和程式碼驅動遊戲。"
   },
   {
    "key": "dce9a079b0b8a5ee",
    "desc": "E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.",
-   "zh_machine": ""
+   "zh_machine": "AI 代理商的電子商務技能——針對 Amazon、Shopify、Etsy、TikTok Shop 和所有平台的線上賣家的產品研究、行銷自動化、供應鏈優化和業務分析。"
   },
   {
    "key": "4ee8c66936ccddac",
    "desc": "The official PHP SDK for Model Context Protocol servers and clients. Maintained in collaboration with The PHP Foundation.",
-   "zh_machine": ""
+   "zh_machine": "適用於模型上下文協定伺服器和客戶端的官方 PHP SDK。與 PHP 基金會合作維護。"
   },
   {
    "key": "5e6ca577810a7e08",
    "desc": "Model Context Protocol for WinDbg.",
-   "zh_machine": ""
-  },
-  {
-   "key": "a3ea604c17087597",
-   "desc": "An easy and quick way of managing SMS and MMS messages without ads.",
-   "zh_machine": ""
+   "zh_machine": "WinDbg 的模型上下文協定。"
   },
   {
    "key": "d3c78852f4efbfb2",
    "desc": "我将如闪电般空降！",
-   "zh_machine": ""
+   "zh_machine": "我將如閃電般空降！"
   },
   {
    "key": "20b835db91b3abc9",
    "desc": "A Anti-DDoS script to protect Nginx web servers using Lua with a HTML Javascript based authentication puzzle inspired by Cloudflare I am under attack mode an Anti-DDoS authentication page protect yourself from every attack type All Layer 7 Attacks Mitigating Historic Attacks DoS DoS Implications DDo",
-   "zh_machine": ""
+   "zh_machine": "一個 Anti-DDoS 腳本，使用 Lua 和基於 HTML Javascript 的身份驗證拼圖來保護 Nginx Web 伺服器，靈感來自 Cloudflare 我處於攻擊模式下 Anti-DDoS 身份驗證頁面可以保護自己免受每種攻擊類型 所有第 7 層攻擊 緩解歷史攻擊 DoS DoS 影響 DDo"
   },
   {
    "key": "e23fa5be07b3c3f7",
    "desc": "Open-source social media scheduler built for AI agents and the teams behind them. Create, schedule and publish posts to every network through MCP or the REST API, or write them yourself in a composer your team will love.",
-   "zh_machine": ""
+   "zh_machine": "為人工智慧代理及其背後的團隊建立的開源社交媒體調度程序。透過 MCP 或 REST API 創建、安排貼文並將其發佈到每個網絡，或自行用您的團隊喜歡的作曲家編寫它們。"
   },
   {
    "key": "41c50ef1bfe13f90",
    "desc": "Apollo Universal Starter Kit is a SEO-friendly, fully-configured, modular starter application that helps developers to streamline web, server, and mobile development with cutting-edge technologies and ultimate code reuse.",
-   "zh_machine": ""
+   "zh_machine": "Apollo 通用入門套件是一款 SEO 友好、完全配置的模組化入門應用程序，可協助開發人員利用尖端技術和終極程式碼重用來簡化 Web、伺服器和行動開發。"
   },
   {
    "key": "12ae0f54fcf206ee",
    "desc": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
-   "zh_machine": ""
+   "zh_machine": "用於動畫線條藝術 SVG 組件的 Claude 技能和 TypeScript 庫：行走和反應的墨水人物、具有晝夜循環的場景。"
   },
   {
    "key": "944bbd4b4ec8a3f1",
    "desc": "ClipForge（原『带货剪手』/ daihuo-jianshou）：开源 AI 带货短视频神器——上传一张商品图，AI 自动提炼卖点 + 写种草脚本 + 锁定商品原图不变形 + 配画面/配音/字幕，一键产出抖音小店 / 快手 / 小红书 / TikTok Shop 卖货短视频。0 成本批量出片、开源无水印、本地自部署。也支持一句话主题成片。Open-source AI e-commerce/UGC short-video generator.",
-   "zh_machine": ""
+   "zh_machine": "ClipForge（原‘帶貨剪手’/ daihuo-jianshou）：開源 AI 帶貨短視頻神器——上傳一張商品圖，AI 自動提煉賣點 + 寫種草腳本 + 鎖定商品原圖不變形 + 配畫面/配音/字幕，一鍵產出抖音小店 / 快點 / 小紅視頻 賣0 成本批量出片、開源無浮水印、本地自部署。也支持一句話主題成片。 Open-source AI e-commerce/UGC short-video generator."
+  },
+  {
+   "key": "d35c7a298dac819a",
+   "desc": "A linter and formatter to help you to improve copywriting, correct spaces, words, and punctuations between CJK (Chinese, Japanese, Korean).",
+   "zh_machine": "一個 linter 和格式化程序，可幫助您改進文案寫作、修正 CJK（中文、日文、韓文）之間的空格、單字和標點符號。"
   },
   {
    "key": "aa4ee5be29d4e91e",
    "desc": "Self-hosted web search for AI agents and SEO. Google, Bing, Yandex, Baidu, DuckDuckGo & Ecosia, rendered in a real browser: ranked results and clean page Markdown. API, CLI, MCP 🎉",
-   "zh_machine": ""
+   "zh_machine": "用於 AI 代理和 SEO 的自架網站搜尋。 Google、Bing、Yandex、百度、DuckDuckGo 和 Ecosia，在真實瀏覽器中呈現：排名結果和乾淨的頁面 Markdown。 API、CLI、MCP 🎉"
   },
   {
    "key": "12c9657cebdebed4",
    "desc": "YouTube and YouTube Music in a single app. No ads, plays in the background.",
-   "zh_machine": ""
+   "zh_machine": "YouTube 和 YouTube Music 位於一個應用程式中。無廣告，後台播放。"
   },
   {
    "key": "a5799f1eaae898a1",
    "desc": "Phishing Domains, urls websites and threats database. We use the PyFunceble testing tool to validate the status of all known Phishing domains and provide stats to reveal how many unique domains used for Phishing are still active.",
-   "zh_machine": ""
+   "zh_machine": "網路釣魚網域、url 網站和威脅資料庫。我們使用 PyFenceble 測試工具來驗證所有已知網路釣魚網域的狀態，並提供統計資料以揭示有多少用於網路釣魚的唯一網域仍然處於活動狀態。"
   },
   {
    "key": "5c720e8e51cb194f",
    "desc": "Saleor Storefront built using React, Next.js with App Router, TypeScript, GraphQL, and Tailwind CSS.",
-   "zh_machine": ""
+   "zh_machine": "Saleor Storefront 使用 React、Next.js 以及 App Router、TypeScript、GraphQL 和 Tailwind CSS 建置。"
   },
   {
    "key": "5c471f9a7a29d73d",
    "desc": "Official data.gouv.fr Model Context Protocol (MCP) server that allows AI chatbots to search, explore, and analyze datasets from the French national Open Data platform, directly through conversation.",
-   "zh_machine": ""
+   "zh_machine": "官方 data.gouv.fr 模型上下文協議 (MCP) 伺服器允許人工智慧聊天機器人直接透過對話搜尋、探索和分析來自法國國家開放資料平台的資料集。"
   },
   {
    "key": "58f5fe7cb4599f6c",
    "desc": "MultiAgentPPT 是一个集成了 A2A（Agent2Agent）+ MCP（Model Context Protocol）+ ADK（Agent Development Kit） 架构的智能化演示文稿生成系统，支持通过多智能体协作和流式并发机制",
-   "zh_machine": ""
+   "zh_machine": "MultiAgentPPT 是一個整合了 A2A（Agent2Agent）+ MCP（Model Context Protocol）+ ADK（Agent Development Kit） 架構的智慧化簡報產生系統，支援透過多智慧體協作和串流並發機制"
   },
   {
    "key": "44eb30a0208a45e3",
    "desc": "Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.",
-   "zh_machine": ""
+   "zh_machine": "運行比 RAM 更大的 MoE 模型。手機、筆記型電腦、邊緣設備上的前沿尺寸 MoE。無損，現貨 llama.cpp。自適應流優化器。本地 OpenAI 相容伺服器背後的任何硬體、任何作業系統、任何模型、任何量化。"
   },
   {
    "key": "6af98d873b34b379",
    "desc": "VsTV 让你在 智能电视、电视盒子、平板或手机 上收看直播频道，支持国产及常见品牌电视 / 盒子（如 TCL、海信、酷开、华为智慧屏、荣耀、小米电视等）",
-   "zh_machine": ""
+   "zh_machine": "VsTV 讓你在 智慧電視、電視盒、平面或手機 上觀看直播頻道，支援國產及常見品牌電視 / 盒子（如 TCL、海信、酷開、華為智慧螢幕、榮耀、小米電視等）"
   },
   {
    "key": "020f3b05388b352b",
    "desc": "Python SDK for Meta Marketing APIs",
-   "zh_machine": ""
+   "zh_machine": "用於元行銷 API 的 Python SDK"
   },
   {
    "key": "ade9fe7d3462f04b",
    "desc": "Setup and manage header bidding advertising partners without writing code or confusing line items. Prebid.js is open source and free.",
-   "zh_machine": ""
+   "zh_machine": "設定和管理標頭競價廣告合作夥伴，無需編寫程式碼或混淆訂單項目。 Prebid.js 是開源且免費的。"
   },
   {
    "key": "4c19d9d428ad69f4",
    "desc": "🔥🔥🔥 likeshop开源免费商用电商系统，PC商城、H5商城、小程序商城、安卓APP商城、苹果APP商城，免费商用。场景：B2C商城，新零售商城，社交电商商城，分销系统商城，分销电商商城，小程序商城，商城源码，商城系统，单商户，多商户，电商系统，直播，uniapp，uni-app，B2B2C，B2B，O2O，ERP，Wechat，交易系统，内容系统，雷达，crm",
-   "zh_machine": ""
+   "zh_machine": "🔥🔥🔥 likeshop開源免費商用電商系統，PC商城、H5商城、小型程式商城、安卓APP商城、蘋果APP商城，免費商用。場景：B2C商城，新零售商城，社交電商商城，分銷系統商城，分銷電商商城，小程序商城，商城源碼，商城系統，單商戶，多商戶，電商系統，直播，uniapp，uni-app，B2B2C，B2B，O2O，ERP，Wechat，交易系統，內容。"
   },
   {
    "key": "f65d888e113ecea6",
    "desc": "Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation APIs.",
-   "zh_machine": ""
+   "zh_machine": "官方 MiniMax 模型上下文協定 (MCP) 伺服器，支援與強大的文字轉語音、圖像生成和視訊生成 API 進行互動。"
+  },
+  {
+   "key": "e618075fabccee21",
+   "desc": "Voyager is an interactive RGBD video generation model conditioned on camera input, and supports real-time 3D reconstruction.",
+   "zh_machine": "Voyager 是一種以攝影機輸入為條件的互動式 RGBD 視訊生成模型，支援即時 3D 重建。"
   },
   {
    "key": "56fa0cfc11fe02b8",
    "desc": "AI 跨境电商运营智能体工具箱 · 把运营 SOP 拆成 7 个可复用的 AI Agent 工作流，含 Prompt、模板与真实案例",
-   "zh_machine": ""
+   "zh_machine": "AI 跨國電商營運智慧體工具箱 · 把營運 SOP 拆成 7 個可重複使用的 AI Agent 工作流程，含 Prompt、範本與真實案例"
   },
   {
    "key": "1fa0005fc4da475f",
    "desc": "The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple",
-   "zh_machine": ""
+   "zh_machine": "適用於模型上下文協定伺服器和客戶端的官方 Swift SDK。與 Apple 合作維護"
   },
   {
    "key": "bf317ae81df7a30a",
    "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
-   "zh_machine": ""
+   "zh_machine": "開放的、與代理和模型無關的工件，全部在本地保存為純文件 - 編輯、評論和導出幻燈片、UI 設計、設計系統、白板、工作表、儀表板、文件和動作。"
   },
   {
    "key": "f7ea22aac88249b4",
    "desc": "Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.",
-   "zh_machine": ""
+   "zh_machine": "貼上一個鏈接，獲得背後的整個行銷機器：付費廣告、有機社交、搜尋引擎優化、Reddit、創始人、漏斗——引用證據。 CLI、MCP 伺服器和使用您的 Claude Code 或 Codex 計畫的本機 Web 應用程式。"
   },
   {
    "key": "36e09e46f6a23dba",
    "desc": "开源的竖屏微短剧分发平台：短剧系统 / 短剧分销 / 短剧源码全开放，面向短剧出海。Open-source vertical micro-drama distribution platform (drama CMS + H5 + App). 同时提供短剧出海全链路服务：收款通道 / 短剧制作 / 系统定制 / 广告投放，欢迎咨询。",
-   "zh_machine": ""
+   "zh_machine": "開源的垂直螢幕微短劇分發平台：短劇系統 / 短劇分銷 / 短劇源碼全開放，面向短劇出海。 Open-source vertical micro-drama distribution platform (drama CMS + H5 + App). 同時提供短劇出海全鏈路服務：收款通道 / 短劇製作 / 系統定制 / 廣告投放，歡迎諮詢。"
+  },
+  {
+   "key": "79206ac34e87bbed",
+   "desc": "Privacy-first habit tracker for iOS and Android. E2EE sync, self-hostable, built with Flutter.",
+   "zh_machine": "適用於 iOS 和 Android 的隱私優先習慣追蹤器。 E2EE 同步，可自架，使用 Flutter 建置。"
+  },
+  {
+   "key": "3fdda2ff330240b5",
+   "desc": "Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative.",
+   "zh_machine": "開源 AI 影片編輯器：字幕、剪切、B-roll、匯出到 Premiere 和 DaVinci。透過 MCP 從任何 AI 代理程式驅動它。 CapCut 和 ChatCut 的替代方案。"
   },
   {
    "key": "68b32ee078754fbd",
    "desc": "领课教育系统是一套基于点播、直播、考试、题库、任务等功能完善的在线教育系统，开源版是基于商业版精简实现的一个网课网校系统，致力于打造一个各行业都适用的在线培训系统、远程教学平台、学习管理系统、知识付费系统。",
-   "zh_machine": ""
+   "zh_machine": "領課教育系統是一套基於點播、直播、考試、題庫、任務等功能完善的線上教育系統，開源版是基於商業版精簡實現的一個網課網校系統，致力於打造一個各行業都適用的線上培訓系統、遠距教學平台、學習管理系統、知識付費系統。"
   },
   {
    "key": "055c75eff12d75a7",
    "desc": "Awesome Search - this is all about the (e-commerce, but not only) search and its awesomeness",
-   "zh_machine": ""
+   "zh_machine": "很棒的搜尋 - 這一切都是關於（但不僅僅是電子商務）搜尋及其令人驚嘆的"
+  },
+  {
+   "key": "78d815fa865ca2ef",
+   "desc": "PALLAIDIUM — a generative AI movie studio, seamlessly integrated into the Blender Video Editor (VSE), enabling end-to-end production from script to screen and back.",
+   "zh_machine": "PALLAIDIUM — 一個生成式 AI 電影工作室，無縫整合到 Blender 視訊編輯器 (VSE) 中，實現從腳本到螢幕再到返回的端到端製作。"
+  },
+  {
+   "key": "c1733d4d5f4ac22c",
+   "desc": "Autogenerate subtitles using OpenAI Whisper Model via Jellyfin, Plex, Emby, Tautulli, or Bazarr",
+   "zh_machine": "透過 Jellyfin、Plex、Emby、Tautulli 或 Bazarr 使用 OpenAI Whisper 模型自動產生字幕"
   },
   {
    "key": "abe6c28200b557b0",
    "desc": "Symfony e-commerce bundle for professional, ultra fast online shops, complex B2B applications and #gigacommerce",
-   "zh_machine": ""
+   "zh_machine": "Symfony 電子商務捆綁包，適用於專業、超快速的線上商店、複雜的 B2B 應用程式和#gigacommerce"
   },
   {
    "key": "8b6f774a1841dc4e",
    "desc": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
-   "zh_machine": ""
+   "zh_machine": "Claude Code、Codex 和 10 個代理主機的免費全球 SEO/GEO 技能 — 18 個市場入口網站、56 個 stdlib 腳本、672 個黃金測試、自我更新英特爾循環、監控守護程式、CI 閘。多語 GEO、pSEO、CWV、罰金追償。"
   },
   {
    "key": "36d7785e7dfc2f82",
    "desc": "Robyn is an experimental, AI/ML-powered and open sourced Marketing Mix Modeling (MMM) package from Meta Marketing Science. Our mission is to democratise modeling knowledge, inspire the industry through innovation, reduce human bias in the modeling process & build a strong open source marketing scien",
-   "zh_machine": ""
+   "zh_machine": "Robyn 是 Meta Marketing Science 推出的一個實驗性的、由 AI/ML 驅動的開源行銷組合建模 (MMM) 套件。我們的使命是民主化建模知識，透過創新激勵產業，減少建模過程中的人為偏見並建立強大的開源行銷科學"
   },
   {
    "key": "74c08e3b7aa1cbe4",
    "desc": "Lock, Stock, and Two Smoking MicroVMs. Create and manage the lifecycle of MicroVMs backed by containerd.",
-   "zh_machine": ""
+   "zh_machine": "鎖定、庫存和兩個冒煙的 MicroVM。創建和管理由containerd支援的MicroVM的生命週期。"
+  },
+  {
+   "key": "69c049d0ccf1cbba",
+   "desc": "从选题到剪映草稿的一站式 AI 短视频内容创作 Agent Skill",
+   "zh_machine": "從選題到剪映草稿的一站式 AI 短影片內容創作 Agent Skill"
   },
   {
    "key": "8980390245471084",
    "desc": "Keyboard & Mouse Stats for macOS/Windows",
-   "zh_machine": ""
+   "zh_machine": "macOS/Windows 的鍵盤和滑鼠統計訊息"
   },
   {
    "key": "68065219bf15f9ae",
    "desc": "Plugins for Discord's native client on Android, iOS, Windows, macOS and Linux (formerly phoenix-unlocker)",
-   "zh_machine": ""
+   "zh_machine": "適用於 Android、iOS、Windows、macOS 和 Linux 上 Discord 原生客戶端的外掛程式（以前稱為 phoenix-unlocker）"
   },
   {
    "key": "fba6db11a810e7d0",
    "desc": "Fast, modern traceroute with real-time TUI, per-hop stats, ASN/geo lookup, ECMP detection, and MPLS label parsing. A better mtr.",
-   "zh_machine": ""
+   "zh_machine": "快速、現代的追蹤路由，具有即時 TUI、每跳統計、ASN/地理查找、ECMP 檢測和 MPLS 標籤解析。更好的地鐵。"
   },
   {
    "key": "fa9acc724aaf6120",
    "desc": "Draw.io Model Context Protocol (MCP) Server",
-   "zh_machine": ""
+   "zh_machine": "Draw.io 模型上下文協定 (MCP) 伺服器"
   },
   {
    "key": "e475103115a3b6f0",
    "desc": "The official Kotlin SDK for Model Context Protocol servers and clients. Maintained in collaboration with JetBrains",
-   "zh_machine": ""
+   "zh_machine": "適用於模型上下文協定伺服器和客戶端的官方 Kotlin SDK。與 JetBrains 合作維護"
   },
   {
    "key": "a45d61498578b987",
    "desc": "An SEO tool that analyzes the structure of a site, crawls the site, count words in the body of the site and warns of any technical SEO issues.",
-   "zh_machine": ""
+   "zh_machine": "一種 SEO 工具，可分析網站的結構、抓取網站、計算網站正文中的字數並警告任何技術 SEO 問題。"
   },
   {
    "key": "7b9ee1e9a726db38",
    "desc": "亚马逊选品 之 Listing全维度穿透分析报告  加上 全品类分析 ，关键词分析，差评分析 ，市场调研 等等。codex/claude code agent skill, amazon sorftime  MCP/西柚mcp/sif mcp/卖家精灵sellersprite 智能体skill.   亚马逊跨境电商skill工具集。",
-   "zh_machine": ""
+   "zh_machine": "亞馬遜選品 之 Listing全維度穿透分析報告 加上 全品類分析 ，關鍵字分析，差評分析 ，市場研究 等等。 codex/claude code agent skill, amazon sorftime MCP/西柚mcp/sif mcp/賣家精靈sellersprite 智能體skill. 亞馬遜跨國電商skill工具集。"
   },
   {
    "key": "de18c307ec79707f",
    "desc": "Blender MCP, in Rust. 20x faster tool calls.",
-   "zh_machine": ""
+   "zh_machine": "Blender MCP，使用 Rust。工具呼叫速度提高 20 倍。"
   },
   {
    "key": "8a0be4ec5b1809f4",
    "desc": "A toolkit for time series  machine learning and deep learning",
-   "zh_machine": ""
+   "zh_machine": "用於時間序列機器學習和深度學習的工具包"
   },
   {
    "key": "fbe431ef4ac54e50",
    "desc": "Open-source GEO engine by Auriti Labs, behind GeoReady (geoready.dev): audits how ready a site is for AI answer engines (crawler access, structured data, content, discovery) and samples citations. CLI, Python, MCP.",
-   "zh_machine": ""
+   "zh_machine": "由 Auriti Labs 開發的開源 GEO 引擎，GeoReady (georady.dev) 背後的引擎：審核網站對於 AI 答案引擎（爬蟲存取、結構化資料、內容、發現）和樣本引用的準備程度。 CLI、Python、MCP。"
   },
   {
    "key": "a19a4eca3840cc6f",
    "desc": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
-   "zh_machine": ""
+   "zh_machine": "將良好的 Claude Code / Codex 會話提煉為開放權重模型可以遵循的技能來重現任務"
+  },
+  {
+   "key": "6dd356ee830de4ee",
+   "desc": "Multi-backend whisper app. Blazing fast. Mac-arm optimized. Easy install. Input a local file or url and this service will transcribe it using Whisper AI. Completely private and Free 🤯🤯🤯",
+   "zh_machine": "多後端耳語應用程式。速度極快。 Mac-arm 優化。易於安裝。輸入本機檔案或 URL，該服務將使用 Whisper AI 進行轉錄。完全私人且免費🤯🤯🤯"
+  },
+  {
+   "key": "ccd6b11ca834a081",
+   "desc": "A browser-based video editor powered by ffmpeg.wasm. No uploads, no servers -- all processing happens locally in your browser using WebAssembly.",
+   "zh_machine": "由 ffmpeg.wasm 提供支援的基於瀏覽器的影片編輯器。沒有上傳，沒有伺服器－所有處理都使用 WebAssembly 在瀏覽器本地進行。"
   },
   {
    "key": "04be60ce49bf1824",
    "desc": "Self-hosted optimization, monitoring (NMS), and security audit tool for UniFi Networks. Includes Wi-Fi Optimizer for wireless health scoring and channel optimization, advanced DNS/VLAN/firewall security checks, config optimization suggestions, centralized WAN and LAN speed test server w/ L2 tracing,",
-   "zh_machine": ""
+   "zh_machine": "適用於 UniFi 網路的自託管最佳化、監控 (NMS) 和安全審核工具。包括用於無線健康評分和通道優化的 Wi-Fi 優化器、高級 DNS/VLAN/防火牆安全檢查、配置優化建議、帶有 L2 追蹤的集中式 WAN 和 LAN 速度測試伺服器、"
   },
   {
    "key": "01d4c1aa74af4f18",
    "desc": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
-   "zh_machine": ""
+   "zh_machine": "適用於 macOS、Windows、Linux 和 Android 的本機 mihomo (Clash Meta) 用戶端：GPU 渲染的 Go UI，無 Electron 或 WebView。規則、TUN、網關模式、CLI/TUI 和內建 MCP 伺服器。"
   },
   {
    "key": "c14b44729d48e624",
    "desc": "Fully equipped Technical SEO & AEO for busy Nuxters.",
-   "zh_machine": ""
+   "zh_machine": "為忙碌的 Nuxters 配備齊全的技術 SEO 和 AEO。"
   },
   {
    "key": "4b581f1586d408e8",
@@ -1517,449 +1962,44 @@
    "zh_machine": "免費、開源的 Postiz 替代方案：自行託管一個社交媒體調度程序，其中包含人工智慧貼文撰寫器、內容日曆和跨 8 個平台的發布。麻省理工學院許可；外部提供者可能會收取費用。"
   },
   {
+   "key": "60783a1a1745af6d",
+   "desc": "The gPodder podcast client.",
+   "zh_machine": "gPodder 播客客戶端。"
+  },
+  {
    "key": "3b1be6d3242354f3",
    "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-   "zh_machine": ""
+   "zh_machine": "Blender 的 AI 助理和 MCP 橋接器：與本地或雲端模型聊天，在場景中建立物件、材質和燈光，並讓外部 AI 用戶端進行連接。"
   },
   {
    "key": "b19f7ceebd7e860c",
    "desc": "Github Actions采集RSS, 打造无广告内容优质的头版头条超赞宝藏页",
-   "zh_machine": ""
+   "zh_machine": "Github Actions採集RSS, 打造無廣告內容優質的頭版頭條超讚寶藏頁"
   },
   {
    "key": "ca76bac5ca4cb326",
    "desc": "基于 Asp.Net Core 9.0、Uni-App开发，支持可视化布局的小程序商城系统，前后端分离，支持分布式部署，跨平台运行，拥有分销、代理、团购、拼团、秒杀、直播、优惠券、自定义表单等众多营销功能，拥有完整SKU、下单、售后、物流流程。支持一套代码编译发布微信小程序版、H5版、Android版、iOS版、支付宝小程序版、字节跳动小程序版、QQ小程序版等共10个平台。",
-   "zh_machine": ""
+   "zh_machine": "基於 Asp.Net Core 9.0、Uni-App開發，支援視覺化佈局的小程式商城系統，前後端分離，支援分散部署，跨平台運行，擁有分銷、代理、團購、拼團、秒殺、直播、優惠券、自訂表單等眾多行銷功能，擁有完整SKU、下單、售後、物流流程。支援一套程式碼編譯發布微信小程式版、H5版、Android版、iOS版、支付寶小程式版、位元組跳動小程式版、QQ小程式版等共10個平台。"
   },
   {
    "key": "b785c8026f50ce44",
    "desc": "Responsive, Multi-Vendor, MultiLanguage Online Store Platform (shopping cart solution)",
-   "zh_machine": ""
+   "zh_machine": "響應式、多供應商、多語言線上商店平台（購物車解決方案）"
+  },
+  {
+   "key": "904f25da9f27607a",
+   "desc": "A multilingual model for long-form, multi-speaker dialogue synthesis with flexible speaker control and zero-shot voice cloning",
+   "zh_machine": "用於長格式、多說話人對話合成的多語言模型，具有靈活的說話者控制和零樣本語音克隆"
   },
   {
    "key": "2b4b321b1e93c552",
    "desc": "合成大西瓜（daxigua）开源魔改与快速发布项目由程序员鱼皮整理制作，基于 Cocos2d-js 物理引擎与 Canvas 刚体碰撞实现经典的合成大西瓜 H5 休闲网页小游戏，并提供开箱即用的零代码魔改配置方案。开发者与普通玩家无需修改复杂源码，只需调整 extraSettings.js 配置文件并配合专属在线改图工具替换图片音频素材，即可轻松实现自定义水果图案、替换背景与音乐、修改分数倍率、开启无敌模式、大水果合成小水果、调节弹性与下落速度、选分弹窗以及去除广告等十五种玩法。仓库附带中文注释的 project.js 源码、Serve 与 Docker 本地运行脚本以及 Vercel 与腾讯",
-   "zh_machine": ""
+   "zh_machine": "合成大西瓜（daxigua）開源魔改與快速發布專案由程式設計師魚皮整理製作，基於 Cocos2d-js 物理引擎與 Canvas 剛體碰撞實現經典的合成大西瓜 H5 休閒網頁小遊戲，並提供開箱即用的零代碼魔改配置方案。開發者與普通玩家無需修改複雜源碼，只需調整 extraSettings.js 配置文件並配合專屬在線改圖工具替換圖片音頻素材，即可輕鬆實現自定義水果圖案、替換背景與音樂、修改分數倍率、開啟無敵模式、大水果合成小水果、調節彈性與速度、選分彈窗以及去除廣告等十五種下落。倉庫附帶中文註解的 project.js 原始碼、Serve 與 Docker 本地運行腳本以及 Vercel 與騰訊"
   },
   {
    "key": "6ab73c3ff72581b4",
    "desc": "A Model Context Protocol (MCP) server that enables secure interaction with MySQL databases",
-   "zh_machine": ""
-  },
-  {
-   "key": "fb3a06a9963dd2bf",
-   "desc": "基于 ZipZipPipe（胖次狐）AI 娘立绘的横版完整设定图补全：拆解为三视图/表情/服装/道具独立素材，推定补全侧背面，原生像素 1:1 拼接。CC BY-NC-SA 4.0 非商业。",
-   "zh_machine": ""
-  },
-  {
-   "key": "fc3989154844a3e8",
-   "desc": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
-   "zh_machine": ""
-  },
-  {
-   "key": "c71c8721228133f8",
-   "desc": "Open-source ManyChat alternative, built for AI. Omnichannel marketing across WhatsApp, TikTok, Facebook, Instagram, Telegram, Zalo, Email, API, and Webchat 🤖",
-   "zh_machine": ""
-  },
-  {
-   "key": "9bf12359757cbd93",
-   "desc": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
-   "zh_machine": ""
-  },
-  {
-   "key": "34b7a9560dafdc99",
-   "desc": "IDE to develop native code iOS apps and utilities on stock iOS it self just via a certificate and a custom micro kernel for those apps.",
-   "zh_machine": ""
-  },
-  {
-   "key": "c65accee895e1444",
-   "desc": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant. Not affiliated with McKinsey & Company.",
-   "zh_machine": ""
-  },
-  {
-   "key": "f0c82c522b24b4b7",
-   "desc": "Use Web Scraper API to extract data from Google Finance, including stock titles, pricing, and price changes in percentages.",
-   "zh_machine": ""
-  },
-  {
-   "key": "c0bdcbe0ee18b912",
-   "desc": "Notebooks for the third edition of Think Stats",
-   "zh_machine": ""
-  },
-  {
-   "key": "1f4e4e3c069a5e75",
-   "desc": "Claude Code skill for improving website AEO (AI Engine Optimization) and GEO (Generative Engine Optimization) scores — 16 foundational checks, 6 intelligence dimensions, framework-specific fixes",
-   "zh_machine": ""
-  },
-  {
-   "key": "4ddbfa0ca348ebc2",
-   "desc": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
-   "zh_machine": ""
-  },
-  {
-   "key": "d726e925fe663313",
-   "desc": "The Powerful Friendly Uptodate AD Blocking Hosts  最新强大而友善的去广告",
-   "zh_machine": ""
-  },
-  {
-   "key": "52ec3d36426d69f0",
-   "desc": "Personal Finance Tracker",
-   "zh_machine": "個人財務追蹤器"
-  },
-  {
-   "key": "2ca6369af74b4d87",
-   "desc": "411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.",
-   "zh_machine": ""
-  },
-  {
-   "key": "ca5aff9aa4d6c394",
-   "desc": "🪐 🔧 Model Context Protocol (MCP) Server for Jupyter.",
-   "zh_machine": ""
-  },
-  {
-   "key": "d685fb58295e7032",
-   "desc": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
-   "zh_machine": ""
-  },
-  {
-   "key": "9c52629c3d924084",
-   "desc": "ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. |",
-   "zh_machine": ""
-  },
-  {
-   "key": "056c00030bf70947",
-   "desc": "Bayesian marketing toolbox in PyMC. Media Mix (MMM), customer lifetime value (CLV), buy-till-you-die (BTYD) models and more.",
-   "zh_machine": ""
-  },
-  {
-   "key": "20ccc6ae5982a9de",
-   "desc": "TYPO3 e-commerce distribution for high performance web shops",
-   "zh_machine": ""
-  },
-  {
-   "key": "e21f9e08ebce8c60",
-   "desc": "Books / PDFS / EPUBS for different fields of programming  . READ GROW AND ENJOY 😊😊😊😊",
-   "zh_machine": ""
-  },
-  {
-   "key": "e0ecdf8e9030146d",
-   "desc": "Virto's Commerce Innovation Platform. Source-available, modular .NET commerce backend built on Virto Atomic Architecture™.",
-   "zh_machine": ""
-  },
-  {
-   "key": "2627cc60613e7e46",
-   "desc": "Create/Sell courses and digital downloads and publish blogs on your own branded website. An open source alternative to Teachable, Thinkific, Podia and the likes.",
-   "zh_machine": ""
-  },
-  {
-   "key": "a2e78e8f6f6a6001",
-   "desc": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
-   "zh_machine": ""
-  },
-  {
-   "key": "578eeebce76f0a00",
-   "desc": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
-   "zh_machine": ""
-  },
-  {
-   "key": "5b3d97ad160c6dd0",
-   "desc": "让 AI 用你的数据生成科研图表：108 个配方，鲜艳与稳重两种风格，多套配色，交付图片与源码。仅限个人非商业使用。",
-   "zh_machine": ""
-  },
-  {
-   "key": "6efbeedd54789fbd",
-   "desc": "Headless e-commerce administration built with Laravel to create and manage online store.",
-   "zh_machine": ""
-  },
-  {
-   "key": "224a17e5d5fc951f",
-   "desc": "A terminal-based AWS cost and resource dashboard built with Python and the Rich library. It provides an overview of AWS spend by account, service-level breakdowns, budget tracking, and EC2 instance summaries.",
-   "zh_machine": ""
-  },
-  {
-   "key": "d8c1d684b53aa474",
-   "desc": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
-   "zh_machine": ""
-  },
-  {
-   "key": "16e2a4e089a47e2d",
-   "desc": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical indicators and trading insights. You'll need this essential data in the investment tools that you're building for algorithmic trading, technica",
-   "zh_machine": ""
-  },
-  {
-   "key": "c81b7811882d4f77",
-   "desc": "RxJava Essentials 中文翻译版 仅供交流学习使用，严禁商业用途",
-   "zh_machine": ""
-  },
-  {
-   "key": "2d01138efd3daf10",
-   "desc": "Full-color SVG icons of homelab-related software, products, and brands",
-   "zh_machine": ""
-  },
-  {
-   "key": "0f0eea6e671e6f24",
-   "desc": "Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools.",
-   "zh_machine": ""
-  },
-  {
-   "key": "0e32d9be81cc0e87",
-   "desc": "A repository of servers and clients from the Model Context Protocol tutorials",
-   "zh_machine": ""
-  },
-  {
-   "key": "d2120fb865f99e0f",
-   "desc": "The largest open-source B2B cold outreach and email warmup service.",
-   "zh_machine": ""
-  },
-  {
-   "key": "4d20c4b8fd9e754a",
-   "desc": "The Stockfish chess engine for web browsers",
-   "zh_machine": ""
-  },
-  {
-   "key": "6ecc7c4a8f2d095e",
-   "desc": "KwaiMind, an image editing model for general-purpose and e-commerce editing.",
-   "zh_machine": ""
-  },
-  {
-   "key": "fe2919e24132eccb",
-   "desc": "Provides advanced unified lighting across many different brands RGB peripherals",
-   "zh_machine": ""
-  },
-  {
-   "key": "a90d14f175d12ef0",
-   "desc": "Human-led MAS toolkit: 16 roles, 6 group templates, four platform bundles, evidence-based review and handoff. 一人成队：一个人统筹多智能体协作。",
-   "zh_machine": ""
-  },
-  {
-   "key": "dc1df8c5634062e3",
-   "desc": "ABP/ublock 广告过滤规则（每周一早上 8 点更新）",
-   "zh_machine": ""
-  },
-  {
-   "key": "7669c773e8006a6f",
-   "desc": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-   "zh_machine": ""
-  },
-  {
-   "key": "e871428cb6cabff7",
-   "desc": "Give your agent a target, a bar and time, then let it cook. An agent skill for visual builds that have to match reference images or videos.",
-   "zh_machine": ""
-  },
-  {
-   "key": "ca0d139edac77bf4",
-   "desc": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
-   "zh_machine": ""
-  },
-  {
-   "key": "059200b267fc9fd2",
-   "desc": "mpv-Yaozhi 自制整合包 -重构mpv播放内核 - 自制 UI 优化、可视化配置脚本、弹幕、中文 stats",
-   "zh_machine": ""
-  },
-  {
-   "key": "d5ca45524401f7f2",
-   "desc": "免費開源的投資反詐、交易統計與自動化交易程式工具：預設 PaperBroker，提供 14 種券商／交易所選項；交易紀錄分析在本機執行。",
-   "zh_machine": ""
-  },
-  {
-   "key": "9dd472501f30236b",
-   "desc": "基于C#/.NET10+vue3的 masuit.org个人博客站项目源码，https://masuit.org ，供参考、学习、引用、非商业性质的部署。",
-   "zh_machine": ""
-  },
-  {
-   "key": "e1bcdfa3fbc8deb5",
-   "desc": "Stack-agnostic Claude Skills covering the full website lifecycle: brand, design, content, SEO, dev, ops, growth, and research. Build, ship, audit, optimize.",
-   "zh_machine": ""
-  },
-  {
-   "key": "daf278ae7763034a",
-   "desc": "NGA 去广告Xposed模块 支持 Lspatch",
-   "zh_machine": ""
-  },
-  {
-   "key": "f8a612f0021b0af3",
-   "desc": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
-   "zh_machine": ""
-  },
-  {
-   "key": "c646e5d2ddda700a",
-   "desc": "Okou connects to the tools your team already uses and does the work — across marketing, sales, engineering, and operations, under your control.",
-   "zh_machine": ""
-  },
-  {
-   "key": "8cd03742a452e674",
-   "desc": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
-   "zh_machine": ""
-  },
-  {
-   "key": "986c1d0aa432c887",
-   "desc": "21 个题材的 AI 漫剧全流程 Skill：一句点子生成企划案、资产图提示词、分集剧本、分镜与视频提示词。可用于 Claude Code、WorkBuddy、DeepSeek",
-   "zh_machine": ""
-  },
-  {
-   "key": "41b16e380a182c7b",
-   "desc": "HGhub HPP 1.0 单文件插件与订阅源",
-   "zh_machine": ""
-  },
-  {
-   "key": "18d11bf231929122",
-   "desc": "一款轻量、简约、省电的微信读书 koreader 插件，在 koreader 里阅读微信读书里的书籍、公众号文章，支持阅读进度同步，阅读时长上报和统计，本地书籍支持获取微信读书划线和想法内容，支持Kindle、Kobo等所有能安装 koreader 的设备。",
-   "zh_machine": ""
-  },
-  {
-   "key": "264c7cb00d676d26",
-   "desc": "The marketing and docs site for all TanStack projects",
-   "zh_machine": ""
-  },
-  {
-   "key": "bed386dd247de056",
-   "desc": "Custom brand icons for Home Assistant",
-   "zh_machine": ""
-  },
-  {
-   "key": "e62a4721fb0ff6e7",
-   "desc": "AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜",
-   "zh_machine": ""
-  },
-  {
-   "key": "94f1eafa75074b13",
-   "desc": "List of all tools startups should use.",
-   "zh_machine": ""
-  },
-  {
-   "key": "042264ec682e315f",
-   "desc": "Collect and display information and stats from a running PostgreSQL server",
-   "zh_machine": ""
-  },
-  {
-   "key": "cda40c00c0622c32",
-   "desc": "Social Media OSINT collection containing - tools, techniques & tradecraft.",
-   "zh_machine": ""
-  },
-  {
-   "key": "64f98e6d64f150ba",
-   "desc": "Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking.",
-   "zh_machine": ""
-  },
-  {
-   "key": "2ea2d74c6a4f5a9d",
-   "desc": "Aimeos e-commerce Vue.js+Bootstrap based admin interface",
-   "zh_machine": ""
-  },
-  {
-   "key": "0577afcbaa418eaf",
-   "desc": "电商智能客服系统，支持AI客服回复，关键词转人工",
-   "zh_machine": ""
-  },
-  {
-   "key": "b0dc58c019a5abec",
-   "desc": "Aimeos e-commerce HTML client components",
-   "zh_machine": ""
-  },
-  {
-   "key": "d36408222e873a76",
-   "desc": "一款开源、无广告、极简的课程表 APP，支持教务导入",
-   "zh_machine": ""
-  },
-  {
-   "key": "040813ebc2dcaae0",
-   "desc": "Open-source icon library: 900+ icons in five styles (outline, duotone, fill, pixelated, glass), a browser editor, 1,100+ brand logos, and npm packages",
-   "zh_machine": ""
-  },
-  {
-   "key": "6774165de0a8f438",
-   "desc": "Search MCP that passes bot checks. No browser, no API keys.",
-   "zh_machine": ""
-  },
-  {
-   "key": "86eda446da313b1b",
-   "desc": "“红色警戒2”“尤里的复仇”网页仿版源代码 Red Alert2 & Yuri‘s Remaster Source Code. 基本实现了功能复刻，而且可以平替一些商业化项目",
-   "zh_machine": ""
-  },
-  {
-   "key": "f6a70c11cca31021",
-   "desc": "Laravel adapter for Aimeos web shops and e-commerce solutions",
-   "zh_machine": ""
-  },
-  {
-   "key": "bb814bd0a3cf0aab",
-   "desc": "Aimeos e-commerce job controllers",
-   "zh_machine": ""
-  },
-  {
-   "key": "52e5e162706e7973",
-   "desc": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
-   "zh_machine": ""
-  },
-  {
-   "key": "0bc435116e040db7",
-   "desc": "i短剧：免费开源的 iOS 多源短剧/视频/漫画/Telegram 聚合播放器（SwiftUI + QuickJS 插件沙箱）。GPL-3.0，禁止付费分发。",
-   "zh_machine": ""
-  },
-  {
-   "key": "e2962665bbd44e34",
-   "desc": "仿IOS圆角对话框、进度条、列表框、输入框，ad广告框，支持横竖屏切换",
-   "zh_machine": ""
-  },
-  {
-   "key": "da8eba0670edcf4f",
-   "desc": "TYPO3 adapter for Aimeos web shops and e-commerce solutions",
-   "zh_machine": ""
-  },
-  {
-   "key": "6a0242be0a8320bd",
-   "desc": ":tractor: Collect of CAN IDs and its payloads for various car brands/models in one place. Might be useful  for Cyber Security Researchers, Reverse Engineers, and Automotive Electronics Enthusiasts.",
-   "zh_machine": ""
-  },
-  {
-   "key": "99b9811a3752559f",
-   "desc": "AI吟美-人工智能主播-Vtuber-桌宠-智能体",
-   "zh_machine": ""
-  },
-  {
-   "key": "9586bb9013ec016e",
-   "desc": "Self-hosted alternative to Claude and ChatGPT Personal Finance. An AI agent that manages your budget and investments, and can place trades.",
-   "zh_machine": ""
-  },
-  {
-   "key": "70d290d9bce9faee",
-   "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-   "zh_machine": ""
-  },
-  {
-   "key": "3a4425fac16f2cf3",
-   "desc": "Fire your SEO·GEO agency 🔥 A Claude Code skill that audits and optimizes SEO·AEO·GEO·LLMO·NEO(Naver) by itself — 월 50~350만 원짜리 'AI 검색 최적화' 대행, AI 에이전트가 대체합니다",
-   "zh_machine": ""
-  },
-  {
-   "key": "805bcf85e1fcd2a4",
-   "desc": "Open-source, self-hosted AI agent platform for your company's AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0,",
-   "zh_machine": ""
-  },
-  {
-   "key": "b9df345ad76420d3",
-   "desc": "JASP aims to be a complete statistical package for both Bayesian and Frequentist statistical methods, that is easy to use and familiar to users of SPSS",
-   "zh_machine": ""
-  },
-  {
-   "key": "3ad08f362205cbb9",
-   "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-   "zh_machine": ""
-  },
-  {
-   "key": "e3344e30ef4b90d6",
-   "desc": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
-   "zh_machine": ""
-  },
-  {
-   "key": "bbbf1138fa2d54db",
-   "desc": "Google Antigravity 桌面端增强插件：Codex 昼夜主题、自定义本机字体、5h/7d 模型额度、用量与分析（本机/SSH）、侧栏活动视图、中文界面与右键菜单汉化、实时会话状态与统计（支持分屏/SSH）、嵌入式设置页与一键热更新、可选 Tab 输入预测。不修改安装包，支持按需安装。",
-   "zh_machine": ""
-  },
-  {
-   "key": "eaa4deed8b728648",
-   "desc": "把你的万人机场改造成住宅 IP — Claude / AI 静态住宅链式代理一键生成器 (Clash / Mihomo / Shadowrocket / Surge / Sing-box)",
-   "zh_machine": ""
+   "zh_machine": "模型上下文協定 (MCP) 伺服器，可實現與 MySQL 資料庫的安全交互"
   }
  ]
 }

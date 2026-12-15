@@ -27,7 +27,9 @@ window.RADAR_DATA = {
    "商業",
    "分析",
    "統計",
-   "電商"
+   "電商",
+   "內容製作",
+   "生活應用"
   ],
   "keywords_hit": [
    "Skill",
@@ -51,9 +53,19 @@ window.RADAR_DATA = {
    "商業",
    "分析",
    "統計",
-   "電商"
+   "電商",
+   "內容製作",
+   "生活應用"
   ],
   "categories": [
+   {
+    "id": "create",
+    "label": "🎬 內容製作"
+   },
+   {
+    "id": "life",
+    "label": "🏡 生活應用"
+   },
    {
     "id": "list",
     "label": "📚 清單／學習資源"
@@ -92,14 +104,14 @@ window.RADAR_DATA = {
    }
   ],
   "counts": {
-   "fast": 59,
-   "established": 947,
-   "legends": 363
+   "fast": 71,
+   "established": 1077,
+   "legends": 356
   },
   "totals": {
-   "fast": 59,
-   "established": 947,
-   "legends": 363
+   "fast": 71,
+   "established": 1077,
+   "legends": 356
   },
   "rules": {
    "min_weekly_gain": 100,
@@ -108,11 +120,41 @@ window.RADAR_DATA = {
    "maintained_days_fast": 30,
    "maintained_days_established": 90
   },
-  "search_ok": 177,
+  "search_ok": 237,
   "search_fail": 0,
   "warnings": [],
   "schedule": "每週一 13:30（台北時間）由 Codex 開始更新",
-  "snapshot_policy": "exact_7_days"
+  "snapshot_policy": "exact_7_days",
+  "generic_usage": [
+   "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
+   "點開 GitHub 網頁直接閱讀，免安裝",
+   "到專案頁 Releases 區下載安裝檔使用",
+   "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
+   "開啟 GitHub 專案頁，照 README 說明操作"
+  ],
+  "inactive_names": [
+   "trimstray/the-book-of-secret-knowledge",
+   "DopplerHQ/awesome-interview-questions",
+   "fighting41love/funNLP",
+   "prakhar1989/awesome-courses",
+   "tiimgreen/github-cheat-sheet",
+   "xingshaocheng/architect-awesome",
+   "DovAmir/awesome-design-patterns",
+   "apachecn/ailearning",
+   "goabstract/Awesome-Design-Tools",
+   "alibaba/p3c",
+   "CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers",
+   "EnterpriseQualityCoding/FizzBuzzEnterpriseEdition",
+   "vuejs/vuepress",
+   "openai/chatgpt-retrieval-plugin",
+   "xiaolincoder/CS-Base",
+   "aFarkas/lazysizes",
+   "h2y/Shadowrocket-ADBlock-Rules",
+   "dropbox/zxcvbn",
+   "gztchan/awesome-design"
+  ],
+  "supplement_at": "2026-12-15T17:04:14+08:00"
  },
  "repos": [
   {
@@ -198,18 +240,26 @@ window.RADAR_DATA = {
    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
    "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
    "lang": "TypeScript",
-   "stars": 9143,
+   "stars": 9152,
+   "pushed_at": "2026-12-15T05:42:40Z",
+   "created_at": "2026-03-24T21:52:47Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "agent",
+    "ai-chat",
+    "ai-studio",
+    "all-in-one",
+    "coding-agent",
+    "desktop-app"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "gain": 3737,
    "gain_days": 7,
    "gain_source": "trending",
-   "pushed_at": "2026-12-15T05:40:19Z",
-   "created_at": null,
-   "keywords": [
-    "AI"
-   ],
-   "category": "agent",
-   "usage": "到專案頁 Releases 區下載安裝檔使用",
-   "topics": [],
    "section": "fast",
    "desc_zh": "在 Windows 或 Linux 桌面上用同一套本機工具聊天、生成圖片和影片，也能交給程式助理處理寫程式的工作。"
   },
@@ -961,6 +1011,202 @@ window.RADAR_DATA = {
    "desc_zh": "在採用 Apple 晶片的 Mac 上以應用程式方式開啟 Arch Linux ARM，可切換成全螢幕操作 Linux 桌面。"
   },
   {
+   "full_name": "skypeshadow/openshot-video-editor",
+   "url": "https://github.com/skypeshadow/openshot-video-editor",
+   "desc": "OpenShot Video Editor arranges multitrack clips and keyframes scale and position.",
+   "lang": "HTML",
+   "stars": 160,
+   "pushed_at": "2026-12-10T19:05:15Z",
+   "created_at": "2026-12-10T19:04:42Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "audio-effects",
+    "aws-rekognition",
+    "developer-tools",
+    "guide-openshot",
+    "install-openshot",
+    "kdenlive"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": 160,
+   "gain_days": 4,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "OpenShot 影片編輯器可安排多軌剪輯以及關鍵影格的比例和位置。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "antolibin55/splayer-media-player-controller",
+   "url": "https://github.com/antolibin55/splayer-media-player-controller",
+   "desc": "SPlayer decodes video with hardware acceleration—match subtitles and inspect frames precisely",
+   "lang": "HTML",
+   "stars": 160,
+   "pushed_at": "2026-12-10T19:23:01Z",
+   "created_at": "2026-12-10T19:22:36Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "android-video-player",
+    "automation",
+    "brdf",
+    "developer-tools",
+    "guide-splayer",
+    "install-splayer"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": 160,
+   "gain_days": 4,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "SPlayer 透過硬體加速解碼影片 — 匹配字幕並精確檢查幀",
+   "machine_zh": true
+  },
+  {
+   "full_name": "git-prenesh-rgb/vlc-media-player-deployment",
+   "url": "https://github.com/git-prenesh-rgb/vlc-media-player-deployment",
+   "desc": "Play MP4, MKV, AVI files while adjusting subtitles and filters VLC",
+   "lang": "HTML",
+   "stars": 159,
+   "pushed_at": "2026-12-11T09:18:09Z",
+   "created_at": "2026-12-11T09:17:42Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "automation",
+    "developer-tools",
+    "guide-vlc-media-player",
+    "install-vlc-media-player",
+    "local-media-playback-windows",
+    "open-source"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": 159,
+   "gain_days": 3,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "播放 MP4、MKV、AVI 文件，同時調整字幕和濾鏡 VLC",
+   "machine_zh": true
+  },
+  {
+   "full_name": "cybermsouth-oss/nova-tv-config",
+   "url": "https://github.com/cybermsouth-oss/nova-tv-config",
+   "desc": "Dial in video quality, subtitles, and playback preferences before streaming with Nova TV Config.",
+   "lang": "HTML",
+   "stars": 158,
+   "pushed_at": "2026-12-10T19:02:49Z",
+   "created_at": "2026-12-10T19:02:19Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "developer-tools",
+    "dvr",
+    "electron",
+    "gamestream",
+    "guide-nova-tv",
+    "install-nova-tv"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": 158,
+   "gain_days": 4,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "在使用 Nova TV Config 進行串流傳輸之前，請調整視訊品質、字幕和播放首選項。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "babiloniaperezmanuelarturo-jpg/subtitle-edit",
+   "url": "https://github.com/babiloniaperezmanuelarturo-jpg/subtitle-edit",
+   "desc": "Drag subtitle lines against audio peaks and convert caption formats in Subtitle Edit.",
+   "lang": "HTML",
+   "stars": 158,
+   "pushed_at": "2026-12-10T19:25:39Z",
+   "created_at": "2026-12-10T19:25:04Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "automation",
+    "developer-tools",
+    "guide-subtitle-edit",
+    "install-subtitle-edit",
+    "open-source",
+    "python"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": 158,
+   "gain_days": 4,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "將字幕行拖曳到音訊峰值並在字幕編輯中轉換字幕格式。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "KentNicolas/videoder-video-editor",
+   "url": "https://github.com/KentNicolas/videoder-video-editor",
+   "desc": "Queue video links, select format and resolution, then save media for offline playback.",
+   "lang": "HTML",
+   "stars": 157,
+   "pushed_at": "2026-12-10T19:32:46Z",
+   "created_at": "2026-12-10T19:31:48Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "automation",
+    "desktop",
+    "developer-tools",
+    "guide-videoder",
+    "install-videoder",
+    "media-downloader"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": 157,
+   "gain_days": 4,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "對影片連結進行排隊，選擇格式和分辨率，然後儲存媒體以供離線播放。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "Killer150-ctrl/movavi-video-editor-plus",
+   "url": "https://github.com/Killer150-ctrl/movavi-video-editor-plus",
+   "desc": "Arrange clips and drag transitions on Movavi's multitrack timeline to control pacing.",
+   "lang": "HTML",
+   "stars": 157,
+   "pushed_at": "2026-12-10T18:59:24Z",
+   "created_at": "2026-12-10T18:58:52Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "developer-tools",
+    "guide-movavi-video-editor-plus",
+    "install-movavi-video-editor-plus",
+    "media-production",
+    "movavi-slideshow-maker",
+    "movavi-suite-audio-editing"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": 157,
+   "gain_days": 4,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "在 Movavi 的多軌時間軸上排列剪輯並拖曳過渡以控制節奏。",
+   "machine_zh": true
+  },
+  {
    "full_name": "Guntitad016/tradingview-config",
    "url": "https://github.com/Guntitad016/tradingview-config",
    "desc": "TradingView Config saves chart layouts and configures indicators and alerts market analysis.",
@@ -1531,6 +1777,90 @@ window.RADAR_DATA = {
    "desc_zh": "作者聲稱可在 FC27 調整球隊能力值和預算，並以浮動視窗改變比賽控制設定。來源與授權仍待核對。"
   },
   {
+   "full_name": "ananthanarayanan123/movavi-video-editor-license",
+   "url": "https://github.com/ananthanarayanan123/movavi-video-editor-license",
+   "desc": "Trim clips, generate multilingual captions, and remove background noise on a video timeline.",
+   "lang": "HTML",
+   "stars": 109,
+   "pushed_at": "2026-12-14T17:04:42Z",
+   "created_at": "2026-12-09T14:03:06Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "movavi-video-editor-alternative-access",
+    "movavi-video-editor-crack-2026",
+    "movavi-video-editor-creative-tools",
+    "movavi-video-editor-creative-workflow",
+    "movavi-video-editor-desktop",
+    "movavi-video-editor-editing"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": 109,
+   "gain_days": 5,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "修剪剪輯、產生多語言字幕並消除影片時間軸上的背景噪音。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "Shams519/losslesscut-lenoron-video-trim",
+   "url": "https://github.com/Shams519/losslesscut-lenoron-video-trim",
+   "desc": "Set video segment boundaries and export cuts without re-encoding.",
+   "lang": "HTML",
+   "stars": 109,
+   "pushed_at": "2026-12-14T16:51:45Z",
+   "created_at": "2026-12-09T14:48:45Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "captions",
+    "content-creation",
+    "editor",
+    "effects",
+    "encoding",
+    "ffmpeg"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": 109,
+   "gain_days": 5,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "設定影片片段邊界並匯出剪輯，無需重新編碼。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "htmlipe02/davinci-resolve-detarin-color-studio",
+   "url": "https://github.com/htmlipe02/davinci-resolve-detarin-color-studio",
+   "desc": "Isolate skin, sky and shadows with PowerWindows and render a finished color grade.",
+   "lang": "HTML",
+   "stars": 109,
+   "pushed_at": "2026-12-14T15:13:17Z",
+   "created_at": "2026-12-09T14:05:21Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "audio-post-production",
+    "captions",
+    "color-grading",
+    "content-creation",
+    "effects",
+    "encoding"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": 109,
+   "gain_days": 5,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "使用 PowerWindows 隔離皮膚、天空和陰影並渲染最終的顏色等級。",
+   "machine_zh": true
+  },
+  {
    "full_name": "Bramhos2030/canva-ai-windows",
    "url": "https://github.com/Bramhos2030/canva-ai-windows",
    "desc": "Canva AI Windows edits templates and generates brand copy in one desktop workspace.",
@@ -1558,6 +1888,62 @@ window.RADAR_DATA = {
    ],
    "section": "fast",
    "desc_zh": "此頁介紹在 Windows 桌面編輯 Canva 範本及生成品牌文案的功能，尚未確認與 Canva 官方的關係或授權。"
+  },
+  {
+   "full_name": "Kingssan/capcut-pro-novelen-video-editor",
+   "url": "https://github.com/Kingssan/capcut-pro-novelen-video-editor",
+   "desc": "Auto-caption dialogue and animate clip position in Capcut Pro Novelen Video Editor.",
+   "lang": "HTML",
+   "stars": 108,
+   "pushed_at": "2026-12-14T16:59:08Z",
+   "created_at": "2026-12-09T14:05:48Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "auto-captions",
+    "captions",
+    "content-creation",
+    "effects",
+    "encoding",
+    "filmmaking"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": 108,
+   "gain_days": 5,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "Capcut Pro Novelen 影片編輯器中的自動字幕對話和動畫剪輯位置。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "aliemad-dev/filmora-license-short-video-studio",
+   "url": "https://github.com/aliemad-dev/filmora-license-short-video-studio",
+   "desc": "Pin titles to moving subjects in Filmora, then refine subtitles on a separate track.",
+   "lang": "HTML",
+   "stars": 108,
+   "pushed_at": "2026-12-14T17:11:08Z",
+   "created_at": "2026-12-09T14:51:51Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "auto-captions",
+    "filmora-alternative-access",
+    "filmora-creative-tools",
+    "filmora-creative-workflow",
+    "filmora-desktop",
+    "filmora-editing"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": 108,
+   "gain_days": 5,
+   "gain_source": "new",
+   "section": "fast",
+   "desc_zh": "在 Filmora 中將字幕固定在移動主題上，然後在單獨的軌道上最佳化字幕。",
+   "machine_zh": true
   },
   {
    "full_name": "KrakenMonitor/Ai-illustrator-2026",
@@ -1615,7 +2001,8 @@ window.RADAR_DATA = {
     "coding-agents"
    ],
    "section": "fast",
-   "desc_zh": null
+   "desc_zh": "Well Architected 是關鍵任務軟體的完整架構框架：原理、參考、決策記錄、SLI 和錯誤預算、確定性檢查、工具、護欄和 CLI，涵蓋區域故障、資料損壞、過載的設計、驗證和操作",
+   "machine_zh": true
   },
   {
    "full_name": "Hazrat-Ali9/API-Database-Engineering",
@@ -1732,7 +2119,8 @@ window.RADAR_DATA = {
     "downloader"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "最初的 OmniGet。 YouTube、音樂和您購買的課程的免費下載器（Hotmart、Udemy、Kiwify）以及本地 MCP 伺服器，以便 Claude Code、Codex 和 Cursor 可以使用您的登入帳戶、內建瀏覽器和檔案。開源，適用於 Windows、macOS 和 Linux。",
+   "machine_zh": true
   },
   {
    "full_name": "HKUSTDial/Supervisor-Skills",
@@ -1796,18 +2184,14 @@ window.RADAR_DATA = {
    "desc": "macOS video editor built for AI",
    "lang": "Swift",
    "stars": 14855,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2026-12-12T04:43:58Z",
+   "pushed_at": "2026-12-15T08:32:14Z",
    "created_at": "2026-04-07T04:15:51Z",
    "keywords": [
     "AI",
     "Claude",
-    "MCP"
+    "MCP",
+    "內容製作"
    ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [
     "ai-video",
     "claude",
@@ -1816,6 +2200,11 @@ window.RADAR_DATA = {
     "seedance2",
     "swift"
    ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
    "desc_zh": "面向 AI 使用情境的 macOS 影片編輯器。原始描述沒有列出剪輯功能、模型需求或支援格式，適合先閱讀專案展示與文件，確認是否符合自己的影片工作流程。"
   },
@@ -2416,6 +2805,34 @@ window.RADAR_DATA = {
    "desc_zh": "可自行部署的 AI 交易研究系統，整合研究、Python 策略、因子發掘、回測、模擬及實盤執行、風險控制與監測。適合研究交易工作流程，不構成投資建議。"
   },
   {
+   "full_name": "HabitRPG/habitica",
+   "url": "https://github.com/HabitRPG/habitica",
+   "desc": "A habit tracker app which treats your goals like a Role Playing Game.",
+   "lang": "JavaScript",
+   "stars": 14372,
+   "pushed_at": "2026-12-14T16:08:16Z",
+   "created_at": "2012-06-06T22:49:48Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "css",
+    "express",
+    "habitica",
+    "hacktoberfest",
+    "html",
+    "javascript"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "一個習慣追蹤應用程序，它像角色扮演遊戲一樣對待您的目標。",
+   "machine_zh": true
+  },
+  {
    "full_name": "handsomestWei/patent-disclosure-skill",
    "url": "https://github.com/handsomestWei/patent-disclosure-skill",
    "desc": "中国专利.skill：专利点挖掘与交底书（发明/实用/外观）编写，通俗解读专利，嗅探政策动向，辅助审查答复。",
@@ -2551,6 +2968,31 @@ window.RADAR_DATA = {
    "desc_zh": "透過靜態分析檢查 PHP 程式碼的工具，目標是在不執行程式的情況下發現潛在錯誤。適合納入開發檢查流程，實際規則與整合方式需查看文件。"
   },
   {
+   "full_name": "mealie-recipes/mealie",
+   "url": "https://github.com/mealie-recipes/mealie",
+   "desc": "Mealie is a self hosted recipe manager and meal planner with a RestAPI backend and a reactive frontend application built in Vue for a pleasant user experience for the whole family. Easily add recipes into your database by providing the url and mealie will automatically import the relevant data or ad",
+   "lang": "Python",
+   "stars": 14168,
+   "pushed_at": "2026-12-15T07:54:04Z",
+   "created_at": "2020-12-07T01:04:17Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "meal-plans",
+    "recipe-manager",
+    "self-hosted"
+   ],
+   "category": "life",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Mealie 是一款自架式食譜管理器和膳食計劃器，具有 RestAPI 後端和 Vue 內建的反應式前端應用程序，可為全家人提供愉快的用戶體驗。透過提供網址輕鬆將食譜新增至您的資料庫中，mealie 將自動匯入相關資料或廣告",
+   "machine_zh": true
+  },
+  {
    "full_name": "qazbnm456/awesome-web-security",
    "url": "https://github.com/qazbnm456/awesome-web-security",
    "desc": "🐶 A curated list of Web Security materials and resources.",
@@ -2629,17 +3071,13 @@ window.RADAR_DATA = {
    "url": "https://github.com/YaoFANGUK/video-subtitle-remover",
    "desc": "基于AI的图片/视频硬字幕去除、文本水印去除，无损分辨率生成去字幕、去水印后的图片/视频文件。无需申请第三方API，本地实现。AI-based tool for removing hard-coded subtitles and text-like watermarks from videos or Pictures.",
    "lang": "Python",
-   "stars": 14145,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
+   "stars": 14146,
    "pushed_at": "2026-12-04T02:40:00Z",
    "created_at": "2023-10-25T02:50:01Z",
    "keywords": [
-    "AI"
+    "AI",
+    "內容製作"
    ],
-   "category": "other",
-   "usage": "適合請熟悉 Python 的人協助安裝：README 要求 Python 3.12 以上並建議虛擬環境，再依電腦選擇 CPU、NVIDIA CUDA、DirectML 或 Apple Silicon 執行方式。先確認環境需求與模型設定，再用自己的素材測試效果。",
    "topics": [
     "ai",
     "deepleanring",
@@ -2647,6 +3085,11 @@ window.RADAR_DATA = {
     "subtile",
     "vsr"
    ],
+   "category": "create",
+   "usage": "適合請熟悉 Python 的人協助安裝：README 要求 Python 3.12 以上並建議虛擬環境，再依電腦選擇 CPU、NVIDIA CUDA、DirectML 或 Apple Silicon 執行方式。先確認環境需求與模型設定，再用自己的素材測試效果。",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
    "desc_zh": "利用 AI 在本機處理圖片或影片中的硬字幕與文字浮水印。作者表示不需第三方 API，並以保留解析度為目標；實際畫面品質與適用素材需自行測試。"
   },
@@ -2885,7 +3328,7 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "提供 AI 程式助理開發網頁、手機應用與圖形效果的操作指引，適合想讓助理依固定步驟開發的人。"
   },
   {
    "full_name": "rabbitmq/rabbitmq-server",
@@ -3238,6 +3681,35 @@ window.RADAR_DATA = {
    "desc_zh": "為 Claude Code 命令列介面提供可自訂狀態列，包含佈景主題與 Powerline 風格。適合想調整終端機資訊呈現的人，設定方式可參考專案文件。"
   },
   {
+   "full_name": "kangarooking/cangjie-skill",
+   "url": "https://github.com/kangarooking/cangjie-skill",
+   "desc": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
+   "lang": "Python",
+   "stars": 13776,
+   "pushed_at": "2026-10-02T03:17:52Z",
+   "created_at": "2026-04-16T05:54:32Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-workflows",
+    "ai-skills",
+    "automation",
+    "book-to-skill",
+    "knowledge-distillation",
+    "prompt-engineering"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "把書籍、長影片、播客等內容整理成可供代理執行的技能。適合想將學習材料轉成工作流程的人，產出的技能是否忠於原文與可執行，仍需自行檢查。"
+  },
+  {
    "full_name": "Data-Centric-AI-Community/fg-data-profiling",
    "url": "https://github.com/Data-Centric-AI-Community/fg-data-profiling",
    "desc": "1 Line of code data quality profiling & exploratory data analysis for Pandas and Spark DataFrames.",
@@ -3265,34 +3737,6 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "一款只要一行程式碼，就能對 Pandas 或 Spark 資料表做資料品質檢測與探索性分析（EDA）的工具，適合資料分析前的快速健檢。"
-  },
-  {
-   "full_name": "kangarooking/cangjie-skill",
-   "url": "https://github.com/kangarooking/cangjie-skill",
-   "desc": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
-   "lang": "Python",
-   "stars": 13771,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2026-10-02T03:17:52Z",
-   "created_at": "2026-04-16T05:54:32Z",
-   "keywords": [
-    "Skill",
-    "AI"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "agent-workflows",
-    "ai-skills",
-    "automation",
-    "book-to-skill",
-    "knowledge-distillation",
-    "prompt-engineering"
-   ],
-   "section": "established",
-   "desc_zh": "把書籍、長影片、播客等內容整理成可供代理執行的技能。適合想將學習材料轉成工作流程的人，產出的技能是否忠於原文與可執行，仍需自行檢查。"
   },
   {
    "full_name": "mrexodia/ida-pro-mcp",
@@ -3348,7 +3792,8 @@ window.RADAR_DATA = {
     "opencode"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "基於OpenCode AI智能體的智能體開發環境",
+   "machine_zh": true
   },
   {
    "full_name": "datawhalechina/all-in-rag",
@@ -3619,6 +4064,34 @@ window.RADAR_DATA = {
    "desc_zh": "可自行部署的開源告警系統，處理指標、日誌與資料庫等來源，並內建 AI 代理與 MCP 服務。適合需要集中設定監測通知的工程團隊。"
   },
   {
+   "full_name": "abus-aikorea/voice-pro",
+   "url": "https://github.com/abus-aikorea/voice-pro",
+   "desc": "Gradio WebUI for creators and developers, featuring key TTS (Edge-TTS, kokoro) and zero-shot Voice Cloning (E2 & F5-TTS, CosyVoice), with Whisper audio processing, YouTube download, Demucs vocal isolation, and multilingual translation.",
+   "lang": "Python",
+   "stars": 13552,
+   "pushed_at": "2026-12-10T14:26:22Z",
+   "created_at": "2024-07-29T10:02:31Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "audiobook",
+    "faster-whisper",
+    "gradio",
+    "karaoke",
+    "podcasts",
+    "speech-recognition"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "創作者和開發者的 Gradio WebUI，具有關鍵 TTS（Edge-TTS、kokoro）和零樣本語音克隆（E2 和 F5-TTS、CosyVoice），以及 Whisper 音訊處理、YouTube 下載、Demucs 聲音隔離和多語言翻譯。",
+   "machine_zh": true
+  },
+  {
    "full_name": "helloianneo/ian-xiaohei-illustrations",
    "url": "https://github.com/helloianneo/ian-xiaohei-illustrations",
    "desc": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
@@ -3729,6 +4202,30 @@ window.RADAR_DATA = {
    "desc_zh": "Rybbit：開源、隱私友善的 Google Analytics 替代方案，主打比 GA 直覺 10 倍的操作介面。"
   },
   {
+   "full_name": "HKUDS/ViMax",
+   "url": "https://github.com/HKUDS/ViMax",
+   "desc": "\"ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)\"",
+   "lang": "Python",
+   "stars": 13451,
+   "pushed_at": "2026-12-15T08:11:20Z",
+   "created_at": "2025-03-30T13:36:35Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "agentic-aigc",
+    "video-generation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "“ViMax：代理視頻生成（導演、編劇、製片人和視頻生成器一體化）”",
+   "machine_zh": true
+  },
+  {
    "full_name": "Piebald-AI/claude-code-system-prompts",
    "url": "https://github.com/Piebald-AI/claude-code-system-prompts",
    "desc": "All parts of Claude Code's system prompt, builtin tool descriptions, subagent prompts (Plan/Explore/Task), and utility prompts.  Updated for each Claude Code version.",
@@ -3778,7 +4275,8 @@ window.RADAR_DATA = {
     "e2e-testing"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於瀏覽器自動化、E2E 測試和逃避機器人偵測的 API。包含 CDP 模式：Chromium 的隱密配置，可透過所有機器人偵測測試。",
+   "machine_zh": true
   },
   {
    "full_name": "openreplay/openreplay",
@@ -3994,7 +4492,8 @@ window.RADAR_DATA = {
     "human-in-the-loop"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "多人編碼代理工作區",
+   "machine_zh": true
   },
   {
    "full_name": "max-sixty/worktrunk",
@@ -4106,6 +4605,31 @@ window.RADAR_DATA = {
    "desc_zh": "整理生成式 AI 專案與服務的資源清單。適合尋找工具、觀察技術方向或比較選項的人，實際功能與費用需查看各專案及服務說明。"
   },
   {
+   "full_name": "Tencent-Hunyuan/HunyuanVideo",
+   "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+   "desc": "HunyuanVideo: A Systematic Framework For Large Video Generation Model",
+   "lang": "Python",
+   "stars": 12902,
+   "pushed_at": "2026-10-08T08:57:37Z",
+   "created_at": "2024-11-28T08:38:31Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "diffusion-models",
+    "diffusion-transformer",
+    "video-generation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "混源視訊：大視訊生成模型的系統框架",
+   "machine_zh": true
+  },
+  {
    "full_name": "patch-gg/pixelfx",
    "url": "https://github.com/patch-gg/pixelfx",
    "desc": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
@@ -4193,6 +4717,34 @@ window.RADAR_DATA = {
    "desc_zh": "提供版面規則與範本，讓 AI 代理匯出 PDF、PNG 與可編輯 PowerPoint。適合需要把內容轉成可分享版面的人，實際排版與檔案品質仍需檢查。"
   },
   {
+   "full_name": "rany2/edge-tts",
+   "url": "https://github.com/rany2/edge-tts",
+   "desc": "Python library and CLI for Microsoft Edge's online text-to-speech: neural voices, MP3 output, SRT subtitles. No Edge or API key needed.",
+   "lang": "Python",
+   "stars": 12828,
+   "pushed_at": "2026-12-08T14:40:33Z",
+   "created_at": "2021-05-10T18:55:14Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "asyncio",
+    "cli",
+    "microsoft-edge",
+    "neural-tts",
+    "python",
+    "speech-synthesis"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "用於 Microsoft Edge 線上文字轉語音的 Python 庫和 CLI：神經語音、MP3 輸出、SRT 字幕。無需 Edge 或 API 金鑰。",
+   "machine_zh": true
+  },
+  {
    "full_name": "adongwanai/AgentGuide",
    "url": "https://github.com/adongwanai/AgentGuide",
    "desc": "AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型",
@@ -4276,7 +4828,8 @@ window.RADAR_DATA = {
     "claude-skills"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "全端開發人員的 72 項專業技能。將 Claude Code 轉變為您的專家配對程式設計師。",
+   "machine_zh": true
   },
   {
    "full_name": "madd86/awesome-system-design",
@@ -4479,7 +5032,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "代理技能：將任何流程、想法或問題設計到 ICM 工作區（資料夾結構作為代理架構），或將現有資料夾重組為一個",
+   "machine_zh": true
   },
   {
    "full_name": "simonlin1212/a-stock-data",
@@ -4717,6 +5271,34 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "為 MyBatis 提供通用分頁能力的插件。適合 Java 後端在查詢資料時分批取得結果，具體資料庫支援、設定與查詢行為需參考專案文件。"
+  },
+  {
+   "full_name": "esphome/esphome",
+   "url": "https://github.com/esphome/esphome",
+   "desc": "ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automation systems.",
+   "lang": "C++",
+   "stars": 12291,
+   "pushed_at": "2026-12-15T06:27:43Z",
+   "created_at": "2018-04-06T23:23:25Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "esp32",
+    "esp8266",
+    "hacktoberfest",
+    "home-assistant",
+    "home-automation",
+    "iot"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "ESPHome 是一個透過簡單且強大的設定檔控制 ESP32、ESP8266、BK72xx、RP2040 的系統，並透過家庭自動化系統遠端控制它們。",
+   "machine_zh": true
   },
   {
    "full_name": "Jakeschincariol/replica-skill",
@@ -5378,9 +5960,10 @@ window.RADAR_DATA = {
     "Skill",
     "AI",
     "Codex",
-    "Claude"
+    "Claude",
+    "內容製作"
    ],
-   "category": "eco",
+   "category": "create",
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [
     "agent-skills",
@@ -5814,6 +6397,34 @@ window.RADAR_DATA = {
    "desc_zh": "可同時串接 Telegram、WhatsApp、Lark、微信等多個通訊軟體的 AI 代理，串接 ChatGPT、Claude 等多種 AI 模型，自動回覆訊息、分析社群互動，並找出已讀不回的聯絡人。"
   },
   {
+   "full_name": "CyberTimon/RapidRAW",
+   "url": "https://github.com/CyberTimon/RapidRAW",
+   "desc": "A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.",
+   "lang": "Rust",
+   "stars": 11529,
+   "pushed_at": "2026-12-14T22:46:05Z",
+   "created_at": "2025-06-13T20:16:40Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "color-grading",
+    "editing",
+    "image-processing",
+    "masks",
+    "raw",
+    "react"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "一款美觀、無損、GPU 加速的 RAW 影像編輯器，在建置時充分考慮了效能。",
+   "machine_zh": true
+  },
+  {
    "full_name": "huggingface/skills",
    "url": "https://github.com/huggingface/skills",
    "desc": "Give your agents the power of the Hugging Face ecosystem",
@@ -5879,6 +6490,37 @@ window.RADAR_DATA = {
    "topics": [],
    "section": "established",
    "desc_zh": "提供雙語翻譯顯示的開源瀏覽器擴充套件。適合閱讀外語網頁時對照原文與譯文，支援瀏覽器、翻譯服務及資料處理方式需查看說明。"
+  },
+  {
+   "full_name": "miqdadbadjuber/anti-slop",
+   "url": "https://github.com/miqdadbadjuber/anti-slop",
+   "desc": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
+   "lang": "Python",
+   "stars": 11449,
+   "pushed_at": "2026-12-13T01:38:11Z",
+   "created_at": "2026-08-07T10:29:56Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Claude",
+    "內容製作"
+   ],
+   "topics": [
+    "accessibility",
+    "agent-skills",
+    "ai-agents",
+    "ai-coding-agent",
+    "ai-slop",
+    "anti-slop"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "AI 編碼代理程式過濾通用 AI 產生的 UI 設計、文字和程式碼的規則。",
+   "machine_zh": true
   },
   {
    "full_name": "yutiansut/QUANTAXIS",
@@ -6040,6 +6682,35 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "提供圖論與網路資料視覺化、分析能力的函式庫。適合開發者處理節點與連線等關係資料，具體分析方法與畫面整合方式需參考專案文件。"
+  },
+  {
+   "full_name": "nexmoe/VidBee",
+   "url": "https://github.com/nexmoe/VidBee",
+   "desc": "Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.",
+   "lang": "TypeScript",
+   "stars": 11335,
+   "pushed_at": "2026-12-14T01:58:58Z",
+   "created_at": "2025-10-22T13:43:42Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-summary",
+    "audio-downloader",
+    "audio-transcription",
+    "cross-platform",
+    "downloader",
+    "electron"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "從 1000 多個網站下載視訊和音頻，使用演講者標籤進行本地轉錄，並使用您首選的 AI 提供者對您的媒體進行總結、翻譯或聊天。",
+   "machine_zh": true
   },
   {
    "full_name": "Kristories/awesome-guidelines",
@@ -6693,7 +7364,7 @@ window.RADAR_DATA = {
     "skills"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "把 Android 官方開發建議整理成 AI 助理可用的任務指引，協助開發者依照平台慣例製作應用程式。"
   },
   {
    "full_name": "getlago/lago",
@@ -6822,7 +7493,8 @@ window.RADAR_DATA = {
     "dsh-plugin"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於代理工具的 OpenRouter。在此加入社群：https://discord.gg/6mQYYfFMAn",
+   "machine_zh": true
   },
   {
    "full_name": "OffcierCia/DeFi-Developer-Road-Map",
@@ -7293,19 +7965,15 @@ window.RADAR_DATA = {
    "url": "https://github.com/mutonby/openshorts",
    "desc": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
    "lang": "Python",
-   "stars": 10577,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2026-12-14T11:48:04Z",
+   "stars": 10579,
+   "pushed_at": "2026-12-15T08:31:04Z",
    "created_at": "2025-12-19T12:45:10Z",
    "keywords": [
     "Skill",
     "AI",
-    "MCP"
+    "MCP",
+    "內容製作"
    ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [
     "agent-skills",
     "ai-clip-generator",
@@ -7314,6 +7982,11 @@ window.RADAR_DATA = {
     "auto-reframe",
     "clip-generator"
    ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
    "desc_zh": "把長影片剪成直式短片的開源 AI 工具，包含片段偵測、人臉追蹤、字幕與配音，並提供 Docker、自建服務及代理 API。原文的熱門成效與雲端價格需另行確認。"
   },
@@ -7424,6 +8097,34 @@ window.RADAR_DATA = {
    "desc_zh": "整理 Claude 技能的資源清單。適合尋找可參考或使用的技能內容，安裝前應閱讀各技能說明，確認用途、所需工具與操作權限。"
   },
   {
+   "full_name": "iSoron/uhabits",
+   "url": "https://github.com/iSoron/uhabits",
+   "desc": "Loop Habit Tracker, a mobile app for creating and maintaining long-term positive habits",
+   "lang": "Kotlin",
+   "stars": 10520,
+   "pushed_at": "2026-10-22T03:29:33Z",
+   "created_at": "2014-11-08T11:07:12Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "android",
+    "habit-tracker",
+    "habits",
+    "java",
+    "kotlin",
+    "streak"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Loop Habit Tracker，一款用於創建和維持長期積極習慣的行動應用程式",
+   "machine_zh": true
+  },
+  {
    "full_name": "rothgar/awesome-tmux",
    "url": "https://github.com/rothgar/awesome-tmux",
    "desc": "A list of awesome resources for tmux",
@@ -7531,10 +8232,7 @@ window.RADAR_DATA = {
    "url": "https://github.com/anbeime/skill",
    "desc": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated",
    "lang": "Python",
-   "stars": 10463,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
+   "stars": 10466,
    "pushed_at": "2026-12-15T02:14:55Z",
    "created_at": "2026-02-02T09:12:57Z",
    "keywords": [
@@ -7542,10 +8240,9 @@ window.RADAR_DATA = {
     "AI",
     "Codex",
     "Claude",
-    "Plugin"
+    "Plugin",
+    "內容製作"
    ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [
     "agent-skills",
     "claude-skills",
@@ -7554,6 +8251,11 @@ window.RADAR_DATA = {
     "deepseek-harness",
     "developer-tools"
    ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
    "desc_zh": "整理文件、內容創作、開發、機器學習與自動化等代理技能，並依分類、更新時間與星數展示 GitHub 技能專案。適合尋找技能素材，收錄完整度及品質仍需逐項評估。"
   },
@@ -8176,9 +8878,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-15T03:38:12Z",
    "created_at": "2024-05-27T14:44:18Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "macos-app",
@@ -8188,6 +8891,27 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "顏值高、重隱私、資料留在本機的個人理財追蹤器：投資、淨資產、支出與財務模擬全都有。"
+  },
+  {
+   "full_name": "wide-trace/open-higgsfield",
+   "url": "https://github.com/wide-trace/open-higgsfield",
+   "desc": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
+   "lang": "TypeScript",
+   "stars": 9982,
+   "pushed_at": "2026-09-17T01:53:26Z",
+   "created_at": "2026-08-26T06:09:58Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "一個用於圖像和視頻生成的工作室 - 一個提示欄，每個模型自己的設置，以及一個畫廊中的每個完成的運行。",
+   "machine_zh": true
   },
   {
    "full_name": "modelcontextprotocol/modelcontextprotocol",
@@ -8267,6 +8991,34 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "開源的財富管理軟體：投資組合自己管，技術棧為 Angular＋NestJS＋Prisma＋TypeScript。"
+  },
+  {
+   "full_name": "YaoFANGUK/video-subtitle-extractor",
+   "url": "https://github.com/YaoFANGUK/video-subtitle-extractor",
+   "desc": "视频硬字幕提取，生成srt文件。无需申请第三方API，本地实现文本识别。基于深度学习的视频字幕提取框架，包含字幕区域检测、字幕内容提取。A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files.",
+   "lang": "Python",
+   "stars": 9805,
+   "pushed_at": "2026-12-04T02:40:45Z",
+   "created_at": "2020-10-04T18:01:25Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "deep-learning",
+    "extract",
+    "hardsub",
+    "ocr",
+    "ripper",
+    "srt"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "影片硬字幕擷取，產生srt檔。無需申請第三方API，本地實現文本識別。基於深度學習的視訊字幕擷取框架，包含字幕區域偵測、字幕內容擷取。 A GUI tool for extracting hard-coded subtitle (hardsub) from videos and generating srt files.",
+   "machine_zh": true
   },
   {
    "full_name": "reviewdog/reviewdog",
@@ -9434,7 +10186,8 @@ window.RADAR_DATA = {
     "vibe-coding"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "管理多個 AI 終端代理，例如 Claude Code、Codex、OpenCode 和 Amp。",
+   "machine_zh": true
   },
   {
    "full_name": "ever-co/gauzy",
@@ -9758,6 +10511,34 @@ window.RADAR_DATA = {
    "desc_zh": "基於 Laravel 框架的電商開發套件，可用來打造快速的線上商店、多商家平台或複雜的 B2B 電商系統，屬於工程師使用的開發元件。"
   },
   {
+   "full_name": "jdepoix/youtube-transcript-api",
+   "url": "https://github.com/jdepoix/youtube-transcript-api",
+   "desc": "This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless browser, like other selenium based solutions do!",
+   "lang": "Python",
+   "stars": 8715,
+   "pushed_at": "2026-12-03T12:09:14Z",
+   "created_at": "2018-04-20T13:55:04Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "asr",
+    "captions",
+    "cli",
+    "python",
+    "subtitle",
+    "subtitles"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "這是一個 Python API，可讓您取得給定 YouTube 影片的文字記錄/字幕。它也適用於自動產生的字幕，並且不需要 API 金鑰，也不需要無頭瀏覽器，就像其他基於 Selenium 的解決方案一樣！",
+   "machine_zh": true
+  },
+  {
    "full_name": "rorkai/App-Store-Connect-CLI",
    "url": "https://github.com/rorkai/App-Store-Connect-CLI",
    "desc": "Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more",
@@ -10059,6 +10840,32 @@ window.RADAR_DATA = {
    "desc_zh": "Gonum 是 Go 程式語言的數學運算工具庫，提供矩陣運算、統計、最佳化等功能，主要給工程師做數據運算開發使用。"
   },
   {
+   "full_name": "AntennaPod/AntennaPod",
+   "url": "https://github.com/AntennaPod/AntennaPod",
+   "desc": "A podcast manager for Android",
+   "lang": "Java",
+   "stars": 8461,
+   "pushed_at": "2026-12-14T15:06:28Z",
+   "created_at": "2012-07-31T10:25:08Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "android",
+    "apps",
+    "podcast-manager",
+    "podcasting20"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "適用於 Android 的播客管理器",
+   "machine_zh": true
+  },
+  {
    "full_name": "Neywa-Labs/mlx-audio",
    "url": "https://github.com/Neywa-Labs/mlx-audio",
    "desc": "A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon.",
@@ -10070,9 +10877,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-14T21:51:41Z",
    "created_at": "2024-11-27T21:14:34Z",
    "keywords": [
-    "分析"
+    "分析",
+    "內容製作"
    ],
-   "category": "model",
+   "category": "create",
    "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
    "topics": [
     "apple-silicon",
@@ -10191,7 +10999,8 @@ window.RADAR_DATA = {
     "machine-learning"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "除了 Linux、CUDA 和作業系統之外：裸機 UEFI Ring-0 自進化 AI 作業系統在純 x86-64 NASM 和 SM86 SASS 中的單一 RTX 3090 上運行 Qwen4-35B-A3B（150 tok/s，22 GB VRAM 中的 64Kctx 重載）。",
+   "machine_zh": true
   },
   {
    "full_name": "folke/tokyonight.nvim",
@@ -10425,7 +11234,36 @@ window.RADAR_DATA = {
     "python"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用 Python 編寫的量化投資組合分析",
+   "machine_zh": true
+  },
+  {
+   "full_name": "ikuaitu/vue-fabric-editor",
+   "url": "https://github.com/ikuaitu/vue-fabric-editor",
+   "desc": "快图设计-基于fabric.js和Vue的开源图片编辑器，可自定义字体、素材、设计模板。fabric.js and Vue based image editor, can customize fonts, materials, design templates.",
+   "lang": "Vue",
+   "stars": 8014,
+   "pushed_at": "2026-12-02T04:48:55Z",
+   "created_at": "2022-09-03T16:43:33Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "canvas-editor",
+    "design",
+    "design-editor",
+    "editor",
+    "fabricjs",
+    "image-editor"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "快圖設計-基於fabric.js和Vue的開源圖片編輯器，可自訂字體、素材、設計模板。 fabric.js and Vue based image editor, can customize fonts, materials, design templates.",
+   "machine_zh": true
   },
   {
    "full_name": "ajenti/ajenti",
@@ -10591,7 +11429,8 @@ window.RADAR_DATA = {
     "security"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "OWASP 依賴性檢查是一種軟體組合分析實用程序，可檢測應用程式依賴性中公開揭露的漏洞。",
+   "machine_zh": true
   },
   {
    "full_name": "wbh604/UZI-Skill",
@@ -10667,7 +11506,8 @@ window.RADAR_DATA = {
     "harness"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Local-first chat history analyzer with AI. | 本地優先的 AI 聊天記錄分析工具",
+   "machine_zh": true
   },
   {
    "full_name": "Tencent/Shadow",
@@ -10689,7 +11529,8 @@ window.RADAR_DATA = {
     "android"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "零反射全動態Android外掛框架",
+   "machine_zh": true
   },
   {
    "full_name": "microsoft/TinyTroupe",
@@ -10734,6 +11575,34 @@ window.RADAR_DATA = {
    "desc_zh": "專為部落格內容打造的 Claude Code 工作區：研究、撰寫、分析、優化一條龍，產出長篇且 SEO 友善、能服務目標受眾的文章。"
   },
   {
+   "full_name": "Forget-C/Jellyfish",
+   "url": "https://github.com/Forget-C/Jellyfish",
+   "desc": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation.",
+   "lang": "Python",
+   "stars": 7680,
+   "pushed_at": "2026-12-15T04:28:04Z",
+   "created_at": "2026-03-06T09:20:08Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai",
+    "ai-short-drama",
+    "short-drama",
+    "storyboarding",
+    "video-generation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "開源 AI短劇生成與短劇製作工作台，支援劇本拆解、短劇分鏡、角色一致性管理和影片生成。 Open-source AI short drama studio for storyboarding and video generation.",
+   "machine_zh": true
+  },
+  {
    "full_name": "EL4CTEO/fast-anything",
    "url": "https://github.com/EL4CTEO/fast-anything",
    "desc": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
@@ -10763,7 +11632,8 @@ window.RADAR_DATA = {
     "developer-tools"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "修復那 5% 的緩慢問題。給它一個感覺很慢的命令：它分析運行，嘗試在私人副本中進行更改，並通過差異和內存成本證明節省的時間。 CLI、MCP 伺服器和編碼代理插件。",
+   "machine_zh": true
   },
   {
    "full_name": "truelockmc/streambert",
@@ -11003,7 +11873,8 @@ window.RADAR_DATA = {
     "zotero-plugin"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "A Zotero add-on to retrive CNKI meta data. 一個簡單的Zotero 插件，用於識別中文元數據",
+   "machine_zh": true
   },
   {
    "full_name": "Openpanel-dev/openpanel",
@@ -11030,7 +11901,8 @@ window.RADAR_DATA = {
     "webanalytics"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "OpenPanel 是一個開源網路和產品分析平台，是 Mixpanel 的開源替代品，具有可選的自託管功能。",
+   "machine_zh": true
   },
   {
    "full_name": "miantiao-me/Sink",
@@ -11057,7 +11929,8 @@ window.RADAR_DATA = {
     "shadcn-ui"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "⚡ 一個簡單、快速、安全、無伺服器的連結縮短器，具有分析功能，完全在 Cloudflare 上運作。",
+   "machine_zh": true
   },
   {
    "full_name": "dataease/SQLBot",
@@ -11084,7 +11957,8 @@ window.RADAR_DATA = {
     "sqlbot"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🔥 基於大模型和 RAG 的智慧問數系統，對話式資料分析神器。 Text-to-SQL Generation via LLMs using RAG.",
+   "machine_zh": true
   },
   {
    "full_name": "zizmorcore/zizmor",
@@ -11109,7 +11983,8 @@ window.RADAR_DATA = {
     "static-analysis"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "GitHub Actions 的靜態分析（及更多）",
+   "machine_zh": true
   },
   {
    "full_name": "presidentbeef/brakeman",
@@ -11136,7 +12011,8 @@ window.RADAR_DATA = {
     "security-tools"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於 Ruby on Rails 應用程式的靜態分析安全漏洞掃描器",
+   "machine_zh": true
   },
   {
    "full_name": "zarazhangrui/follow-builders",
@@ -11144,18 +12020,19 @@ window.RADAR_DATA = {
    "desc": "AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.",
    "lang": "JavaScript",
    "stars": 7285,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
    "pushed_at": "2026-12-15T06:36:15Z",
    "created_at": "2026-03-14T16:28:39Z",
    "keywords": [
     "AI",
-    "Influencer"
+    "Influencer",
+    "內容製作"
    ],
-   "category": "mkt",
-   "usage": "這是給 Claude Code 或 OpenClaw 用的AI建構者動態摘要技能，安裝後用自然語言說「設定 follow builders」即可對話式完成設定（選擇每日／每週、語言、透過Telegram或Email接收），免API金鑰，適合想追蹤AI圈最新觀點又沒時間自己刷推特的人。",
    "topics": [],
+   "category": "create",
+   "usage": "這是給 Claude Code 或 OpenClaw 用的AI建構者動態摘要技能，安裝後用自然語言說「設定 follow builders」即可對話式完成設定（選擇每日／每週、語言、透過Telegram或Email接收），免API金鑰，適合想追蹤AI圈最新觀點又沒時間自己刷推特的人。",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
    "desc_zh": "自動追蹤 X（Twitter）與 YouTube 上知名 AI 開發者的發言與播客內容，整理成易讀摘要，主打「追蹤實際做產品的人，而不是網紅」的資訊蒐集工具。"
   },
@@ -11239,7 +12116,8 @@ window.RADAR_DATA = {
     "knowstreaming"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一站式雲端原生即時串流資料平台，透過0侵入、插件建構企業級Kafka服務，大幅降低營運、儲存和管理即時串流資料門檻",
+   "machine_zh": true
   },
   {
    "full_name": "Diorser/LiteMonitor",
@@ -11266,7 +12144,8 @@ window.RADAR_DATA = {
     "network-monitor"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一款輕量級、高度可自訂的 Windows桌面和工作列硬體效能監控工具，支援監測 CPU、GPU、記憶體、磁碟、網路速度、FPS 計數、插件擴充及記憶體清理。 A lightweight, customizable hardware monitor for the Windows desktop & taskbar. Features CPU/GPU/RAM/Network monitoring, FPS counter, plugin support, and memory optimization.",
+   "machine_zh": true
   },
   {
    "full_name": "DeadInternetStudios/100x-engineer-skill",
@@ -11325,7 +12204,8 @@ window.RADAR_DATA = {
     "kotlin"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Kotlin 的靜態程式碼分析",
+   "machine_zh": true
   },
   {
    "full_name": "xaboy/form-create",
@@ -11376,7 +12256,8 @@ window.RADAR_DATA = {
     "formula1-data-analysis"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用 Python 建立的互動式一級方程式比賽視覺化和數據分析工具！ 🏎️",
+   "machine_zh": true
   },
   {
    "full_name": "TokenRhythm/opensquilla",
@@ -11485,7 +12366,8 @@ window.RADAR_DATA = {
     "product-analytics"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "客戶資料基礎設施的領導者",
+   "machine_zh": true
   },
   {
    "full_name": "TG-Twilight/AWAvenue-Ads-Rule",
@@ -11540,7 +12422,8 @@ window.RADAR_DATA = {
     "database-as-a-service"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於 Apple 應用開發的 Firebase SDK",
+   "machine_zh": true
   },
   {
    "full_name": "mromidev/claude-animated-shorts",
@@ -11561,7 +12444,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": "免費克勞德技能：病毒式動畫故事短片（3D 世界中的 2D 角色）與 Three.js + Remotion"
+   "desc_zh": "免費克勞德技能：病毒式動畫故事短片（3D 世界中的 2D 角色）與 Three.js + Remotion",
+   "machine_zh": true
   },
   {
    "full_name": "chillzhuang/SpringBlade",
@@ -11643,6 +12527,34 @@ window.RADAR_DATA = {
    "desc_zh": "把 AI 程式代理接入 Unity 與 Unreal 遊戲開發流程，原文也列出遊戲範例與多平台發布情境。作者的收益與熱門遊戲宣傳不代表可達成的結果，實際功能與發行條件需確認。"
   },
   {
+   "full_name": "OpenShot/openshot-qt",
+   "url": "https://github.com/OpenShot/openshot-qt",
+   "desc": "OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world.",
+   "lang": "Python",
+   "stars": 6943,
+   "pushed_at": "2026-12-12T18:51:17Z",
+   "created_at": "2015-06-01T08:39:27Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "c-plus-plus",
+    "ffmpeg",
+    "gplv3",
+    "openshot",
+    "python",
+    "qt5"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "OpenShot Video Editor 是一款屢獲殊榮的免費開源影片編輯器，適用於 Linux、Mac 和 Windows，致力於向世界提供高品質的影片編輯和動畫解決方案。",
+   "machine_zh": true
+  },
+  {
    "full_name": "google/perfetto",
    "url": "https://github.com/google/perfetto",
    "desc": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
@@ -11660,7 +12572,8 @@ window.RADAR_DATA = {
    "usage": "可先使用 ui.perfetto.dev 的介面查看追蹤資料；Chrome 可依錄製頁流程收集，Android 與 Linux 則各有對應工具。工程人員也能用 Trace Processor 或 Python 查詢資料，再定位效能問題。",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "針對複雜軟體系統的生產級客戶端追蹤、分析和分析。",
+   "machine_zh": true
   },
   {
    "full_name": "simplexai-labs/linger",
@@ -11718,6 +12631,33 @@ window.RADAR_DATA = {
    "desc_zh": "可擴充、可替換的 Python 演算法回測與交易框架，支援多種證券（回測＝用歷史資料檢驗交易策略的表現）。"
   },
   {
+   "full_name": "steipete/summarize",
+   "url": "https://github.com/steipete/summarize",
+   "desc": "Point at any URL/YouTube/Podcast or file. Get the gist. CLI and Chrome Extension.",
+   "lang": "TypeScript",
+   "stars": 6907,
+   "pushed_at": "2026-12-12T23:11:44Z",
+   "created_at": "2025-12-17T12:19:51Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai",
+    "cli",
+    "summarize",
+    "typescript"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "指向任何 URL/YouTube/Podcast 或檔案。掌握要點。 CLI 和 Chrome 擴充功能。",
+   "machine_zh": true
+  },
+  {
    "full_name": "hexclave/hexclave",
    "url": "https://github.com/hexclave/hexclave",
    "desc": "The user infrastructure platform. You choose the frontend, backend, and database. Hexclave handles everything else.",
@@ -11742,7 +12682,8 @@ window.RADAR_DATA = {
     "billing"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用戶基礎設施平台。您選擇前端、後端和資料庫。 Hexclave 負責處理其他一切。",
+   "machine_zh": true
   },
   {
    "full_name": "zhongyang219/MusicPlayer2",
@@ -11762,7 +12703,8 @@ window.RADAR_DATA = {
    "usage": "Windows 使用者可從專案 GitHub Releases 下載版本，操作方式看專案 Wiki。若啟動時缺少 MSVC DLL，README 提供微軟 Visual C++ 執行環境連結；自行編譯另需 Visual Studio 2022 的 C++ 與 MFC 元件。",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "MusicPlayer2是一款功能強大的本地音樂播放軟體，專為使用者提供最佳的本地音樂播放體驗。它支援歌詞顯示、歌詞卡拉OK樣式顯示、歌詞線上下載、歌詞編輯、歌曲標籤識別、專輯封面顯示、專輯封面線上下載、頻譜分析、音效設定、任務欄縮圖按鈕、主題顏色、格式轉換等功能，支援高度自訂的介面佈局，支援多種播放核心（BASS和FFMpeg）。播放器支援大部分常見的音訊格式。",
+   "machine_zh": true
   },
   {
    "full_name": "charliedream1/ai_quant_trade",
@@ -11817,7 +12759,8 @@ window.RADAR_DATA = {
     "static-analysis"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "C/C++程式碼靜態分析",
+   "machine_zh": true
   },
   {
    "full_name": "georgezouq/awesome-ai-in-finance",
@@ -11847,7 +12790,8 @@ window.RADAR_DATA = {
     "financial"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🔬 金融市場中出色的法學碩士以及深度學習策略和工具的精選清單。",
+   "machine_zh": true
   },
   {
    "full_name": "igorwojda/android-showcase",
@@ -11874,7 +12818,29 @@ window.RADAR_DATA = {
     "gradle"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "💎 Android 應用程式遵循最佳實踐：Kotlin、協程、JetPack、乾淨架構、功能模組、測試、MVVM、DI、靜態分析...",
+   "machine_zh": true
+  },
+  {
+   "full_name": "Augani/openreel-video",
+   "url": "https://github.com/Augani/openreel-video",
+   "desc": "OpenReel Video - Professional browser-based video editor. Open source CapCut alternative. 100% browser-based, no installation, no cloud uploads, no watermarks.",
+   "lang": "TypeScript",
+   "stars": 6792,
+   "pushed_at": "2026-12-12T20:16:21Z",
+   "created_at": "2026-01-19T11:24:02Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "OpenReel Video - 基於瀏覽器的專業影片編輯器。開源 CapCut 替代方案。 100%基於瀏覽器，無需安裝，無雲端上傳，無浮水印。",
+   "machine_zh": true
   },
   {
    "full_name": "jacob-bd/gemini-notebook-mcp-cli",
@@ -11999,7 +12965,38 @@ window.RADAR_DATA = {
     "nosql"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "基於 Web 的筆記本，支援使用 SQL、Scala 等進行資料驅動、互動式資料分析和協作文件。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "joeseesun/qiaomu-anything-to-notebooklm",
+   "url": "https://github.com/joeseesun/qiaomu-anything-to-notebooklm",
+   "desc": "Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc.",
+   "lang": "Python",
+   "stars": 6667,
+   "pushed_at": "2026-10-22T16:49:15Z",
+   "created_at": "2026-01-25T14:48:01Z",
+   "keywords": [
+    "Skill",
+    "Claude",
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "automation",
+    "claude",
+    "mcp",
+    "notebooklm",
+    "skill"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Claude Skill：NotebookLM 的多來源內容處理器。支援微信文章、網頁、YouTube、PDF、Markdown、搜尋查詢→播客/PPT/心智圖/測驗等。",
+   "machine_zh": true
   },
   {
    "full_name": "Tautulli/Tautulli",
@@ -12184,7 +13181,8 @@ window.RADAR_DATA = {
     "statistics"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🍀 本地 git 統計數據，包括類似 GitHub 的貢獻日曆。",
+   "machine_zh": true
   },
   {
    "full_name": "vinvcn/mattpocock-skills-zh-CN",
@@ -12240,7 +13238,8 @@ window.RADAR_DATA = {
     "phpstan"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "⚗️ 為 Laravel 加入程式碼分析，提高開發人員的工作效率和程式碼品質。",
+   "machine_zh": true
   },
   {
    "full_name": "jeinlee1991/chinese-llm-benchmark",
@@ -12330,9 +13329,10 @@ window.RADAR_DATA = {
    "created_at": "2025-07-09T05:55:44Z",
    "keywords": [
     "AI",
-    "行銷"
+    "行銷",
+    "內容製作"
    ],
-   "category": "mkt",
+   "category": "create",
    "usage": "到專案頁 Releases 區下載安裝檔使用",
    "topics": [
     "ai",
@@ -12481,7 +13481,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "騰訊檸檬清理是針對macOS系統專屬制定的清理工具。主要功能包括重複檔案和類似照片的識別、軟體的客製化垃圾掃描、可視化的全盤空間分析、記憶體釋放、瀏覽器隱私清理以及設備即時狀態的監控等。重點聚焦清理功能，對上百款軟體提供客製化的清理方案，提供專業的清理建議，幫助使用者輕鬆完成一鍵式清理。",
+   "machine_zh": true
   },
   {
    "full_name": "T-Auto/dsh-ops",
@@ -12505,7 +13506,8 @@ window.RADAR_DATA = {
     "dsh-plugins"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底層操作工具插件，旨在減少 Token 消耗與任務耗時",
+   "machine_zh": true
   },
   {
    "full_name": "czy0729/Bangumi",
@@ -12535,6 +13537,63 @@ window.RADAR_DATA = {
    "desc_zh": "bgm.tv（類似豆瓣的 ACG 作品評分社群）的第三方 Android 與 iOS 客戶端，用 React Native 開發，無廣告、非營利、為手機重新設計介面，並內建大量網頁版難以實現的功能。"
   },
   {
+   "full_name": "denizsafak/abogen",
+   "url": "https://github.com/denizsafak/abogen",
+   "desc": "Generate audiobooks from EPUBs, PDFs and text with synchronized captions.",
+   "lang": "Python",
+   "stars": 6342,
+   "pushed_at": "2026-12-14T16:53:24Z",
+   "created_at": "2025-04-24T01:06:05Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "audiobook",
+    "audiobooks",
+    "content-creation",
+    "content-creator",
+    "ebook",
+    "epub"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "從 EPUB、PDF 和有同步字幕的文字產生有聲書。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "buxuku/SmartSub",
+   "url": "https://github.com/buxuku/SmartSub",
+   "desc": "视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。Free, open-source desktop app to generate, translate, dub & burn video subtitles — local Whisper speech-to-text, AI dubbing & voice cloning, offline, GPU-accelerated.",
+   "lang": "TypeScript",
+   "stars": 6341,
+   "pushed_at": "2026-12-10T06:48:33Z",
+   "created_at": "2024-05-21T09:33:49Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "deepseek",
+    "faster-whisper",
+    "fireredasr",
+    "funasr",
+    "ollama",
+    "openai"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "視訊轉字幕、字幕翻譯、AI 配音與聲音克隆、字幕燒錄——免費開源的一站式桌面工具。基於 Whisper / FunASR 等本機模型離線語音轉文字，批次處理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。 Free, open-source desktop app to generate, translate, dub & burn video subtitles — local Whisper speech-to-text, AI dubbing & voice cloning, offline, GPU-accelerated.",
+   "machine_zh": true
+  },
+  {
    "full_name": "goodrain/rainbond",
    "url": "https://github.com/goodrain/rainbond",
    "desc": "Rainbond is an open-source container platform that requires no Kubernetes expertise. Its core capabilities are 100% open source.  It abstracts away infrastructure complexity and provides a unified way to deploy and manage business applications, AI-generated projects, open-source AI software, and lar",
@@ -12560,7 +13619,8 @@ window.RADAR_DATA = {
     "kubernetes"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Rainbond 是一個開源容器平台，不需要 Kubernetes 專業知識。其核心能力100%开源。它抽象化了基礎設施的複雜性，並提供了一種統一的方式來部署和管理業務應用程式、AI 生成的專案、開源 AI 軟體和 lar",
+   "machine_zh": true
   },
   {
    "full_name": "Helicone/helicone",
@@ -12587,7 +13647,58 @@ window.RADAR_DATA = {
     "large-language-models"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🧊 开源LLM可观察平台。一行代码即可监控、评估和实验。 YC W23 🍓",
+   "machine_zh": true
+  },
+  {
+   "full_name": "KDE/kdenlive",
+   "url": "https://github.com/KDE/kdenlive",
+   "desc": "Free and open source video editor, based on MLT Framework and KDE Frameworks",
+   "lang": "C++",
+   "stars": 6311,
+   "pushed_at": "2026-12-15T08:53:22Z",
+   "created_at": "2015-09-18T13:16:08Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "免費開源影片編輯器，基於 MLT 框架和 KDE 框架",
+   "machine_zh": true
+  },
+  {
+   "full_name": "JimmyLv/BibiGPT-v1",
+   "url": "https://github.com/JimmyLv/BibiGPT-v1",
+   "desc": "BibiGPT v1 · one-Click AI Summary for Audio/Video & Chat with Learning Content: Bilibili | YouTube | Tweet丨TikTok丨Dropbox丨Google Drive丨Local files | Websites丨Podcasts | Meetings | Lectures, etc. 音视频内容 AI 一键总结 & 对话：哔哩哔哩丨YouTube丨推特丨小红书丨抖音丨快手丨百度网盘丨阿里云盘丨网页丨播客丨会议丨本地文件等 (原 BiliGPT 省流神器 & AI课代表)",
+   "lang": "TypeScript",
+   "stars": 6303,
+   "pushed_at": "2026-11-04T09:12:38Z",
+   "created_at": "2023-02-26T16:05:11Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "bilibili",
+    "chatgpt",
+    "gpt",
+    "gpt-3",
+    "openai",
+    "youtube"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "BibiGPT v1 · one-Click AI Summary for Audio/Video & Chat with Learning Content: Bilibili | YouTube | Tweet丨TikTok丨Dropbox丨Google Drives, etc. files | Websites 和Podcasts |對話：嗶哩嗶哩丨YouTube丨推特丨小紅書丨抖音丨快手丨百度網盤丨阿里雲盤丨網頁丨播客丨會議丨本地文件等 (原 BiliGPT 省流神器 & AI課代表)",
+   "machine_zh": true
   },
   {
    "full_name": "Azure/Azure-Sentinel",
@@ -12610,7 +13721,8 @@ window.RADAR_DATA = {
     "sample-code"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於整個企業智慧安全分析的雲端原生 SIEM。",
+   "machine_zh": true
   },
   {
    "full_name": "lightdash/lightdash",
@@ -12638,7 +13750,8 @@ window.RADAR_DATA = {
     "data-analytics"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "代理 BI。以代码速度进行分析⚡️",
+   "machine_zh": true
   },
   {
    "full_name": "tyiannak/pyAudioAnalysis",
@@ -12665,7 +13778,8 @@ window.RADAR_DATA = {
     "python"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Python音訊分析庫：特徵提取、分類、分割與應用",
+   "machine_zh": true
   },
   {
    "full_name": "mayswind/ezbookkeeping",
@@ -12679,9 +13793,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-14T02:03:59Z",
    "created_at": "2020-10-17T08:54:02Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "accounting",
@@ -12716,7 +13831,8 @@ window.RADAR_DATA = {
     "golang"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "簡單的網路分析。不追蹤個人資料。",
+   "machine_zh": true
   },
   {
    "full_name": "dsherret/ts-morph",
@@ -12799,7 +13915,8 @@ window.RADAR_DATA = {
     "kafka"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Apache Pinot：用於低延遲 SQL 和向量搜尋的即時分析資料庫，為面向使用者和麵向代理的應用程式提供服務",
+   "machine_zh": true
   },
   {
    "full_name": "fmz200/wool_scripts",
@@ -12847,7 +13964,8 @@ window.RADAR_DATA = {
     "golang"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "面試鴨 - 持續維護的程式設計師面試題庫，1 萬多道企業高頻面試真題與大廠面試官打磨的題解，幫你拿到滿意 offer！ ⭐️ 2026 最新 AI 大模型面試題、AI 應用開發面試題、AI Agent 面試題、RAG 面試題、Java 後端面試題、前端面試題，以及 Python、Go、C++、MySQL、Redis、Spring、JVM、電腦網路、作業系統、系統設計、題目、測驗、維圖等題目網頁 / 小程式 / IDE 外掛程式多端刷題 💎 開源版為 React + Node.js + 雲端開發全端專案 by 程式設計師魚皮",
+   "machine_zh": true
   },
   {
    "full_name": "PanXProject/awesome-certificates",
@@ -12891,9 +14009,10 @@ window.RADAR_DATA = {
    "keywords": [
     "AI",
     "廣告",
-    "電商"
+    "電商",
+    "內容製作"
    ],
-   "category": "mkt",
+   "category": "create",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "ai-agent",
@@ -12931,7 +14050,8 @@ window.RADAR_DATA = {
     "node"
    ],
    "section": "established",
-   "desc_zh": "✨ JavaScript 和 TypeScript 的基本數值函式庫。 ✨                   ⭐️ Star 支持我們的工作！"
+   "desc_zh": "✨ JavaScript 和 TypeScript 的基本數值函式庫。 ✨                   ⭐️ Star 支持我們的工作！",
+   "machine_zh": true
   },
   {
    "full_name": "youtube/api-samples",
@@ -12951,7 +14071,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "YouTube API 的程式碼範例，包括 YouTube 資料 API、YouTube Analytics API 和 YouTube Live Streaming API。該存儲庫包含特定於語言的目錄，其中包含範例。",
+   "machine_zh": true
   },
   {
    "full_name": "fengshao1227/ccg-workflow",
@@ -12984,6 +14105,34 @@ window.RADAR_DATA = {
    "desc_zh": "多模型協作的工作流引擎：輸入一個 /ccg:go 指令，AI 就會自動分析你的意圖、選擇策略，並編排 Codex、Gemini 與 Claude 協作執行。"
   },
   {
+   "full_name": "ramjke/Translumo",
+   "url": "https://github.com/ramjke/Translumo",
+   "desc": "Advanced real-time screen translator for games, hardcoded subtitles in videos, static text and etc.",
+   "lang": "C#",
+   "stars": 5984,
+   "pushed_at": "2026-12-11T11:02:40Z",
+   "created_at": "2023-06-16T12:18:22Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "autotranslate",
+    "easyocr",
+    "game-translation",
+    "mlnet",
+    "ocr",
+    "translation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "先進的遊戲即時螢幕翻譯、視訊硬編碼字幕、靜態文字等。",
+   "machine_zh": true
+  },
+  {
    "full_name": "Countly/countly-server",
    "url": "https://github.com/Countly/countly-server",
    "desc": "Countly is a privacy-first, AI-powered analytics and engagement platform for understanding and optimizing customer journeys across digital applications, from desktop and mobile to IoT and connected environments.",
@@ -13010,6 +14159,35 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "整合使用者行為分析與互動管理，協助產品團隊了解使用情況。專案主打隱私保護，實際資料處理仍需核對設定。"
+  },
+  {
+   "full_name": "showlab/Awesome-Video-Diffusion",
+   "url": "https://github.com/showlab/Awesome-Video-Diffusion",
+   "desc": "A curated list of recent diffusion models for video generation, editing, and various other applications.",
+   "lang": null,
+   "stars": 5861,
+   "pushed_at": "2026-12-07T09:09:19Z",
+   "created_at": "2023-04-17T10:34:17Z",
+   "keywords": [
+    "awesome",
+    "內容製作"
+   ],
+   "topics": [
+    "awesome",
+    "diffusion-models",
+    "motion-customization",
+    "video-editing",
+    "video-generation",
+    "video-generation-evaluation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "用於影片生成、編輯和各種其他應用的最新擴散模型的精選清單。",
+   "machine_zh": true
   },
   {
    "full_name": "deepseek-ai/chat-demo",
@@ -13219,9 +14397,10 @@ window.RADAR_DATA = {
     "AI",
     "SEO",
     "社群",
-    "分析"
+    "分析",
+    "內容製作"
    ],
-   "category": "mkt",
+   "category": "create",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "ai-agents",
@@ -13279,7 +14458,8 @@ window.RADAR_DATA = {
     "dsh-plugins"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推薦的上下文洞察插件，透視上下文組成與演進，以及多Agent 協作與通訊。",
+   "machine_zh": true
   },
   {
    "full_name": "Hithink-Tech-Org/Financial-API",
@@ -13438,7 +14618,8 @@ window.RADAR_DATA = {
     "tampermonkey"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "鬥魚直播間增強插件（Tampermonkey）",
+   "machine_zh": true
   },
   {
    "full_name": "wdcpclover/ai4paper",
@@ -13484,9 +14665,10 @@ window.RADAR_DATA = {
     "AI",
     "MCP",
     "社群",
-    "分析"
+    "分析",
+    "內容製作"
    ],
-   "category": "list",
+   "category": "create",
    "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [
     "agent",
@@ -13551,7 +14733,8 @@ window.RADAR_DATA = {
     "mall-source-code"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "⭐️⭐️⭐️ 電商商城 小程式電商商城系統 PC商城 H5商城 APP商城 Java商城 O2O商城 跨境商城",
+   "machine_zh": true
   },
   {
    "full_name": "qor/qor",
@@ -13605,7 +14788,8 @@ window.RADAR_DATA = {
     "ruby"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🛒 Solidus，產業拓荒者的開源電子商務架構。",
+   "machine_zh": true
   },
   {
    "full_name": "zfdang/Android-Touch-Helper",
@@ -13659,7 +14843,36 @@ window.RADAR_DATA = {
     "frontend-monitoring"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "【免費社群版】【企業版】Webfunny是一款集全鏈路監控和用戶行為分析（埋點）系統於一體的大數據分析系統，我們致力於解決線上的疑難雜症和精細化分析業務數據；監控系統面向技術、埋點系統面向業務，兩者配合使用，相得益彰。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "GuanYixuan/pyJianYingDraft",
+   "url": "https://github.com/GuanYixuan/pyJianYingDraft",
+   "desc": "轻量、灵活、易上手的Python剪映草稿生成及导出工具，构建全自动化视频剪辑/混剪流水线。本项目的CapCut版本正于 https://github.com/GuanYixuan/pyCapCut 内开发",
+   "lang": "Python",
+   "stars": 5286,
+   "pushed_at": "2026-10-14T14:02:47Z",
+   "created_at": "2024-07-17T14:12:13Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "api",
+    "automation",
+    "capcut",
+    "jianying",
+    "video-editing",
+    "video-production"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "輕量、靈活、易上手的Python剪映草稿生成及匯出工具，建構全自動化影片剪輯/混剪管線。本專案的CapCut版本正於 https://github.com/GuanYixuan/pyCapCut 內開發",
+   "machine_zh": true
   },
   {
    "full_name": "jina-ai/node-DeepResearch",
@@ -13730,7 +14943,8 @@ window.RADAR_DATA = {
    "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "可莉的Loon資源庫 | 外掛 | 腳本 | 規則",
+   "machine_zh": true
   },
   {
    "full_name": "arxhr007/Aliens_eye",
@@ -13843,7 +15057,8 @@ window.RADAR_DATA = {
     "windows"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "阿里雲盤命令列客戶端，支援JavaScript插件，支援同步備份功能。",
+   "machine_zh": true
   },
   {
    "full_name": "woijfwefw/Tai",
@@ -13867,7 +15082,8 @@ window.RADAR_DATA = {
     "wpf"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "👻 在Windows上統計軟體使用時長和網站瀏覽時長",
+   "machine_zh": true
   },
   {
    "full_name": "scenario-labs/skills",
@@ -13927,7 +15143,8 @@ window.RADAR_DATA = {
     "moveable"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "迅排設計 - 圖片編輯器、AI 線上海報設計，仿稿定設計，適用於多種場景：海報生成、電商產品圖、文章長圖、影片/公眾號封面等。 A beautiful online image designer, suitable for various scenarios like generate posters, making design easier!",
+   "machine_zh": true
   },
   {
    "full_name": "Nixtla/statsforecast",
@@ -13954,7 +15171,8 @@ window.RADAR_DATA = {
     "ets"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "利用統計和計量經濟模型進行閃電⚡️快速預測。",
+   "machine_zh": true
   },
   {
    "full_name": "charlie947/social-media-skills",
@@ -13975,7 +15193,7 @@ window.RADAR_DATA = {
    "usage": "這是知名內容創作者Charlie Hills公開的Claude Code社群內容技能包（markdown技能檔案），安裝到專案後Claude會自動套用他的語氣與平台規則來寫貼文，各技能會先讀取共用的「聲音設定檔」，需熟悉 Claude Code 操作方式的同仁使用。",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "提供 Codex 和 Claude 使用的社群內容工具，涵蓋貼文語氣、LinkedIn 寫作、短片腳本與圖片提示詞。"
   },
   {
    "full_name": "Fractal-Compute-Orchestrations/FractalCore",
@@ -14016,9 +15234,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-15T00:05:42Z",
    "created_at": "2026-03-08T19:58:11Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "expense-tracker",
@@ -14027,6 +15246,64 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "一款開源的個人理財記帳工具，可自行架設伺服器（self-hosted）使用，強調資料隱私優先，不依賴第三方雲端服務。"
+  },
+  {
+   "full_name": "hao-ai-lab/FastVideo",
+   "url": "https://github.com/hao-ai-lab/FastVideo",
+   "desc": "A unified inference and post-training framework for accelerated video generation.",
+   "lang": "Python",
+   "stars": 4891,
+   "pushed_at": "2026-12-09T06:39:00Z",
+   "created_at": "2024-10-24T02:11:32Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "diffusers",
+    "diffusion-models",
+    "distillation",
+    "inference",
+    "post-training",
+    "video-generation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "用於加速視訊產生的統一推理和後訓練框架。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "umlx5h/LLPlayer",
+   "url": "https://github.com/umlx5h/LLPlayer",
+   "desc": "The media player for language learning, with dual subtitles, AI-generated subtitles, real-time translation, and more!",
+   "lang": "C#",
+   "stars": 4891,
+   "pushed_at": "2026-11-05T07:58:44Z",
+   "created_at": "2025-01-31T10:19:39Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "asr",
+    "csharp",
+    "flyleaf",
+    "language-learning",
+    "llm",
+    "media-player"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "用於語言學習的媒體播放器，具有雙字幕、人工智慧生成字幕、即時翻譯等！",
+   "machine_zh": true
   },
   {
    "full_name": "FrigadeHQ/yogurt",
@@ -14074,7 +15351,8 @@ window.RADAR_DATA = {
    "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "這是一份入門AI/LLM大模型的逐步指南，包含教學和示範程式碼，帶你從API走進本地大模型部署和微調，程式碼檔案會提供Kaggle或Colab線上版本，即使沒有顯示卡也可以進行學習。專案中也開設了一個小型的程式碼遊樂場🎡，你可以嘗試在裡面實驗一些有趣的AI腳本。同時，包含李宏毅 (HUNG-YI LEE）2024生成式人工智慧導論課程的完整中文鏡像作業。",
+   "machine_zh": true
   },
   {
    "full_name": "ethanniser/NextFaster",
@@ -14094,7 +15372,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "使用 Next.js 的高效能電子商務模板",
+   "machine_zh": true
   },
   {
    "full_name": "ruc-datalab/DeepAnalyze",
@@ -14122,7 +15401,8 @@ window.RADAR_DATA = {
     "chatbot"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "DeepAnalyze is the first agentic LLM for autonomous data science. 🎈你的AI資料分析師，自動分析大量數據，一鍵產生專業分析報告！",
+   "machine_zh": true
   },
   {
    "full_name": "abuanwar072/E-commerce-Complete-Flutter-UI",
@@ -14149,7 +15429,8 @@ window.RADAR_DATA = {
     "flutter-ecommerce-template"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "FlutterShop 範本讓使用 Flutter 開發電子商務應用程式變得更加容易。它包含使用 flutter 為 Android 和 iOS 建立購物應用程式所需的所有頁面。",
+   "machine_zh": true
   },
   {
    "full_name": "effector/effector",
@@ -14233,6 +15514,35 @@ window.RADAR_DATA = {
    "desc_zh": "給主要工作不是搞排程調度的團隊用的自架式工作流程協調工具，用宣告式 YAML 設定檔就能串接你原有的腳本、SSH 指令、容器等，讓流程設定和商業邏輯分開管理，單一執行檔、不需資料庫，硬體資源需求低，可視為 Airflow／Cron／排程系統的替代方案。"
   },
   {
+   "full_name": "bjarneo/cliamp",
+   "url": "https://github.com/bjarneo/cliamp",
+   "desc": "cliamp - Terminal music player inspired by winamp",
+   "lang": "Go",
+   "stars": 4811,
+   "pushed_at": "2026-12-15T07:40:13Z",
+   "created_at": "2026-02-24T07:18:59Z",
+   "keywords": [
+    "Plugin",
+    "內容製作"
+   ],
+   "topics": [
+    "cliamp",
+    "icecast",
+    "icecast-player",
+    "jellyfin-client",
+    "m3u",
+    "music"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "cliamp - 受 winamp 啟發的終端音樂播放器",
+   "machine_zh": true
+  },
+  {
    "full_name": "ankane/blazer",
    "url": "https://github.com/ankane/blazer",
    "desc": "Business intelligence made simple",
@@ -14304,7 +15614,64 @@ window.RADAR_DATA = {
     "scripts"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Typora Plugin. Feature Enhancement Tool | Typora 插件，功能增強工具",
+   "machine_zh": true
+  },
+  {
+   "full_name": "oop7/YTSage",
+   "url": "https://github.com/oop7/YTSage",
+   "desc": "Modern desktop YouTube downloader with a clean interface. Choose from available video formats, download playlists, extract audio, fetch subtitles, and use SponsorBlock. Also supports other yt-dlp-compatible sites",
+   "lang": "Python",
+   "stars": 4783,
+   "pushed_at": "2026-12-13T17:03:58Z",
+   "created_at": "2024-11-29T17:15:45Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "pyside6",
+    "python",
+    "video-downlaoder",
+    "youtube-dl",
+    "youtube-downloader",
+    "yt-dlp"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "現代桌面 YouTube 下載器，介面簡潔。從可用的視訊格式中進行選擇、下載播放清單、提取音訊、獲取字幕以及使用 SponsorBlock。也支援其他 yt-dlp 相容網站",
+   "machine_zh": true
+  },
+  {
+   "full_name": "code-charity/youtube",
+   "url": "https://github.com/code-charity/youtube",
+   "desc": "YouTube (Video) Browser-Extension. [Top1 FOSS.]  Enrich your experience & choice! 🧰Smart features📌set & forget📌100s of tweaks. Longest-standing. Join🧩us?👨‍👩‍👧‍👧 ⋮  ⋮  ⋮  ⋮  ⋮   {playback|discovery|extra player buttons|quality|codec|full tab|full screen|no distraction|shorts}",
+   "lang": "JavaScript",
+   "stars": 4719,
+   "pushed_at": "2026-12-13T18:32:38Z",
+   "created_at": "2018-03-02T10:05:24Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "addon",
+    "chrome-extension",
+    "css3",
+    "entertainment",
+    "extension",
+    "playback-speed"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "YouTube（影片）瀏覽器擴充功能。 [Top1 FOSS.] 豐富您的體驗與選擇！ 🧰智能功能📌設定後忘記📌100 次調整。歷史最悠久。加入🧩我們？ 👨‍👩‍👧‍👧 ⋮ ⋮ ⋮ ⋮ ⋮ {播放|發現|額外播放器按鈕|品質|編解碼器|全標籤|全螢幕|無幹擾|短褲}}",
+   "machine_zh": true
   },
   {
    "full_name": "r0f1/datascience",
@@ -14333,7 +15700,37 @@ window.RADAR_DATA = {
     "data-mining"
    ],
    "section": "established",
-   "desc_zh": "用於資料科學的 Python 資源精選清單。"
+   "desc_zh": "用於資料科學的 Python 資源精選清單。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "tmoroney/auto-subs",
+   "url": "https://github.com/tmoroney/auto-subs",
+   "desc": "On-device subtitle generation that connects directly to DaVinci Resolve, Premiere, and After Effects.",
+   "lang": "TypeScript",
+   "stars": 4692,
+   "pushed_at": "2026-12-13T22:09:27Z",
+   "created_at": "2023-03-15T01:51:06Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai",
+    "cross-platform",
+    "davinci",
+    "davinci-resolve",
+    "premiere",
+    "resolve"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "裝置上字幕產生可直接連接 DaVinci Resolve、Premiere 和 After Effects。",
+   "machine_zh": true
   },
   {
    "full_name": "modelcontextprotocol/csharp-sdk",
@@ -14472,24 +15869,21 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "微信 4.x 資料庫解密與分析，支援即時更新、聊天記錄與朋友圈匯出、年度總結。",
+   "machine_zh": true
   },
   {
    "full_name": "wquguru/cicada",
    "url": "https://github.com/wquguru/cicada",
    "desc": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Windows, Linux and Android.",
    "lang": "Swift",
-   "stars": 4625,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
+   "stars": 4628,
    "pushed_at": "2026-12-12T15:53:49Z",
    "created_at": "2026-11-01T05:41:23Z",
    "keywords": [
-    "AI"
+    "AI",
+    "內容製作"
    ],
-   "category": "app",
-   "usage": "到官網 cicada.indaloop.app 的下載頁，依裝置選 Mac、Windows、Linux、Android、iPhone 或 iPad 版本安裝即可，不需寫程式。開會或看直播時會產生雙語即時字幕與結構化會議紀要，需要發言時按住說話鍵即可。採 Apache-2.0 授權。",
    "topics": [
     "android",
     "linux",
@@ -14498,6 +15892,11 @@ window.RADAR_DATA = {
     "meeting-notes",
     "menubar-app"
    ],
+   "category": "create",
+   "usage": "到官網 cicada.indaloop.app 的下載頁，依裝置選 Mac、Windows、Linux、Android、iPhone 或 iPad 版本安裝即可，不需寫程式。開會或看直播時會產生雙語即時字幕與結構化會議紀要，需要發言時按住說話鍵即可。採 Apache-2.0 授權。",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
    "desc_zh": "知了 Cicada：免費開源，為任何會議或直播提供即時字幕、同步口譯與 AI 會議紀要，支援 Mac、Windows、Linux、Android。可用於跨語言會議與影片內容整理。"
   },
@@ -14581,7 +15980,8 @@ window.RADAR_DATA = {
     "react"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🌈 一個專注於前端視覺效果的集合應用，包含CSS動效、Canvas動畫、Three.js3D、人工智慧應用等上百個案例（持續更新）",
+   "machine_zh": true
   },
   {
    "full_name": "liyupi/sql-mother",
@@ -14608,7 +16008,8 @@ window.RADAR_DATA = {
     "learn-sql"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "程式設計師魚皮程式設計導航原創開源項目，一個免費且純前端實現的闖關互動式 SQL 自學教學網站（Interactive SQL Learning Platform），幫助零基礎使用者、程式設計師與資料分析師透過實戰快速掌握 MySQL、SQLite、PostgreSQL 等常用 SQL 資料庫語法。專案內建 30 個體系化主線關卡、15 個趣味實戰自訂關卡和自由運行的 SQL 練習廣場，基於 Vue 3 + TypeScript + Vite + Ant Design Vue + Pinia + Monaco Editor + sql.js（WebAssembly）+ ByteMD 構建，無需後端與本地安",
+   "machine_zh": true
   },
   {
    "full_name": "aimeos/aimeos-core",
@@ -14635,7 +16036,36 @@ window.RADAR_DATA = {
     "ecommerce-platform"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Aimeos PHP 電子商務框架，適用於超快速的線上商店、可擴展的市場、複雜的 B2B 應用程式和#gigacommerce",
+   "machine_zh": true
+  },
+  {
+   "full_name": "morpheus65535/bazarr",
+   "url": "https://github.com/morpheus65535/bazarr",
+   "desc": "Bazarr is a companion application to Sonarr and Radarr. It manages and downloads subtitles based on your requirements. You define your preferences by TV show or movie and Bazarr takes care of everything for you.",
+   "lang": "Python",
+   "stars": 4497,
+   "pushed_at": "2026-12-15T06:00:50Z",
+   "created_at": "2017-04-12T22:38:06Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "download-subtitles",
+    "episodes",
+    "movie",
+    "radarr",
+    "series",
+    "sonarr"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Bazarr 是 Sonarr 和 Radarr 的配對應用程式。它根據您的要求管理和下載字幕。您可以透過電視節目或電影來定義您的偏好，Bazarr 會為您處理一切。",
+   "machine_zh": true
   },
   {
    "full_name": "muety/wakapi",
@@ -14662,7 +16092,8 @@ window.RADAR_DATA = {
     "wakatime"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "📊 一個極簡的、自架的 WakaTime 相容後端，用於編碼統計",
+   "machine_zh": true
   },
   {
    "full_name": "water8394/flink-recommandSystem-demo",
@@ -14690,7 +16121,8 @@ window.RADAR_DATA = {
     "recommand"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": ":helicopter::rocket:基於Flink實現的商品即時推薦系統。 flink統計商品熱度，放入redis緩存，分析日誌訊息，將畫像標籤和即時記錄放入Hbase。在用戶發起推薦請求後，根據用戶畫像重排序熱度榜，並結合協同過濾和標籤兩個推薦模組為新生成的榜單的每一個產品添加關聯產品，最後返回新的用戶列表。",
+   "machine_zh": true
   },
   {
    "full_name": "XinaTian/MROffice",
@@ -14720,7 +16152,8 @@ window.RADAR_DATA = {
     "cursor"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "MR Office 現在是 MRNote 的一部分 → github.com/mrnote-ai/MRNote。最接近 Microsoft Office 的開源編輯器（文件、電子表格、簡報、PDF、程式碼）繼續使用 MRNote AI 工作區：筆記本、畫布、資料庫、日曆。 Copilot 編輯真實的 Word、Excel 和 PowerPoint fi",
+   "machine_zh": true
   },
   {
    "full_name": "tensorflow/probability",
@@ -14748,7 +16181,8 @@ window.RADAR_DATA = {
     "probabilistic-programming"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "TensorFlow 中的機率推理與統計分析",
+   "machine_zh": true
   },
   {
    "full_name": "Moataz-Elmesmary/Data-Science-Roadmap",
@@ -14776,7 +16210,8 @@ window.RADAR_DATA = {
     "data-engineering"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "從 A 到 Z 的數據科學路線圖",
+   "machine_zh": true
   },
   {
    "full_name": "jinchenma94/bazi-skill",
@@ -14884,7 +16319,8 @@ window.RADAR_DATA = {
     "ecommerce"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一個基於 .NET 建構的簡單、跨平台、模組化電子商務系統",
+   "machine_zh": true
   },
   {
    "full_name": "klinecharts/KLineChart",
@@ -14983,7 +16419,8 @@ window.RADAR_DATA = {
     "userscript"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "《專 業 團 隊》🕺🏿 🕺🏿 🕺🏿 🕺🏿 ⚰️🕺🏿 🕺🏿 🕺DN🏿🕺 腳本 🏿 🕺🏿 🕺DN🏿 靈魂油腳本 🏿 FireFox | CSDN 頁面浮窗廣告完全過濾淨化 | 國服最強 CSDN 綠化腳本",
+   "machine_zh": true
   },
   {
    "full_name": "AllenDowney/ThinkStats2",
@@ -15008,7 +16445,8 @@ window.RADAR_DATA = {
     "textbook"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Think Stats 第二版的文字和支援程式碼",
+   "machine_zh": true
   },
   {
    "full_name": "ZToolsCenter/ZTools",
@@ -15028,7 +16466,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "An open-source implementation of uTools, a high-performance, scalable application launcher and plugin platform | Supports macOS and Windows, 一個高效能、可擴展的應用啟動器和插件平台 uTools 的開源實作 | 支援 macOS 和 Windows",
+   "machine_zh": true
   },
   {
    "full_name": "modelcontextprotocol/rust-sdk",
@@ -15162,7 +16601,37 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "此插件可用於CSDN/知乎/腳本之家/博客園/掘金等網站,一鍵下載文章html或markdown文件;實現無需登錄一鍵複製代碼;支持選中代碼;或代碼右上角按鈕的一鍵複製;解除關注博主即可閱讀全文提示;去除登錄彈窗;去除跳轉APP彈窗.",
+   "machine_zh": true
+  },
+  {
+   "full_name": "microfeed/microfeed",
+   "url": "https://github.com/microfeed/microfeed",
+   "desc": "an agentic cms self-hosted on cloudflare, for podcasts, blogs, photos, videos, documents, and curated urls.",
+   "lang": "TypeScript",
+   "stars": 4155,
+   "pushed_at": "2026-12-05T02:49:17Z",
+   "created_at": "2020-05-25T03:50:26Z",
+   "keywords": [
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "agentic-cms",
+    "agentic-workflow",
+    "cloudflare",
+    "cloudflare-d1",
+    "cloudflare-queues",
+    "cloudflare-r2"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "一個在 cloudflare 上自架的代理 cms，用於播客、部落格、照片、影片、文件和精選 URL。",
+   "machine_zh": true
   },
   {
    "full_name": "frappe/crm",
@@ -15246,6 +16715,37 @@ window.RADAR_DATA = {
    "desc_zh": "一款「靈魂驅動」的 AI 代理程式，具備強化的權限管控機制、代幣（token）用量預算控管，並支援多種通路存取，可透過命令列、Telegram 等方式全天候（24/7）運作。"
   },
   {
+   "full_name": "Vincentwei1021/anything2explainer",
+   "url": "https://github.com/Vincentwei1021/anything2explainer",
+   "desc": "Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.",
+   "lang": "TypeScript",
+   "stars": 4097,
+   "pushed_at": "2026-12-14T07:24:38Z",
+   "created_at": "2026-09-08T17:19:54Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Codex",
+    "Claude",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "ai-video",
+    "claude-code",
+    "claude-code-skill",
+    "codex"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "一款 Claude Code / Codex 技能，輸入任何主題就能自動產出黑底動態圖解說明影片，內含 AI 語音旁白、字幕與章節進度條，支援中英文，整部影片的畫面都是用 Remotion（程式碼產生動畫的工具）繪製而成。"
+  },
+  {
    "full_name": "OpenCSGs/csghub",
    "url": "https://github.com/OpenCSGs/csghub",
    "desc": "CSGHub is a brand-new open-source platform for managing LLMs, developed by the OpenCSG team. It offers both open-source and on-premise/SaaS solutions, with features comparable to Hugging Face. Gain full control over the lifecycle of LLMs, datasets, and agents, with Python SDK compatibility with Hugg",
@@ -15299,7 +16799,8 @@ window.RADAR_DATA = {
     "dsh"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 攬盡萬象（桌面版） —— 致力於讓數百個DSH插件和諧共存",
+   "machine_zh": true
   },
   {
    "full_name": "corda/corda",
@@ -15324,7 +16825,8 @@ window.RADAR_DATA = {
     "kotlin"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Corda 是一個開源區塊鏈項目，從一開始就為商業而設計。只有 Corda 允許您建立可互通的區塊鏈網絡，並在嚴格隱私的情況下進行交易。 Corda 的智慧合約技術讓企業直接進行有價值的交易。",
+   "machine_zh": true
   },
   {
    "full_name": "OpenWebGAL/WebGAL",
@@ -15378,7 +16880,8 @@ window.RADAR_DATA = {
     "google-maps-reviews-scraper-python"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "谷歌地圖抓取工具和潛在客戶生成工具。 Extract 50+ data points including business emails, phone numbers, and social profiles. Includes enrichment features, API access, and a generous free plan with 200 searches/month.",
+   "machine_zh": true
   },
   {
    "full_name": "inovector/mixpost",
@@ -15433,7 +16936,8 @@ window.RADAR_DATA = {
     "burpsuite-tools"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "有關burpsuite的插件(非商店),文章以及使用技巧的收集(此項目不再提供burpsuite破解文件,如需要請在博客mrxn.net下載)---Collection of burpsuite plugins (non-stores), articles and tips for using Burpsuite, no crack version file crack version file",
+   "machine_zh": true
   },
   {
    "full_name": "anmol098/waka-readme-stats",
@@ -15461,7 +16965,8 @@ window.RADAR_DATA = {
     "wakatime"
    ],
    "section": "established",
-   "desc_zh": "此 GitHub 操作有助於將很酷的開發指標添加到您的 github 設定檔自述文件中"
+   "desc_zh": "此 GitHub 操作有助於將很酷的開發指標添加到您的 github 設定檔自述文件中",
+   "machine_zh": true
   },
   {
    "full_name": "Jon-Becker/prediction-market-analysis",
@@ -15489,7 +16994,7 @@ window.RADAR_DATA = {
     "prediction-markets"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "收集和整理預測市場的資料，方便研究不同事件的價格與市場預期如何變動。不構成投資建議。"
   },
   {
    "full_name": "leaperone/MultiPost-Extension",
@@ -15571,7 +17076,7 @@ window.RADAR_DATA = {
     "streamlit"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "在電腦上記錄螢幕內容，讓你之後能搜尋曾看過的畫面。使用前要先考慮畫面中的私人資料。"
   },
   {
    "full_name": "Mouseww/anything-analyzer",
@@ -15600,7 +17105,8 @@ window.RADAR_DATA = {
     "blackbox-testing"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "全能協定分析工具：瀏覽器抓包 + MITM 代理 + 指紋偽裝 + AI 分析 + MCP Server 無縫對接 AI Agent/IDE | All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI 零 spoofing & MMers CP )",
+   "machine_zh": true
   },
   {
    "full_name": "openai/mcpfs",
@@ -15647,7 +17153,8 @@ window.RADAR_DATA = {
     "python"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Python 可视化分析器",
+   "machine_zh": true
   },
   {
    "full_name": "ericosiu/ai-marketing-skills",
@@ -15720,7 +17227,36 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": "用於人工智慧驅動的資料存取和工具整合的官方 Microsoft MCP（模型上下文協定）伺服器實作目錄"
+   "desc_zh": "用於人工智慧驅動的資料存取和工具整合的官方 Microsoft MCP（模型上下文協定）伺服器實作目錄",
+   "machine_zh": true
+  },
+  {
+   "full_name": "TomBursch/kitchenowl",
+   "url": "https://github.com/TomBursch/kitchenowl",
+   "desc": "KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping list before you go shopping. You can also create recipes and add items based on what you want to cook.",
+   "lang": "Dart",
+   "stars": 3934,
+   "pushed_at": "2026-11-30T00:02:14Z",
+   "created_at": "2021-02-03T08:39:06Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "android",
+    "cross-platform",
+    "expense-tracker",
+    "flutter",
+    "grocery-list",
+    "ios"
+   ],
+   "category": "life",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "KitchenOwl 是一個自架的雜貨清單和食譜管理器。後端使用 Flask 製作，前端使用 Flutter 製作。在購物前輕鬆將商品添加到您的購物清單中。您還可以創建食譜並根據您想要烹飪的內容添加項目。",
+   "machine_zh": true
   },
   {
    "full_name": "swar/nba_api",
@@ -15748,7 +17284,7 @@ window.RADAR_DATA = {
     "jupyter-notebooks"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用程式向 NBA 官網的資料介面取得籃球資訊，方便把比賽或球員資料帶進自己的分析流程。"
   },
   {
    "full_name": "whiteguo233/OpenBiliClaw",
@@ -15776,7 +17312,8 @@ window.RADAR_DATA = {
     "deepseek-harness"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "你的全網內容推薦 Personal Agent：開源、跑在你自己電腦上，持續理解你，替你從 B站、小紅書、抖音、YouTube、X、知乎、Reddit 等 14 個平台和任何網站找值得看的內容（支援 DeepSeek Harness 插件）。 | Your personal agent for content recommendation across the web: open source, runs on your machine, learns who you are, and finds what's worth your time across 14 platforms.",
+   "machine_zh": true
   },
   {
    "full_name": "dathere/qsv",
@@ -15804,7 +17341,7 @@ window.RADAR_DATA = {
     "dcat"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用來整理原始資料的工具箱，適合要把格式不一的資料處理成可供分析內容的人。"
   },
   {
    "full_name": "erkamyaman/unslop-anything",
@@ -15833,7 +17370,8 @@ window.RADAR_DATA = {
     "ai-slop"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "您的應用程式看起來是人工智慧生成的。文森特·梵高注意到了。 An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+   "machine_zh": true
   },
   {
    "full_name": "clipy-recorder/clipy",
@@ -15851,9 +17389,10 @@ window.RADAR_DATA = {
     "Codex",
     "Claude",
     "Plugin",
-    "MCP"
+    "MCP",
+    "內容製作"
    ],
-   "category": "eco",
+   "category": "create",
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [
     "agent-readable",
@@ -15885,7 +17424,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "白霜拼音：蒹葭蒼蒼，白露為霜。白霜拼音使用高品質語料，進行分詞，重新統計字頻、詞頻，歸一化，打造純淨、詞頻準確、智慧的詞庫。白霜詞庫是目前rime方案下最好的開源字庫，經評測準確性已經不輸於商業輸入法。在墨奇輸入法內置，歡迎使用。",
+   "machine_zh": true
   },
   {
    "full_name": "pimcore/pimcore",
@@ -15912,7 +17452,36 @@ window.RADAR_DATA = {
     "data-management"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "開放核心資料和體驗管理平台的核心架構（PIM、MDM、CDP、DAM、DXP/CMS 和數位商務）",
+   "machine_zh": true
+  },
+  {
+   "full_name": "domoticz/domoticz",
+   "url": "https://github.com/domoticz/domoticz",
+   "desc": "Free open source home automation system for Linux, Windows, Raspberry Pi. Supports Z-Wave, Zigbee, MQTT, and 150+ devices.",
+   "lang": "C++",
+   "stars": 3857,
+   "pushed_at": "2026-12-15T06:51:58Z",
+   "created_at": "2015-08-15T12:49:39Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "cpp",
+    "domoticz",
+    "dzvents",
+    "energy-monitoring",
+    "home-automation",
+    "html5"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "適用於 Linux、Windows、Raspberry Pi 的免費開源家庭自動化系統。支援 Z-Wave、Zigbee、MQTT 和 150 多個設備。",
+   "machine_zh": true
   },
   {
    "full_name": "fasiondog/hikyuu",
@@ -15940,7 +17509,8 @@ window.RADAR_DATA = {
     "stock"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "專注於策略分析與回測的開源高效能C++/Python量化交易框架 交易模型研發 · 超快引擎 · 高效回測",
+   "machine_zh": true
   },
   {
    "full_name": "crazycodeboy/awesome-flutter-cn",
@@ -15995,7 +17565,8 @@ window.RADAR_DATA = {
     "unity"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "A charting and data visualization library for Unity. Unity資料視覺化圖表插件。",
+   "machine_zh": true
   },
   {
    "full_name": "lunarphp/lunar",
@@ -16022,7 +17593,8 @@ window.RADAR_DATA = {
     "php"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一個開源包，為 Laravel 帶來了現代無頭電子商務功能的強大功能。",
+   "machine_zh": true
   },
   {
    "full_name": "hemansnation/AI-Engineer-Headquarters",
@@ -16050,7 +17622,8 @@ window.RADAR_DATA = {
     "langchain"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於建構故事和模型的科學方法、流程、演算法和系統的集合。",
+   "machine_zh": true
   },
   {
    "full_name": "modelcontextprotocol/java-sdk",
@@ -16076,7 +17649,8 @@ window.RADAR_DATA = {
     "mcp-server"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於模型上下文協定伺服器和客戶端的官方 Java SDK。與 Spring AI 合作維護",
+   "machine_zh": true
   },
   {
    "full_name": "jtablesaw/tablesaw",
@@ -16104,7 +17678,8 @@ window.RADAR_DATA = {
     "dataframe"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Java 資料框架與視覺化函式庫",
+   "machine_zh": true
   },
   {
    "full_name": "fortio/fortio",
@@ -16131,7 +17706,8 @@ window.RADAR_DATA = {
     "http"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Fortio 負載測試庫、命令列工具、進階 echo 伺服器和 go (golang) 中的 Web UI。允許指定一組每秒查詢負載並記錄延遲直方圖和其他有用的統計資料。",
+   "machine_zh": true
   },
   {
    "full_name": "neka-nat/freecad-mcp",
@@ -16215,6 +17791,34 @@ window.RADAR_DATA = {
    "desc_zh": "讓 AI 程式助理協助製作產品宣傳片，涵蓋配樂與畫面調整，可直接指出想修改的畫面區域。"
   },
   {
+   "full_name": "FluidGroup/Brightroom",
+   "url": "https://github.com/FluidGroup/Brightroom",
+   "desc": "📷 A composable image editor using Core Image and Metal.",
+   "lang": "Swift",
+   "stars": 3692,
+   "pushed_at": "2026-12-15T07:14:24Z",
+   "created_at": "2018-10-08T11:44:36Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "coreimage",
+    "editor",
+    "gpu",
+    "hacktoberfest",
+    "image",
+    "instagram"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "📷 使用 Core Image 和 Metal 的可組合影像編輯器。",
+   "machine_zh": true
+  },
+  {
    "full_name": "opensumi/core",
    "url": "https://github.com/opensumi/core",
    "desc": "A framework helps you quickly build AI Native IDE products. MCP Client, supports Model Context Protocol (MCP) tools via MCP server.",
@@ -16240,7 +17844,8 @@ window.RADAR_DATA = {
     "ide"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "框架幫助您快速建立AI Native IDE產品。 MCP 用戶端，透過 MCP 伺服器支援模型上下文協定 (MCP) 工具。",
+   "machine_zh": true
   },
   {
    "full_name": "DEEIX-AI/Winc",
@@ -16267,7 +17872,8 @@ window.RADAR_DATA = {
     "terminal"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "winc 是一個使用 Rust 和 CPUI（我們自己的 UI 工具包）建立的桌面編輯器。它在大約十分之一秒內啟動，在打開大檔案時保持輕便，並立即響應每次擊鍵和滾動。",
+   "machine_zh": true
   },
   {
    "full_name": "arl/statsviz",
@@ -16294,7 +17900,8 @@ window.RADAR_DATA = {
     "live"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "即時視覺化 Go 運行時指標",
+   "machine_zh": true
   },
   {
    "full_name": "mne-tools/mne-python",
@@ -16321,7 +17928,41 @@ window.RADAR_DATA = {
     "magnetoencephalography"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "MNE：Python 中的腦磁圖 (MEG) 和腦電圖 (EEG)",
+   "machine_zh": true
+  },
+  {
+   "full_name": "0xsline/OpenChatCut",
+   "url": "https://github.com/0xsline/OpenChatCut",
+   "desc": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
+   "lang": "TypeScript",
+   "stars": 3628,
+   "pushed_at": "2026-12-13T13:41:18Z",
+   "created_at": "2026-07-15T02:49:42Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Codex",
+    "Claude",
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "agentic-ai",
+    "ai-agent",
+    "ai-video-editor",
+    "capcut",
+    "chatcut"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "開源、本地優先的對話式 AI 影片編輯器，具有專業的多軌時間軸、代理技能、MCP 整合和 Remotion 渲染。",
+   "machine_zh": true
   },
   {
    "full_name": "Snailclimb/interview-guide",
@@ -16349,7 +17990,8 @@ window.RADAR_DATA = {
     "rag"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "基於 Spring Boot 4.1、Java 25、Spring AI 2.0、React、PostgreSQL/pgvector、Redis 和 RustFS 建立的開源 AI 面試平台，支援簡歷智慧分析、模擬面試、語音面試和知識庫 RAG。",
+   "machine_zh": true
   },
   {
    "full_name": "limbopro/Profiles4limbo",
@@ -16375,7 +18017,8 @@ window.RADAR_DATA = {
     "tiktok"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "毒奶自用，懶人設定檔（Quantumult X）：去廣告分流規則、blackmatrix7分流規則，Clash訂閱轉換。",
+   "machine_zh": true
   },
   {
    "full_name": "jstrieb/github-stats",
@@ -16402,7 +18045,8 @@ window.RADAR_DATA = {
     "profile"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為您的個人資料提供更好的 GitHub 統計圖像，還包含來自私人存儲庫的統計信息",
+   "machine_zh": true
   },
   {
    "full_name": "arsduo/koala",
@@ -16479,7 +18123,36 @@ window.RADAR_DATA = {
     "statistics"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "節點和瀏覽器 javascript 的簡單統計",
+   "machine_zh": true
+  },
+  {
+   "full_name": "viliusle/miniPaint",
+   "url": "https://github.com/viliusle/miniPaint",
+   "desc": "online image editor",
+   "lang": "JavaScript",
+   "stars": 3518,
+   "pushed_at": "2026-12-09T21:29:36Z",
+   "created_at": "2013-07-30T14:11:26Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "browser",
+    "canvas",
+    "drawing",
+    "effects",
+    "html5",
+    "layers"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "線上圖像編輯器",
+   "machine_zh": true
   },
   {
    "full_name": "shopware/shopware",
@@ -16506,7 +18179,8 @@ window.RADAR_DATA = {
     "experience-commerce"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Shopware 6 是一個基於 Symfony 框架和 Vue 的開放商務平台，並得到全球社區和 3,100 多個社區擴展的支持",
+   "machine_zh": true
   },
   {
    "full_name": "sarpstar/cinecode",
@@ -16528,6 +18202,34 @@ window.RADAR_DATA = {
    "topics": [],
    "section": "established",
    "desc_zh": "用程式製作不同長度的影片，涵蓋短片、YouTube 長片、廣告與解說影片，適合探索自動化製片流程。"
+  },
+  {
+   "full_name": "wendy7756/AI-Video-Transcriber",
+   "url": "https://github.com/wendy7756/AI-Video-Transcriber",
+   "desc": "Transcribe and summarize videos and podcasts using AI. Open-source, multi-platform, and supports multiple languages.",
+   "lang": "Python",
+   "stars": 3474,
+   "pushed_at": "2026-11-11T04:56:56Z",
+   "created_at": "2025-08-28T06:27:27Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "aitool",
+    "tiktok",
+    "transcribe",
+    "videototext",
+    "youtube"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "使用 AI 轉錄和總結影片和播客。開源、多平台、支援多種語言。",
+   "machine_zh": true
   },
   {
    "full_name": "ithtelab/workbuddy-manager",
@@ -16609,7 +18311,8 @@ window.RADAR_DATA = {
     "architecture"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Ruby 的高階業務邏輯架構。",
+   "machine_zh": true
   },
   {
    "full_name": "Moli-X/Resources",
@@ -16629,7 +18332,8 @@ window.RADAR_DATA = {
    "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "基於QuantumultX，Loon，Surge的配置重寫，腳本，插件",
+   "machine_zh": true
   },
   {
    "full_name": "DIYgod/pinky",
@@ -16685,7 +18389,8 @@ window.RADAR_DATA = {
     "laravel"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "透過電子商務拖放網站產生器和 CMS",
+   "machine_zh": true
   },
   {
    "full_name": "jones2000/HQChart",
@@ -16715,6 +18420,34 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "HQChart：網頁與微信小程式用的股票圖表元件，支援滬深、港股、美股、期貨與數位貨幣的 K 線圖、走勢圖、縮放拖曳、十字光標、畫線工具與籌碼圖，並相容分析家、通達信等指標語法。"
+  },
+  {
+   "full_name": "AIEraDev/Clypra",
+   "url": "https://github.com/AIEraDev/Clypra",
+   "desc": "A hardware-accelerated video editor built on Rust, Tauri v2, and React 19. Sub-10ms frame decoding, GPU-native rendering, and a frame-accurate timeline — all free and open source under MIT.",
+   "lang": "TypeScript",
+   "stars": 3420,
+   "pushed_at": "2026-12-14T22:08:04Z",
+   "created_at": "2026-04-26T14:31:10Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "clypra",
+    "editor",
+    "tauri-app",
+    "tauri-react",
+    "tauri-v2",
+    "video-editor"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "基於 Rust、Tauri v2 和 React 19 構建的硬體加速影片編輯器。低於 10 毫秒的幀解碼、GPU 原生渲染和幀精確的時間軸 — 全部在 MIT 下免費開源。",
+   "machine_zh": true
   },
   {
    "full_name": "AlphaGBM/skills",
@@ -16772,7 +18505,8 @@ window.RADAR_DATA = {
     "frontend"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "結構化複雜 SQL 產生器（SQL Generator）是由程式設計師魚皮開源的純前端線上工具，支援以 JSON 範本以類似函數呼叫與巢狀傳參的方式編寫結構化語句並一鍵產生完整的複雜 SQL，也可作為通用重複程式碼產生器使用。專案針對大數據離線分析、Hive 與 Spark 數倉開發及日常 MySQL 查詢場景，內建靜態參數替換、參數透傳、括號巢狀子查詢解析與視覺化呼叫樹分析功能，有效降低上千行重複 SQL 的維護成本。技術堆疊基於 Vue 3、TypeScript、Vite、Ant Design Vue 與 Monaco Editor 構建，程式碼輕量清晰、重邏輯輕頁面，適合前端開發者學習遞歸解析演算法",
+   "machine_zh": true
   },
   {
    "full_name": "qianyiai/KuroCat",
@@ -16883,7 +18617,8 @@ window.RADAR_DATA = {
     "hacktoberfest"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "ROOT 官方儲存庫：科學地分析、儲存和視覺化大數據",
+   "machine_zh": true
   },
   {
    "full_name": "collectd/collectd",
@@ -16910,7 +18645,8 @@ window.RADAR_DATA = {
     "influxdb-client"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "系統統計收集守護程式。請在此處發送請求請求！",
+   "machine_zh": true
   },
   {
    "full_name": "breeze-project-org/Breeze",
@@ -16937,7 +18673,8 @@ window.RADAR_DATA = {
     "windows"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "使用flutter建構的漫畫閱讀器，透過外掛提供漫畫支援。",
+   "machine_zh": true
   },
   {
    "full_name": "tradytics/eiten",
@@ -16965,7 +18702,8 @@ window.RADAR_DATA = {
     "hedgefund"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適合所有人的統計和演算法投資策略",
+   "machine_zh": true
   },
   {
    "full_name": "NanmiCoder/dsh-agent-teams",
@@ -16992,7 +18730,8 @@ window.RADAR_DATA = {
     "dsh-plugin"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "DeepSeek Harness 的 Agent Teams 多智能體協作插件，支援多個 AI Agent 組成團隊，協同完成複雜任務，實現任務分配、並行執行、成員通訊與團隊合作。 AgentTeams plugin for DeepSeek Harness",
+   "machine_zh": true
   },
   {
    "full_name": "cyberjunky/python-garminconnect",
@@ -17018,7 +18757,8 @@ window.RADAR_DATA = {
     "health"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Garmin Connect 的 Python 3 API 包裝器用於取得統計資料和設定活動",
+   "machine_zh": true
   },
   {
    "full_name": "yokoffing/NextDNS-Config",
@@ -17045,7 +18785,8 @@ window.RADAR_DATA = {
     "blocklist"
    ],
    "section": "established",
-   "desc_zh": "NextDNS（具有進階功能的 DoH 代理程式）的設定指南"
+   "desc_zh": "NextDNS（具有進階功能的 DoH 代理程式）的設定指南",
+   "machine_zh": true
   },
   {
    "full_name": "Immortal-Protocols/lastbook",
@@ -17066,6 +18807,29 @@ window.RADAR_DATA = {
    "topics": [],
    "section": "established",
    "desc_zh": "把知識問答、地圖與影片放在離線環境中使用，內容偏向生存及重建，適合事先整理斷網時可查的資料。"
+  },
+  {
+   "full_name": "Agentchengfeng/chengfeng-videocut-skills",
+   "url": "https://github.com/Agentchengfeng/chengfeng-videocut-skills",
+   "desc": "用 Claude Code Skills 做的视频剪辑 Agent",
+   "lang": "JavaScript",
+   "stars": 3324,
+   "pushed_at": "2026-10-10T11:04:24Z",
+   "created_at": "2026-01-14T22:30:01Z",
+   "keywords": [
+    "Skill",
+    "Claude",
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "用 Claude Code Skills 做的影片剪輯 Agent",
+   "machine_zh": true
   },
   {
    "full_name": "awesto/django-shop",
@@ -17089,7 +18853,8 @@ window.RADAR_DATA = {
     "e-commerce"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "基於 Django 的商店系統",
+   "machine_zh": true
   },
   {
    "full_name": "coddingtonbear/obsidian-local-rest-api",
@@ -17109,7 +18874,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於您的保管庫的安全性 REST API 和模型上下文協定 (MCP) 伺服器。",
+   "machine_zh": true
   },
   {
    "full_name": "hello245m/free-stockdb",
@@ -17138,7 +18904,8 @@ window.RADAR_DATA = {
     "local-first"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "面向 A 股日K、分鐘K與ETF分鐘資料的本地量化引擎，整合增量同步、本地快取、複權、大量查詢、回測與指標計算。",
+   "machine_zh": true
   },
   {
    "full_name": "Alfredredbird/tookie-osint",
@@ -17301,7 +19068,8 @@ window.RADAR_DATA = {
     "statistics"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於從 Google Analytics 檢索頁面瀏覽量和其他資料的 Laravel 套件",
+   "machine_zh": true
   },
   {
    "full_name": "ananthakumaran/paisa",
@@ -17315,9 +19083,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-13T03:47:16Z",
    "created_at": "2022-03-26T14:45:35Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "有線上Demo（demo.paisa.fyi）可先體驗網頁介面，正式使用需要工程師依官方文件（paisa.fyi）自行架設，底層是以複式記帳工具ledger為基礎的個人理財軟體，適合IT背景的人自用記帳，非企業行銷工具。",
    "topics": [
     "ledger",
@@ -17350,7 +19119,8 @@ window.RADAR_DATA = {
     "cookies"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "CookieCloud是一個和自架伺服器同步瀏覽器Cookie和LocalStorage的小工具，支援端對端加密，可設定同步時間間隔。本倉庫包含了插件和伺服器端源碼。 CookieCloud is a small tool for synchronizing browser cookies and LocalStorage with a self-hosted server. It supports end-to-end encryption and allows for setting the synchronization interval. This repository contains",
+   "machine_zh": true
   },
   {
    "full_name": "MiniMax-AI/MFlashKV",
@@ -17370,7 +19140,7 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "讓運算加速器批次讀寫固態硬碟上的小區塊資料，供工程師研究如何在運算過程中安排資料傳輸。"
   },
   {
    "full_name": "glincker/thesvg",
@@ -17398,7 +19168,8 @@ window.RADAR_DATA = {
     "icon-library"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "開放的 SVG 品牌庫：8,000 多個品牌標誌和雲端圖示（AWS、Azure、GCP）作為官方 SVG。透過 npm、CDN、CLI、React、Vue、Svelte、Figma、VS Code、Raycast 和 MCP 搜尋、複製和發布。免費，麻省理工學院，沒有看門人。",
+   "machine_zh": true
   },
   {
    "full_name": "ONLYOFFICE/CommunityServer",
@@ -17425,7 +19196,8 @@ window.RADAR_DATA = {
     "file-sharing"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "免費開源辦公室套件，附企業生產力工具：文件和專案管理、CRM、郵件聚合器。",
+   "machine_zh": true
   },
   {
    "full_name": "LittleSurvival/copymanga-copy20",
@@ -17453,6 +19225,35 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "給 Mihon／Tachiyomi 系列漫畫閱讀 App 使用的中文書源設定，相關社群資訊見專案 README。此類書源多指向未經授權的盜版來源，使用有著作權風險。"
+  },
+  {
+   "full_name": "neavo/LinguaGacha",
+   "url": "https://github.com/neavo/LinguaGacha",
+   "desc": "全能翻译 AGENT Harness · 漫画 游戏 音视频 电子书 · PDF EPUB ASMR MANGA COMIC RPGGAME GALGAME · 一键 · 高质量 · 全格式",
+   "lang": "TypeScript",
+   "stars": 3169,
+   "pushed_at": "2026-12-15T08:11:33Z",
+   "created_at": "2025-02-04T03:51:04Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-agent",
+    "ai-translation",
+    "epub",
+    "epub-translator",
+    "game-translation",
+    "llm"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "全能翻譯 AGENT Harness · 漫畫 遊戲 影音 電子書 · PDF EPUB ASMR MANGA COMIC RPGGAME GALGAME · 一鍵 · 高品質 · 全格式",
+   "machine_zh": true
   },
   {
    "full_name": "Inkloom-art/inkloom",
@@ -17513,6 +19314,34 @@ window.RADAR_DATA = {
    "desc_zh": "AllData 大模型與 AI 數據底座：以數據平台為底座、數據中台為橋樑、機器學習平台為工廠，並提供大模型應用，是整套企業數位化解決方案。需由工程師或 IT 部署，部分採購與社群資訊走商務管道。"
   },
   {
+   "full_name": "LeoNatan/LNPopupController",
+   "url": "https://github.com/LeoNatan/LNPopupController",
+   "desc": "A framework for presenting view controllers as popups of other view controllers, much like the Apple Music and Podcasts apps.",
+   "lang": "Objective-C++",
+   "stars": 3148,
+   "pushed_at": "2026-12-11T14:13:36Z",
+   "created_at": "2015-08-23T04:42:20Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "cocoa-touch",
+    "ios",
+    "lnpopupcontroller",
+    "mac-catalyst",
+    "objective-c",
+    "popup"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "用於將視圖控制器呈現為其他視圖控制器的彈出視窗的框架，很像 Apple Music 和 Podcasts 應用程式。",
+   "machine_zh": true
+  },
+  {
    "full_name": "xnx3/translate",
    "url": "https://github.com/xnx3/translate",
    "desc": "AI i18n, Two lines of js realize automatic html translation. No need to change the page, no language configuration file, no API key, SEO friendly!",
@@ -17559,7 +19388,58 @@ window.RADAR_DATA = {
     "selfhosted"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "天機：洞悉一切，網站分析+正常運作監控+伺服器狀態。不僅僅是另一種 GA 替代方案",
+   "machine_zh": true
+  },
+  {
+   "full_name": "jliljebl/flowblade",
+   "url": "https://github.com/jliljebl/flowblade",
+   "desc": "Video Editor for Linux",
+   "lang": "Python",
+   "stars": 3117,
+   "pushed_at": "2026-12-11T08:28:22Z",
+   "created_at": "2015-04-01T10:49:55Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Linux 影片編輯器",
+   "machine_zh": true
+  },
+  {
+   "full_name": "pluja/anysub",
+   "url": "https://github.com/pluja/anysub",
+   "desc": "Turn audio and video into subtitles with an easy-to-use web UI. Everything runs on your own machine. Formerly Whishper.",
+   "lang": "TypeScript",
+   "stars": 3117,
+   "pushed_at": "2026-12-14T22:50:43Z",
+   "created_at": "2023-08-26T08:34:13Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai",
+    "audio-to-text",
+    "docker",
+    "python",
+    "self-hosted",
+    "selfhosted"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "透過易於使用的 Web UI 將音訊和視訊轉換為字幕。一切都在您自己的機器上運行。前身為威瑟爾。",
+   "machine_zh": true
   },
   {
    "full_name": "AgriciDaniel/claude-blog",
@@ -17666,7 +19546,67 @@ window.RADAR_DATA = {
     "dns-filter"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "使用基於 VPN 的本機 DNS 過濾在 Android 系統範圍內攔截廣告。無需root。沒有數據收集。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "TNT-Likely/BeeCount",
+   "url": "https://github.com/TNT-Likely/BeeCount",
+   "desc": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
+   "lang": "Dart",
+   "stars": 3064,
+   "pushed_at": "2026-12-14T11:57:16Z",
+   "created_at": "2025-09-06T02:15:06Z",
+   "keywords": [
+    "AI",
+    "MCP",
+    "理財",
+    "生活應用"
+   ],
+   "topics": [
+    "accounting",
+    "ai",
+    "android",
+    "bookkeeping",
+    "chinese",
+    "expense-tracker"
+   ],
+   "category": "life",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地優先的跨端記帳 · 自建雲 + iCloud/WebDAV/S3 同步 · AI 記帳 · MCP",
+   "machine_zh": true
+  },
+  {
+   "full_name": "xoseperez/espurna",
+   "url": "https://github.com/xoseperez/espurna",
+   "desc": "Home automation firmware for ESP8266-based devices",
+   "lang": "C++",
+   "stars": 3060,
+   "pushed_at": "2026-10-11T13:59:35Z",
+   "created_at": "2018-01-24T13:26:57Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "automation",
+    "esp8266",
+    "espurna",
+    "firmware",
+    "home",
+    "sonoff"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "適用於基於 ESP8266 的設備的家庭自動化韌體",
+   "machine_zh": true
   },
   {
    "full_name": "shorebirdtech/shorebird",
@@ -17691,7 +19631,39 @@ window.RADAR_DATA = {
     "shorebird"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Flutter 程式碼推送和其他 Flutter 業務工具。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "chengyi-ai/native-subtitle-quote-image",
+   "url": "https://github.com/chengyi-ai/native-subtitle-quote-image",
+   "desc": "视频字幕长图 Agent Skill：台词定位、精确取帧、拼图与逐张质检；原生字幕直接取自画面像素，不做 OCR 重绘",
+   "lang": "Python",
+   "stars": 3045,
+   "pushed_at": "2026-12-09T03:09:04Z",
+   "created_at": "2026-08-16T10:35:30Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Codex",
+    "社群",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "codex",
+    "social-media",
+    "subtitles",
+    "video-processing"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "視訊字幕長圖 Agent Skill：台詞定位、精確取幀、拼圖與逐張質檢；原生字幕直接取自畫面像素，不做 OCR 重繪",
+   "machine_zh": true
   },
   {
    "full_name": "montanaflynn/stats",
@@ -17719,7 +19691,8 @@ window.RADAR_DATA = {
     "science"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一個經過充分測試且全面的 Golang 統計庫包，沒有相依性。",
+   "machine_zh": true
   },
   {
    "full_name": "apptension/saas-boilerplate",
@@ -17746,7 +19719,8 @@ window.RADAR_DATA = {
     "cdk"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "SaaS Boilerplate - 開源且免費的 SaaS 堆疊，可讓您在 React、Django 和 AWS 中更快地建立 SaaS 產品。專注於基本的業務邏輯，而不是編寫可重複的功能！",
+   "machine_zh": true
   },
   {
    "full_name": "rilldata/rill",
@@ -17775,7 +19749,8 @@ window.RADAR_DATA = {
     "data"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於人類和代理的最快的商業智慧工具。",
+   "machine_zh": true
   },
   {
    "full_name": "mrnote-ai/MRNote",
@@ -18096,7 +20071,8 @@ window.RADAR_DATA = {
     "i2p"
    ],
    "section": "established",
-   "desc_zh": "用於線上隱私和安全的 Android 應用程式"
+   "desc_zh": "用於線上隱私和安全的 Android 應用程式",
+   "machine_zh": true
   },
   {
    "full_name": "winshining/nginx-http-flv-module",
@@ -18123,7 +20099,37 @@ window.RADAR_DATA = {
     "h264"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "基於nginx-rtmp-module的媒體串流伺服器。除了nginx-rtmp-module提供的功能外，現在也支援HTTP-FLV、GOP快取、VHosts（一IP多網域）和JSON風格的統計。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "plenaryapp/awesome-rss-feeds",
+   "url": "https://github.com/plenaryapp/awesome-rss-feeds",
+   "desc": "Awesome RSS feeds - A curated list of RSS feeds (and OPML files) used in Recommended Feeds and local news sections of Plenary - an RSS reader, article downloader and a podcast player app for android",
+   "lang": "Shell",
+   "stars": 2927,
+   "pushed_at": "2026-10-05T18:10:28Z",
+   "created_at": "2021-07-01T17:45:31Z",
+   "keywords": [
+    "awesome",
+    "內容製作"
+   ],
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "feed",
+    "opml",
+    "opml-files",
+    "plenary"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Awesome RSS feeds - Plenary 的推薦提要和本地新聞部分中使用的 RSS 提要（和 OPML 文件）的精選列表 - 適用於 Android 的 RSS 閱讀器、文章下載器和播客播放器應用程序",
+   "machine_zh": true
   },
   {
    "full_name": "ZeroLu/awesome-seedance",
@@ -18131,19 +20137,15 @@ window.RADAR_DATA = {
    "desc": "The ultimate collection of high-fidelity Seedance 2.0 prompts and Seedance AI resources. Discover Seedance 2.0 how to use for cinematic film, anime, UGC, social media, meme and advertising. Includes Seedance API guides and advanced video generation workflows.",
    "lang": "Shell",
    "stars": 2922,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
    "pushed_at": "2026-12-15T00:26:21Z",
    "created_at": "2026-02-10T03:17:40Z",
    "keywords": [
     "AI",
     "awesome",
     "社群",
-    "廣告"
+    "廣告",
+    "內容製作"
    ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [
     "ai",
     "how-to-use",
@@ -18152,6 +20154,11 @@ window.RADAR_DATA = {
     "seedance",
     "seedance-2"
    ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
    "desc_zh": "Seedance 2.0（AI 影片生成模型）的高品質提示詞與資源大全：教你產出電影感影片、動漫、UGC、社群素材、迷因和廣告，附 API 指南與進階影片生成流程。"
   },
@@ -18212,7 +20219,8 @@ window.RADAR_DATA = {
     "sponsorblock"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於 Windows、Linux 和 Android 的原生 YouTube 用戶端，內建 SponsorBlock、DeArrow 和 Return YouTube Dislike。无广告，无跟踪。",
+   "machine_zh": true
   },
   {
    "full_name": "Paymenter/Paymenter",
@@ -18239,7 +20247,8 @@ window.RADAR_DATA = {
     "pterodactyl"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "免費開源線上商店託管解決方案",
+   "machine_zh": true
   },
   {
    "full_name": "arkivanov/Decompose",
@@ -18265,7 +20274,65 @@ window.RADAR_DATA = {
     "navigation"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Kotlin 多平台生命週期感知業務邏輯元件（又稱 BLoC），具有路由（導航）和可插拔 UI（Jetpack Compose、SwiftUI、JS React 等）",
+   "machine_zh": true
+  },
+  {
+   "full_name": "ddalcu/mlx-serve",
+   "url": "https://github.com/ddalcu/mlx-serve",
+   "desc": "Native LLM inference server for Apple Silicon. OpenAI + Anthropic API compatible. No Python. Zig backend, Swift frontend macOS app with chat, music, voice, video generation.",
+   "lang": "Zig",
+   "stars": 2887,
+   "pushed_at": "2026-12-15T08:15:51Z",
+   "created_at": "2026-02-17T01:55:20Z",
+   "keywords": [
+    "Claude",
+    "內容製作"
+   ],
+   "topics": [
+    "agent",
+    "anthropic-api",
+    "apple-silicon",
+    "claude-code",
+    "deepseek-v4",
+    "diffusion"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "適用於 Apple Silicon 的本機 LLM 推理伺服器。相容於 OpenAI + Anthropic API。沒有Python。 Zig 後端、Swift 前端 macOS 應用程序，具有聊天、音樂、語音、視訊生成功能。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "martinrotter/rssguard",
+   "url": "https://github.com/martinrotter/rssguard",
+   "desc": "Feed reader (podcast player, basic XMPP client and also Gemini protocol client) which supports RSS/ATOM/JSON and many web-based feed services.",
+   "lang": "C++",
+   "stars": 2870,
+   "pushed_at": "2026-12-15T06:53:42Z",
+   "created_at": "2014-09-11T05:54:40Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "aggregator",
+    "atom",
+    "bazqux",
+    "c-plus-plus",
+    "feed-reader",
+    "feedly"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Feed 閱讀器（Podcast播放器、基本 XMPP 用戶端以及 Gemini 協定用戶端），支援 RSS/ATOM/JSON 和許多基於 Web 的 Feed 服務。",
+   "machine_zh": true
   },
   {
    "full_name": "vuesion/vuesion",
@@ -18321,7 +20388,8 @@ window.RADAR_DATA = {
     "headless-spreadsheet"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "HyperFormula 是一款適用於商業網路應用程式的無頭電子表格。它配備了 400 多個公式、CRUD 操作、撤消重做、剪貼簿支援和排序。",
+   "machine_zh": true
   },
   {
    "full_name": "Minglink/dsh-jailbreak-workflow",
@@ -18352,7 +20420,8 @@ window.RADAR_DATA = {
     "dsh-plugin"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "視覺化破甲製作工作流程---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
+   "machine_zh": true
   },
   {
    "full_name": "vuestorefront/storefront-ui",
@@ -18379,7 +20448,7 @@ window.RADAR_DATA = {
     "storefront-theme"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為 React 和 Vue 提供商店網頁元件，讓開發者不用從頭製作常見的購物介面。"
   },
   {
    "full_name": "nygardk/react-share",
@@ -18436,7 +20505,8 @@ window.RADAR_DATA = {
     "email-extractor"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Free, open-source Google Maps scraper for lead generation. Extract business emails, phone numbers, websites, ratings and social links (Instagram, Facebook, LinkedIn, TikTok, YouTube, X) to CSV.沒有 API 金鑰，在本地運行。 19 分鐘內來自一個家庭 IP 的 2,068 個線索。標記已支付 Meta 或 Googl 費用的人",
+   "machine_zh": true
   },
   {
    "full_name": "lobehub/lobe-icons",
@@ -18492,7 +20562,7 @@ window.RADAR_DATA = {
     "data-extraction"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "透過 MCP 把公開網頁存取功能接到 AI 助理，讓助理在工作流程中取得網站上的公開資訊。"
   },
   {
    "full_name": "kpumuk/meta-tags",
@@ -18598,7 +20668,8 @@ window.RADAR_DATA = {
     "pytorch"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "MLNLP：本倉庫整理人工智慧會議（如 ACL、EMNLP、NAACL、COLING、AAAI、IJCAI、ICLR、NeurIPS、ICML 等）中開源程式碼的論文。",
+   "machine_zh": true
   },
   {
    "full_name": "Ocyss/boss-helper",
@@ -18618,7 +20689,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Boss直聘助手-最佳化UI去除廣告,大量投遞履歷,進階篩選,GPT自動打招呼,多帳號管理...",
+   "machine_zh": true
   },
   {
    "full_name": "kboghdady/youTube_ads_4_pi-hole",
@@ -18693,7 +20765,8 @@ window.RADAR_DATA = {
    "usage": "到專案頁 Releases 區下載安裝檔使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "輕量級 Nginx 存取日誌分析與視覺化面板，提供即時統計、PV 過濾、IP 歸屬地與客戶端解析。",
+   "machine_zh": true
   },
   {
    "full_name": "yimengfan/BDFramework.Core",
@@ -18720,7 +20793,8 @@ window.RADAR_DATA = {
     "hotupdate"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Simple and powerful Unity3d game workflow! 簡單、有效率、高度工業化的商業級unity3d 工作流程。",
+   "machine_zh": true
   },
   {
    "full_name": "shundhammer/qdirstat",
@@ -18747,7 +20821,7 @@ window.RADAR_DATA = {
     "treemap"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "統計電腦中各資料夾的空間用量，幫你找出硬碟容量主要被哪些目錄占用。"
   },
   {
    "full_name": "TNT-Likely/PanWatch",
@@ -18777,7 +20851,29 @@ window.RADAR_DATA = {
     "deepseek"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Portfolio insights, real-time alerts & automated reports.｜與自盤俠：覆蓋 A股/港股/美倉分析、即時提醒報告。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "Diaoul/subliminal",
+   "url": "https://github.com/Diaoul/subliminal",
+   "desc": "Subtitles, faster than your thoughts",
+   "lang": "Python",
+   "stars": 2683,
+   "pushed_at": "2026-11-21T01:18:15Z",
+   "created_at": "2011-07-05T00:24:23Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "字幕，比你的想法更快",
+   "machine_zh": true
   },
   {
    "full_name": "reisxd/TizenTube",
@@ -18833,7 +20929,8 @@ window.RADAR_DATA = {
     "animation"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "3D, VFX and motion graphics engine for AI agents.在 Vulkan 和 Metal 上用 Rust 編寫，可在 GPU 上快速渲染。",
+   "machine_zh": true
   },
   {
    "full_name": "data-infra/cube-studio",
@@ -18860,7 +20957,8 @@ window.RADAR_DATA = {
     "deepseek"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "cubestudio開源雲端原生一站式機器學習/深度學習/大模型AI平台/MaaS/mlops/人工智慧平台/訓推平台，演算法全連結流程，多租戶，算力租賃平台，token中轉，拖曳任務串流pipeline編排，多機多卡分散式訓練，超參搜尋，推理服務，VGPU虛擬化，雲端協同，邊緣運算，自動化標註平台，deepseek等大模型sft微調/獎勵模型/強化學習訓練，vllm/ollama/mindie大模型多機推理，私有知識庫llmops智能體，AI模型市場，支持國產異構算力調度,昇騰/寒武紀/海光/摩爾/沐曦等，支持國產異構算力調度,昇騰/寒武紀/海光/摩爾/沐曦等，支持ib/roce/RDMA",
+   "machine_zh": true
   },
   {
    "full_name": "Zafer-Liu/Data-Analysis-Agent",
@@ -18889,7 +20987,8 @@ window.RADAR_DATA = {
     "datavisualization"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🚀你的私人資料分析助理。透過對話式交互，自動產生視覺化報表與商業洞察，讓數據決策變得像聊天一樣簡單。 🚀 Your personal data analysis assistant. Say goodbye to complex SQL and Excel formulas. An LLM-powered data analysis agent. Chat with your data to drintly generate visualizations and business insights. Making data-drintly generate visualizations and business insights. Making 數據",
+   "machine_zh": true
   },
   {
    "full_name": "pi-hole/web",
@@ -18913,7 +21012,8 @@ window.RADAR_DATA = {
     "pi-hole"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Pi-hole 儀表板用於統計數據等",
+   "machine_zh": true
   },
   {
    "full_name": "margelo/react-native-graph",
@@ -18940,7 +21040,8 @@ window.RADAR_DATA = {
     "charts"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "📈 使用 Skia 建立的 React Native 的漂亮、高效能圖形和圖表",
+   "machine_zh": true
   },
   {
    "full_name": "ulsklyc/yuvomi",
@@ -18954,9 +21055,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-15T07:43:00Z",
    "created_at": "2026-03-24T12:46:14Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "calendar",
@@ -18967,7 +21069,8 @@ window.RADAR_DATA = {
     "household"
    ],
    "section": "established",
-   "desc_zh": "一個家庭而不是許多訂閱。 Yuvomi 是一款自托管家庭计划程序：任务、日历、预算、膳食、购物、健康等都集中在您自己的服务器或 NAS 上的一个 PWA 中。 Docker、Podman、TrueNAS、Umbrel、Unraid、Portainer、家庭助理、YunoHost、Proxmox。沒有追踪，麻省理工學院。"
+   "desc_zh": "一個家庭而不是許多訂閱。 Yuvomi 是一款自托管家庭计划程序：任务、日历、预算、膳食、购物、健康等都集中在您自己的服务器或 NAS 上的一个 PWA 中。 Docker、Podman、TrueNAS、Umbrel、Unraid、Portainer、家庭助理、YunoHost、Proxmox。沒有追踪，麻省理工學院。",
+   "machine_zh": true
   },
   {
    "full_name": "dsphper/lanhu-mcp",
@@ -18996,7 +21099,8 @@ window.RADAR_DATA = {
     "mcp-service"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "⚡ 需求分析效率提升 200%！全球首個為 AI 程式設計時代設計的團隊協作 MCP 伺服器，自動分析需求自動編寫前後端程式碼，下載切圖",
+   "machine_zh": true
   },
   {
    "full_name": "rbonghi/jetson_stats",
@@ -19023,7 +21127,8 @@ window.RADAR_DATA = {
     "jetson-nano"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "📊 用於監視和控制 NVIDIA Jetson [Orin、Xavier、Nano、TX] 系列的簡單軟體包",
+   "machine_zh": true
   },
   {
    "full_name": "guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising",
@@ -19051,7 +21156,35 @@ window.RADAR_DATA = {
     "reinforcement-learning"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於工業搜尋、推薦和廣告的精彩深度學習論文。他們專注於嵌入、匹配、預排名、排名、後排名、相關性、法學碩士和強化學習。請引用我們的論文“工業搜尋引擎、推薦系統和線上廣告中的深度學習排名 -",
+   "machine_zh": true
+  },
+  {
+   "full_name": "vita-epfl/Stable-Video-Infinity",
+   "url": "https://github.com/vita-epfl/Stable-Video-Infinity",
+   "desc": "[ICLR 26 Oral] Stable Video Infinity: Infinite-Length Video Generation with Error Recycling",
+   "lang": "Python",
+   "stars": 2638,
+   "pushed_at": "2026-09-17T06:02:06Z",
+   "created_at": "2025-10-09T10:37:34Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "audio-driven-talking-face",
+    "dance-generation",
+    "end-to-end-filming",
+    "long-video-generation",
+    "video-diffusion-transformers"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "【ICLR 26 Oral】穩定影片無限：帶錯誤回收的無限長度影片生成",
+   "machine_zh": true
   },
   {
    "full_name": "andrew-babo/muse4ai",
@@ -19081,7 +21214,8 @@ window.RADAR_DATA = {
     "cli"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Muse4AI — 開源桌面應用程序，為您的 Muse 帳戶提供持久的 AI 員工（身份、記憶、技能），並讓 Claude、ChatGPT、Cursor 和其他代理通過 MCP、REST 或 CLI 向他們通報情況。本地優先。 Windows + 實驗性 Linux。不隸屬於 Meta。",
+   "machine_zh": true
   },
   {
    "full_name": "Renly1994/xiaotang-daozai",
@@ -19112,6 +21246,27 @@ window.RADAR_DATA = {
    "desc_zh": "在 Windows 桌面集中顯示天氣、電腦效能、藍牙裝置電量、歌詞、行程與待辦，減少切換視窗的次數。"
   },
   {
+   "full_name": "CutWire-Studios/Drift",
+   "url": "https://github.com/CutWire-Studios/Drift",
+   "desc": "Drift is a free, open-source, beginner-friendly desktop video editor built with Qt 6 and FFmpeg.",
+   "lang": "C++",
+   "stars": 2621,
+   "pushed_at": "2026-12-15T08:53:48Z",
+   "created_at": "2026-07-07T11:08:57Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Drift 是一款免費、開源、適合初學者的桌面影片編輯器，使用 Qt 6 和 FFmpeg 建置。",
+   "machine_zh": true
+  },
+  {
    "full_name": "spatie/laravel-sitemap",
    "url": "https://github.com/spatie/laravel-sitemap",
    "desc": "Create and generate sitemaps with ease",
@@ -19137,6 +21292,35 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "Laravel 網站專用套件，讓工程師輕鬆產生 sitemap（網站地圖），是讓搜尋引擎正確收錄網頁的 SEO 基本設定。"
+  },
+  {
+   "full_name": "miantiao-me/hacker-podcast",
+   "url": "https://github.com/miantiao-me/hacker-podcast",
+   "desc": "一个基于 AI 的 Hacker News 中文播客项目，每天自动抓取 Hacker News 热门文章，通过 AI 生成中文总结并转换为播客内容。",
+   "lang": "TypeScript",
+   "stars": 2608,
+   "pushed_at": "2026-12-14T11:39:35Z",
+   "created_at": "2025-02-15T02:38:59Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-workflow",
+    "cloudflare",
+    "cloudflare-workers",
+    "cloudflare-workflows"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "一個基於 AI 的 Hacker News 中文播客項目，每天自動抓取 Hacker News 熱門文章，透過 AI 產生中文總結並轉換為播客內容。",
+   "machine_zh": true
   },
   {
    "full_name": "Sandflow-ai/sand3d",
@@ -19191,7 +21375,8 @@ window.RADAR_DATA = {
     "dsh-plugins"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "VPS Fusion Monster — Server Benchmark (Go Edition) Aims to be the most comprehensive and fastest server benchmarking project, built in Go with zero external dependencies. VPS 融合版伺服器測評項目 · Go 版本 致力於成為最全面且最快速的伺服器化廣告",
+   "machine_zh": true
   },
   {
    "full_name": "JosssphZhou/poki",
@@ -19251,7 +21436,8 @@ window.RADAR_DATA = {
     "docmd"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於人類和人工智慧代理的文檔編譯器。網站、搜尋、AI 上下文和知識格式的一個 Markdown 來源。",
+   "machine_zh": true
   },
   {
    "full_name": "aimeos/aimeos-headless",
@@ -19278,7 +21464,8 @@ window.RADAR_DATA = {
     "ecommerce-platform"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Aimeos 雲端原生、API 優先的電子商務無頭分發基於 Laravel，適用於超快速的線上商店、可擴展的市場、複雜的 B2B 應用程式和 #gigacommerce",
+   "machine_zh": true
   },
   {
    "full_name": "Illyism/seo-skills",
@@ -19310,7 +21497,30 @@ window.RADAR_DATA = {
     "claude-code"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "32 個免費的 Claude Code、Cursor、Codex 和 Antigravity 人工智慧 SEO 技能：技術和頁面 SEO、Google Search Console、GEO/AEO、Ahrefs、DataForSEO 和反向連結。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "91270/MeiamSubtitles",
+   "url": "https://github.com/91270/MeiamSubtitles",
+   "desc": "Emby Server / Jellyfin Server 端字幕插件 ，使用  迅雷影音、 射手网 接口精准匹配视频字幕",
+   "lang": "C#",
+   "stars": 2581,
+   "pushed_at": "2026-09-17T07:16:47Z",
+   "created_at": "2021-07-01T01:20:06Z",
+   "keywords": [
+    "Plugin",
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Emby Server / Jellyfin Server 端字幕外掛程式 ，使用 迅雷影音、 射手網 介面精準搭配視訊字幕",
+   "machine_zh": true
   },
   {
    "full_name": "fengyiqicoder/awesome-fable-5.2",
@@ -19368,6 +21578,34 @@ window.RADAR_DATA = {
    "desc_zh": "透過 MCP 讓 AI 助理查詢中國鐵路 12306 車票資訊，適合規劃行程時比較車次，簡介未提到代購功能。"
   },
   {
+   "full_name": "stupside/castor",
+   "url": "https://github.com/stupside/castor",
+   "desc": "Point it at any web page and it finds the video, transcodes it, and streams it to your TV in real time. It even burns in subtitles.",
+   "lang": "Go",
+   "stars": 2566,
+   "pushed_at": "2026-12-14T19:51:55Z",
+   "created_at": "2026-02-08T10:39:36Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "chromecast",
+    "dlna",
+    "ffmpeg",
+    "golang",
+    "iptv",
+    "live"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "將其指向任何網頁，它就會找到視頻，對其進行轉碼，並將其實時傳輸到您的電視上。它甚至在字幕中燃燒。",
+   "machine_zh": true
+  },
+  {
    "full_name": "sqlpxc/airhand",
    "url": "https://github.com/sqlpxc/airhand",
    "desc": "High-performance, low-latency remote desktop QUIC transport · hardware encoding and decoding · up to 120 fps Windows · macOS · Linux · Android · iOS · browser",
@@ -19385,7 +21623,8 @@ window.RADAR_DATA = {
    "usage": "到專案頁 Releases 區下載安裝檔使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "高性能、低延迟远程桌面 QUIC 传输 · 硬件编码和解码 · 高达 120 fps Windows · macOS · Linux · Android · iOS · 浏览器",
+   "machine_zh": true
   },
   {
    "full_name": "Jakeschincariol/trader-skill",
@@ -19414,7 +21653,8 @@ window.RADAR_DATA = {
     "stock-market"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "克劳德的 11 项技能，包括复制您信任的投资者、关注新闻和国会、根据您的预算调整每笔交易、未经您的同意决不下订单。",
+   "machine_zh": true
   },
   {
    "full_name": "Jxck-S/plane-notify",
@@ -19471,6 +21711,32 @@ window.RADAR_DATA = {
    "desc_zh": "一套 100% 開源的企業級電商系統原始碼，採用新技術架構，同時支援 Java 與 PHP 版本（基於 Spring Boot 3 + Vue 3 + TypeScript），支援 H5、微信小程式、公眾號、iOS、安卓、鴻蒙等多端裝置，主打高效能高併發、容易二次開發；另有分銷系統、線上客服、多商戶多店鋪、多門店、跨境多語言等進階版本。"
   },
   {
+   "full_name": "showlab/Code2Video",
+   "url": "https://github.com/showlab/Code2Video",
+   "desc": "[ICML 2026] Video generation via code",
+   "lang": "Python",
+   "stars": 2542,
+   "pushed_at": "2026-11-17T05:58:12Z",
+   "created_at": "2025-09-29T08:15:44Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "coding",
+    "education",
+    "multi-agent",
+    "video-generation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "[ICML 2026] 透過程式碼產生視頻",
+   "machine_zh": true
+  },
+  {
    "full_name": "InlitX/GymMane",
    "url": "https://github.com/InlitX/GymMane",
    "desc": "Offline gym log for Android. No account, no ads, no internet.",
@@ -19482,9 +21748,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-14T20:29:51Z",
    "created_at": "2026-08-05T12:02:49Z",
    "keywords": [
-    "廣告"
+    "廣告",
+    "生活應用"
    ],
-   "category": "app",
+   "category": "life",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "android",
@@ -19523,7 +21790,8 @@ window.RADAR_DATA = {
     "statistics"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": ":bar_chart: git倉庫的統計分析工具",
+   "machine_zh": true
   },
   {
    "full_name": "Goblinmine/homelab-diagram",
@@ -19550,7 +21818,36 @@ window.RADAR_DATA = {
     "homelab"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "家庭實驗室網路圖的瀏覽器編輯器，了解交換器連接埠、VLAN、伺服器和虛擬機器。描述您的實驗室或讓人工智慧來完成，然後透過拖放進行微調。 C#/Blazor。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "KartikLabhshetwar/better-shot",
+   "url": "https://github.com/KartikLabhshetwar/better-shot",
+   "desc": "Screenshot, screen recording, and video editor for macOS. Native SwiftUI app with capture deck, 75+ customizable shortcuts, URL scheme automation, and self-hosted cloud sharing. Open-source alternative to CleanShot X and Loom.",
+   "lang": "Swift",
+   "stars": 2492,
+   "pushed_at": "2026-10-24T18:22:36Z",
+   "created_at": "2026-01-11T09:39:37Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "annotation-tool",
+    "automation",
+    "capture-tool",
+    "cleanshot-alternative",
+    "cloudflare-r2",
+    "loom-alternative"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "適用於 macOS 的螢幕截圖、螢幕錄製和影片編輯器。原生 SwiftUI 應用程序，具有捕獲平台、75 多個可自訂快捷方式、URL 方案自動化和自託管雲端共享。 CleanShot X 和 Loom 的開源替代品。",
+   "machine_zh": true
   },
   {
    "full_name": "Vespa314/chan.py",
@@ -19578,7 +21875,29 @@ window.RADAR_DATA = {
     "quant"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "開放式的纏論python實現框架，支持形態學/動力學買賣點分析計算，多級別K線聯立，區間套策略，可視化繪圖，多種數據接入，策略開發，交易系統對接；",
+   "machine_zh": true
+  },
+  {
+   "full_name": "endurain-project/endurain",
+   "url": "https://github.com/endurain-project/endurain",
+   "desc": "Endurain is a self-hosted fitness tracking service designed to give users full control over their data and hosting environment",
+   "lang": "Python",
+   "stars": 2461,
+   "pushed_at": "2026-12-15T08:54:12Z",
+   "created_at": "2023-10-26T22:01:52Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [],
+   "category": "life",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Endurain 是一項自架健身追蹤服務，旨在讓使用者完全控制其資料和託管環境",
+   "machine_zh": true
   },
   {
    "full_name": "sol1560/Captae",
@@ -19621,9 +21940,10 @@ window.RADAR_DATA = {
    "created_at": "2025-04-02T07:28:12Z",
    "keywords": [
     "AI",
-    "分析"
+    "分析",
+    "內容製作"
    ],
-   "category": "agent",
+   "category": "create",
    "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
    "topics": [
     "agents",
@@ -19634,7 +21954,8 @@ window.RADAR_DATA = {
     "aipyapp"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "AIWriteX - 微信公眾號全自動AI工具：全網熱搜輿情聚合+趨勢分析+爆款選題+文章採集+一鍵生成排版發布 | AI自動配圖 | 去AI味、過朱雀檢測 | 支持小紅書/百家號/頭條等多平台 | 洗稿短版支持多帳專家 | 支持小紅書/百家號/頭條等多文貼簿 |爆文10w+神器",
+   "machine_zh": true
   },
   {
    "full_name": "danielwh2/sprite-stacking",
@@ -19757,6 +22078,34 @@ window.RADAR_DATA = {
    "desc_zh": "一套整合 Google Search Console 數據與 Claude AI 分析的工具，協助 SEO（搜尋引擎優化）人員快速解讀網站搜尋成效數據。"
   },
   {
+   "full_name": "walterlow/freecut",
+   "url": "https://github.com/walterlow/freecut",
+   "desc": "FreeCut is a professional-grade video editor that runs entirely in your browser. Professional video editing, zero installation. Create stunning videos with multi-track editing, keyframe animations, real-time preview, and high-quality exports.",
+   "lang": "TypeScript",
+   "stars": 2405,
+   "pushed_at": "2026-10-29T11:18:22Z",
+   "created_at": "2025-11-16T15:38:02Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "mediabunny",
+    "open-source",
+    "react",
+    "typescript",
+    "video-editing",
+    "video-editor"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "FreeCut 是一款專業級影片編輯器，完全在瀏覽器中運作。專業影片編輯，零安裝。透過多軌編輯、關鍵影格動畫、即時預覽和高品質匯出來創建令人驚嘆的影片。",
+   "machine_zh": true
+  },
+  {
    "full_name": "stacklok/toolhive",
    "url": "https://github.com/stacklok/toolhive",
    "desc": "ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.",
@@ -19782,7 +22131,8 @@ window.RADAR_DATA = {
     "mcp"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "ToolHive 是一個用於運行和管理模型上下文協定 (MCP) 伺服器的企業級平台。",
+   "machine_zh": true
   },
   {
    "full_name": "xaboy/form-create-designer",
@@ -19810,7 +22160,8 @@ window.RADAR_DATA = {
     "form-create"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "好用的Vue低程式碼視覺化 AI 表單設計器，可以透過拖曳的方式快速建立表單，提高開發者對表單的開發效率。支援PC端和行動端，目前在政務系統、OA系統、ERP系統、電商系統、流程管理等系統中已穩定應用。",
+   "machine_zh": true
   },
   {
    "full_name": "humblemuzzu/dumbtv",
@@ -19837,7 +22188,8 @@ window.RADAR_DATA = {
     "fire-os"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "透過 ADB 消除 Fire TV 中的廣告、追蹤和混亂，無需 root。每一步都可以撤銷。配備自己的開源主螢幕。",
+   "machine_zh": true
   },
   {
    "full_name": "Ashutosh00710/github-readme-activity-graph",
@@ -19864,7 +22216,8 @@ window.RADAR_DATA = {
     "hacktoberfest2021"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "動態產生的活動圖表，顯示您過去 31 天的 GitHub 活動。",
+   "machine_zh": true
   },
   {
    "full_name": "kitsumed/ShizuCallRecorder",
@@ -19891,7 +22244,36 @@ window.RADAR_DATA = {
     "foss"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "ShizuCallRecorder 透過 Shizuku 使 ADB 能夠在非 root 裝置上錄音！免費，無廣告或遙測。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "OpenMOSS/MOSS-Transcribe-Diarize",
+   "url": "https://github.com/OpenMOSS/MOSS-Transcribe-Diarize",
+   "desc": "A 0.9B model for long-form transcription in 50+ languages with speaker diarization, timestamps, and acoustic event awareness",
+   "lang": "Python",
+   "stars": 2343,
+   "pushed_at": "2026-10-21T15:58:22Z",
+   "created_at": "2026-05-13T06:26:37Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "audio",
+    "automatic-speech-recognition",
+    "multilingual",
+    "speaker-diarization",
+    "speech-recognition",
+    "subtitles"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "用於 50 多種語言的長格式轉錄的 0.9B 模型，具有說話者分類、時間戳記和聲學事件感知功能",
+   "machine_zh": true
   },
   {
    "full_name": "FossifyOrg/Calendar",
@@ -19958,9 +22340,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-06T06:52:22Z",
    "created_at": "2026-11-14T07:38:20Z",
    "keywords": [
-    "AI"
+    "AI",
+    "內容製作"
    ],
-   "category": "app",
+   "category": "create",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "ai",
@@ -20028,7 +22411,36 @@ window.RADAR_DATA = {
     "model"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於 Kubernetes 和 OpenShift 的模型上下文協定 (MCP) 伺服器",
+   "machine_zh": true
+  },
+  {
+   "full_name": "PKU-YuanGroup/Helios",
+   "url": "https://github.com/PKU-YuanGroup/Helios",
+   "desc": "[TPAMI 2026🔥] Helios: Real Real-Time Long Video Generation Model",
+   "lang": "Python",
+   "stars": 2306,
+   "pushed_at": "2026-11-01T09:00:35Z",
+   "created_at": "2026-03-02T13:37:00Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "acceleration",
+    "diffusion",
+    "diffusion-model",
+    "diffusion-models",
+    "efficient-tuning",
+    "high-quality"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "[TPAMI 2026🔥] Helios：即時長影片產生模型",
+   "machine_zh": true
   },
   {
    "full_name": "moneymanagerex/moneymanagerex",
@@ -20064,18 +22476,14 @@ window.RADAR_DATA = {
    "desc": "🎬 2000+ curated Seedance 2.0 video generation prompts — cinematic, anime, UGC, ads, meme styles. Includes Seedance API guides, character consistency tips, and advanced video workflows.",
    "lang": "TypeScript",
    "stars": 2294,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
    "pushed_at": "2026-11-28T17:02:06Z",
    "created_at": "2026-02-11T10:15:40Z",
    "keywords": [
     "AI",
     "awesome",
-    "廣告"
+    "廣告",
+    "內容製作"
    ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [
     "ai-video",
     "awesome",
@@ -20084,8 +22492,14 @@ window.RADAR_DATA = {
     "seedance",
     "seedance-2"
    ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🎬 2000 多個精選的 Seedance 2.0 影片產生提示 - 電影、動漫、UGC、廣告、迷因風格。包括 Seedance API 指南、字元一致性提示和進階視訊工作流程。",
+   "machine_zh": true
   },
   {
    "full_name": "PavelGrigoryevDS/awesome-data-analysis",
@@ -20116,7 +22530,8 @@ window.RADAR_DATA = {
     "dashboard"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🚀 500 多個資料分析和資料科學精選資源：Python、SQL、統計、ML、AI、視覺化、備忘單、路線圖、面試準備。適合初學者和專家。",
+   "machine_zh": true
   },
   {
    "full_name": "zhuyansen/new-term-radar",
@@ -20253,7 +22668,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🍭網路從業者的靈感資料庫，無廣告，Github Actions自動偵測網站存取速度",
+   "machine_zh": true
   },
   {
    "full_name": "wx-chevalier/Awesome-Books-Notes",
@@ -20277,7 +22693,29 @@ window.RADAR_DATA = {
     "book"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "彙整電腦科學書籍與部分內容筆記，適合想按主題尋找技術讀物的讀者。"
+  },
+  {
+   "full_name": "czg86389-hub/muse2api",
+   "url": "https://github.com/czg86389-hub/muse2api",
+   "desc": "把 Muse(muse.ai) 逆向封装为 OpenAI 兼容接口，支持对话、文生图、文生视频/图生视频、多账号池轮转与 48h 自动续期。OpenAI-compatible API for Muse.ai with Chat, Image & Video generation.",
+   "lang": "Python",
+   "stars": 2254,
+   "pushed_at": "2026-12-14T04:43:42Z",
+   "created_at": "2026-09-25T14:22:55Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "把 Muse(muse.ai) 逆向封裝為 OpenAI 相容接口，支援對話、文生圖、文生影片/圖生影片、多帳號池輪轉與 48h 自動續期。 OpenAI-compatible API for Muse.ai with Chat, Image & Video generation.",
+   "machine_zh": true
   },
   {
    "full_name": "jiawanlong/Cesium-Examples",
@@ -20305,7 +22743,8 @@ window.RADAR_DATA = {
     "cesiumjs"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "CesiumJS2026年最新Examples，200多個原生範例：自訂紋理、地形開挖、視覺域分析、淹水、緩衝分析、日照分析、方量分析、通透分析、剖面、單體化、視訊融合、視訊投射、雨雪霧、天空盒、場景出圖、體積雲、閃電擴散、單體化、視訊融合、視訊投射、雨雪霧、天空盒、場景出圖、體積雲、閃電擴散、視覺化物壁波、水鏡擎、克里金、海流、大數據視覺化、座標轉換、相機、飛行漫遊、瓦片加載、xyz、tms、wms、wmts、天地圖、高德、百度、wkt、shp、geojson、pbf、地形、entity、模型、海量聚合、Primitive、數據、數據、czojson、pbf、地形、entity、模型、海量聚合、Primitive、數據、數據、cz 。",
+   "machine_zh": true
   },
   {
    "full_name": "NeoFreeBird/app",
@@ -20329,7 +22768,36 @@ window.RADAR_DATA = {
     "twitter"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "經過修改的 Twitter 應用程序，具有品牌恢復、BHTwitter 和其他 QoL 修改。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "HKUDS/VideoAgent",
+   "url": "https://github.com/HKUDS/VideoAgent",
+   "desc": "[EMNLP2026] \"VideoAgent: All-in-One Agentic Framework for Video Understanding and Editing, and Remaking\"",
+   "lang": "Python",
+   "stars": 2235,
+   "pushed_at": "2026-12-14T13:35:06Z",
+   "created_at": "2025-07-16T11:35:25Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "agents",
+    "audio-editing",
+    "audio-understanding",
+    "llm-agents",
+    "notebooklm",
+    "podcast"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "[EMNLP2026]“VideoAgent：用於視訊理解、編輯和重製的一體化代理框架”",
+   "machine_zh": true
   },
   {
    "full_name": "kejichangqing/QingMusic",
@@ -20349,7 +22817,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "青聽音樂-免費無廣告的本地音樂播放器。",
+   "machine_zh": true
   },
   {
    "full_name": "QwinkleTee/fastsh",
@@ -20389,7 +22858,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "GIF 工廠：以風格製作像素、人物與寵物、黏土吉祥物、光柵卡與動態海報的 GIF Skill。",
+   "machine_zh": true
   },
   {
    "full_name": "daodao97/chatmcp",
@@ -20416,7 +22886,8 @@ window.RADAR_DATA = {
     "mcp-client"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "ChatMCP 是一個實作模型上下文協定 (MCP) 的 AI 聊天用戶端。",
+   "machine_zh": true
   },
   {
    "full_name": "mop-tracker/mop",
@@ -20443,7 +22914,8 @@ window.RADAR_DATA = {
     "stock-market"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "駭客的股市追蹤器。",
+   "machine_zh": true
   },
   {
    "full_name": "orico/www.mlcompendium.com",
@@ -20473,7 +22945,8 @@ window.RADAR_DATA = {
     "machine-learning"
    ],
    "section": "established",
-   "desc_zh": "AI Compendium（以前稱為 ML Compendium）匯集了機器學習 (ML) 和深度學習的資源和解釋，從業務問題到資料、人工智慧、工程和產品。"
+   "desc_zh": "AI Compendium（以前稱為 ML Compendium）匯集了機器學習 (ML) 和深度學習的資源和解釋，從業務問題到資料、人工智慧、工程和產品。",
+   "machine_zh": true
   },
   {
    "full_name": "jar-analyzer/jar-analyzer",
@@ -20501,7 +22974,8 @@ window.RADAR_DATA = {
     "java-decompiler"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Jar Analyzer - 一個 JAR 套件 GUI 分析工具，內建 AI 助手協助分析，支援 JAR DIFF 分析，方法呼叫關係搜索，方法呼叫鏈 DFS 演算法分析，模擬 JVM 的污點分析驗證 DFS 結果，字串搜尋，Java Web 元件入口分析，CFG 程式分析，JVM 堆疊程式分析，自訂表達式搜尋",
+   "machine_zh": true
   },
   {
    "full_name": "LawnchairLauncher/lawnicons",
@@ -20549,7 +23023,8 @@ window.RADAR_DATA = {
     "marketing-automation"
    ],
    "section": "established",
-   "desc_zh": "開源自於託管電子郵件行銷。以一小部分成本管理您自己的新聞通訊。"
+   "desc_zh": "開源自於託管電子郵件行銷。以一小部分成本管理您自己的新聞通訊。",
+   "machine_zh": true
   },
   {
    "full_name": "DEEIX-AI/cpui",
@@ -20603,7 +23078,8 @@ window.RADAR_DATA = {
     "ipv4"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "每天自動更新IPTV直播來源，支援IPV4/IPV6雙堆疊存取！自訂頻道，高品質直播源，❌不含廣告。 Automatically update IPTV live streaming sources every day, supporting IPV4/IPV6 dual stack access! Custom channels, high-quality live streaming sources, ❌ Does not contain advertisements.",
+   "machine_zh": true
   },
   {
    "full_name": "VaneAi888/vane-gpt-image-skills",
@@ -20645,7 +23121,39 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "複合多AI智能體股票團隊分析盯盤系統，基於多個ai智能體，模擬證券分析師團隊分析過程，提供全方位的股票投資分析和決策建議，新增遊資龍虎榜跟踪分析、板塊預警輪動分析，支持批量多線程分析，支持實時監測關鍵點位，發送警報信息，預留，miniqmt接口，支持量化交易，真正做到了幫助你炒股。下方測試網站請填入deepseek臨時key，測試完請刪除，否則有外洩風險。注意：測試雲端服務存取過多，資料來源有可能會拒絕，如需使用，請部署本機。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "Ebony-Vinyl/EAC-design-world",
+   "url": "https://github.com/Ebony-Vinyl/EAC-design-world",
+   "desc": "DeepSeek Harness 本地视频制作与设计插件：多轨剪辑、模板与设计体系、原生预览画布和真实文件导出",
+   "lang": "JavaScript",
+   "stars": 2145,
+   "pushed_at": "2026-12-05T20:03:10Z",
+   "created_at": "2026-10-17T06:46:19Z",
+   "keywords": [
+    "AI",
+    "Plugin",
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-design",
+    "ai-video",
+    "content-creation",
+    "cordis-plugin",
+    "deepseek",
+    "deepseek-harness"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "DeepSeek Harness 本地影片製作與設計外掛：多軌剪輯、範本與設計體系、原生預覽畫布和真實檔案匯出",
+   "machine_zh": true
   },
   {
    "full_name": "jundizhou/easy-stock",
@@ -20674,7 +23182,8 @@ window.RADAR_DATA = {
     "desktop-app"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "A股 AI 投研",
+   "machine_zh": true
   },
   {
    "full_name": "Jasonzhu1207/ZenConverter",
@@ -20701,7 +23210,7 @@ window.RADAR_DATA = {
     "ffmpeg"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "在 Android 裝置本機轉換檔案格式，適合想直接在手機上處理檔案的人。"
   },
   {
    "full_name": "ThreatDefence/agentic-attack-detections",
@@ -20728,7 +23237,8 @@ window.RADAR_DATA = {
     "detection-engineering"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "AI 代理攻擊框架的偵測規則、IOC 和隨機雲誘餌：ARTEX、Cairn、PentAGI、HexStrike、CyberStrikeAI、Strix、Hermes Agent、Agent Zero、RedAmon、Xalgorix、Pentest Swarm AI。 KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.誘餌",
+   "machine_zh": true
   },
   {
    "full_name": "qusong0627/QuantMind",
@@ -20760,6 +23270,35 @@ window.RADAR_DATA = {
    "desc_zh": "QuantMind（量化大腦）是一套開源的 AI 量化交易平台，整合微軟 Qlib 框架、因子自動演化與多種機器學習/深度學習模型，提供超過 300 維度的因子挖掘、高速回測、即時輿情分析，並可串接通達信看盤軟體，支援 A股、港股、美股、期貨與區塊鏈市場；採 Docker 一鍵私有化部署、資料留在本機，可免費商用。不構成投資建議。"
   },
   {
+   "full_name": "BetaStreetOmnis/xhs_ai_publisher",
+   "url": "https://github.com/BetaStreetOmnis/xhs_ai_publisher",
+   "desc": "AI-powered Xiaohongshu/Rednote content creation and publishing tool with PyQt desktop UI, FastAPI service, login-state reuse, preview publish, and automated browser workflows.",
+   "lang": "Python",
+   "stars": 2100,
+   "pushed_at": "2026-11-03T06:00:19Z",
+   "created_at": "2024-11-10T08:48:20Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai",
+    "automation",
+    "fastapi",
+    "playwright",
+    "pyqt5",
+    "rednote"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "基於 AI 的小紅書/Rednote 內容建立和發布工具，具有 PyQt 桌面 UI、FastAPI 服務、登入狀態重複使用、預覽發布和自動化瀏覽器工作流程。",
+   "machine_zh": true
+  },
+  {
    "full_name": "prometheus-community/elasticsearch_exporter",
    "url": "https://github.com/prometheus-community/elasticsearch_exporter",
    "desc": "Elasticsearch stats exporter for Prometheus",
@@ -20782,7 +23321,37 @@ window.RADAR_DATA = {
     "prometheus"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Prometheus 的 Elasticsearch 統計資料匯出器",
+   "machine_zh": true
+  },
+  {
+   "full_name": "CaviraOSS/PageLM",
+   "url": "https://github.com/CaviraOSS/PageLM",
+   "desc": "PageLM is a community driven version of NotebookLM & a education platform that transforms study materials into interactive resources like quizzes, flashcards, notes, and podcasts.",
+   "lang": "TypeScript",
+   "stars": 2088,
+   "pushed_at": "2026-12-14T16:34:59Z",
+   "created_at": "2025-08-31T16:17:31Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai",
+    "docker",
+    "edtech",
+    "education",
+    "flashcards",
+    "javascript"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "PageLM 是 NotebookLM 的社群驅動版本，也是一個教育平台，將學習材料轉化為測驗、抽認卡、筆記和播客等互動資源。",
+   "machine_zh": true
   },
   {
    "full_name": "liangdabiao/ecom-details-image",
@@ -20809,7 +23378,8 @@ window.RADAR_DATA = {
     "skills"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一個面向workbuddy / Codex 等agent 的跨境電商和國內電商通用視覺創作 Skill。我精選25個高品質案例，涵蓋純色底產品主圖、場景化生活圖、平鋪圖、電商詳情圖、真實場景等等，全部配完整提示詞，都可以利用 GPT-Image-2 、Seedream 5.5 API產生最終效果。一鍵生成電商相關圖！輸入產品圖片與需求描述，自動產生完整的電商主圖、詳情頁圖片、社媒推廣圖、直播間場景圖等全套視覺素材。 與眾不同之處是：**Campaign Style Lock** 機制 和 **強推廣** 和 **重視轉換效果**。",
+   "machine_zh": true
   },
   {
    "full_name": "ch6vip/novel-sound",
@@ -20836,7 +23406,8 @@ window.RADAR_DATA = {
     "linux"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "「什錦鋪」免費開源的內容聚合客戶端：小說、短劇、漫劇、聽書、漫畫一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 無廣告",
+   "machine_zh": true
   },
   {
    "full_name": "oxylabs/how-to-scrape-amazon-prices",
@@ -20863,7 +23434,8 @@ window.RADAR_DATA = {
     "scraper-api"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "使用 Python 和 Oxylabs 電子商務 Scraper API 從亞馬遜提取暢銷商品、搜尋結果和目前可用交易的程式碼。",
+   "machine_zh": true
   },
   {
    "full_name": "Trystan-SA/product-engineer-skills",
@@ -20907,7 +23479,70 @@ window.RADAR_DATA = {
    "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於 MiniMax-H3 的裸機 C++20/CUDA 推理引擎 — 比 ComfyUI 快 81%、3 GB VRAM 串流、原生 4–16 MP 靜態影像、FL2VA 和無解碼器 pi-H3 1.5",
+   "machine_zh": true
+  },
+  {
+   "full_name": "leofan90/Awesome-World-Models",
+   "url": "https://github.com/leofan90/Awesome-World-Models",
+   "desc": "A comprehensive list of papers for the definition of World Models and using World Models for General Video Generation, Embodied AI, and Autonomous Driving, including papers, codes, and related websites.",
+   "lang": "Python",
+   "stars": 2076,
+   "pushed_at": "2026-12-15T06:19:25Z",
+   "created_at": "2024-11-09T09:25:32Z",
+   "keywords": [
+    "AI",
+    "awesome",
+    "內容製作"
+   ],
+   "topics": [
+    "artificial-intelligence",
+    "autonomous-driving",
+    "awesome",
+    "deep-learning",
+    "embodied-ai",
+    "future-prediction"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "有關世界模型定義以及使用世界模型進行通用視頻生成、嵌入式人工智慧和自動駕駛的論文的完整列表，包括論文、程式碼和相關網站。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "szczyglis-dev/py-gpt",
+   "url": "https://github.com/szczyglis-dev/py-gpt",
+   "desc": "Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Perplexity, and more - chat, agents, tools, MCP, plugins, RAG, vision, voice, image and video generation, speech synthesis and speech recognition, web search, memory, presets, canvas, assistants, themes, computer use. Windo",
+   "lang": "Python",
+   "stars": 2059,
+   "pushed_at": "2026-10-06T02:37:46Z",
+   "created_at": "2023-04-09T23:48:06Z",
+   "keywords": [
+    "AI",
+    "Claude",
+    "Plugin",
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "agents",
+    "ai",
+    "ai-assistant",
+    "artificial-intelligence",
+    "autonomous-agent",
+    "chatbot"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "由 GPT、Gemini、Claude、Grok、Ollama、DeepSeek、Perplexity 等提供支援的桌面 AI 助理 - 聊天、代理、工具、MCP、插件、RAG、視覺、語音、圖像和視訊生成、語音合成和語音識別、網路搜尋、記憶體、預設、畫布、助理、主題、電腦使用。溫多",
+   "machine_zh": true
   },
   {
    "full_name": "kubai087/kubai-icons",
@@ -20937,7 +23572,7 @@ window.RADAR_DATA = {
     "claude-skill"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "讓 AI 程式助理依相同風格繪製動態圖示，方便維持整套應用程式介面的視覺一致性。"
   },
   {
    "full_name": "simonlin1212/global-stock-data",
@@ -20967,7 +23602,8 @@ window.RADAR_DATA = {
     "finra"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "美股與全球市場資料工具包（給 AI 程式設計助理使用）：官方來源優先、零鑑權、標註合規等級 | US & global market data for AI coding assistants — zero-auth, official sources. CBOE options, FINRA shorts, SEC filings & 13F, 13. yields, CPI/GDP nowcasts, BLS macro, Taiwan, energy. 18 layers,",
+   "machine_zh": true
   },
   {
    "full_name": "likeyun/liKeYun_ylb",
@@ -20987,7 +23623,8 @@ window.RADAR_DATA = {
    "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "引流寶致力於為個人、團隊提供基於微信私域流量的推廣、引流的效率工具。可減輕人力，有效降低資源損失、流量流失的幾率。引流寶完全開源，免費，可商用、可任意二次開發。引流寶可以輔助你更好地進行行銷活動推廣！降低營運成本，提高工作效率，取得更多資源。",
+   "machine_zh": true
   },
   {
    "full_name": "Forward-Future/scarlet",
@@ -20995,19 +23632,21 @@ window.RADAR_DATA = {
    "desc": "Scarlet is an AI video editor for macOS and Windows.",
    "lang": "TypeScript",
    "stars": 2040,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
    "pushed_at": "2026-12-15T07:43:49Z",
    "created_at": "2026-11-13T17:02:31Z",
    "keywords": [
-    "AI"
+    "AI",
+    "內容製作"
    ],
-   "category": "dev",
-   "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
    "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Scarlet 是一款適用於 macOS 和 Windows 的 AI 影片編輯器。",
+   "machine_zh": true
   },
   {
    "full_name": "jsdecena/laracom",
@@ -21034,7 +23673,8 @@ window.RADAR_DATA = {
     "laravel"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Laravel 免费电子商务软件",
+   "machine_zh": true
   },
   {
    "full_name": "Hamza417/Inure",
@@ -21062,7 +23702,8 @@ window.RADAR_DATA = {
     "c"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "优雅而美丽的高级 Android 应用程序管理器，支持 Root 和 Shizuku，内置终端、分析、病毒总数、反膨胀、统计和各种其他功能，带有自定义主题引擎，采用纯自定义 UI 设计和可复制构建开发。",
+   "machine_zh": true
   },
   {
    "full_name": "XiaoMaColtAI/math-modeling-skill",
@@ -21122,7 +23763,8 @@ window.RADAR_DATA = {
     "fintech"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為前端設計的無需 Python、無需後端服務、零依賴的取得股票資料 JavaScript SDK。",
+   "machine_zh": true
   },
   {
    "full_name": "Aaryan1524/Visualize",
@@ -21151,7 +23793,8 @@ window.RADAR_DATA = {
     "claude-code"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一种代理技能，可将一行请求转化为逐步的视觉解释：根据运行模型检查的图形、解释它的声音以及预测和练习的读者。",
+   "machine_zh": true
   },
   {
    "full_name": "Yoast/wordpress-seo",
@@ -21262,7 +23905,8 @@ window.RADAR_DATA = {
     "stocks"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "查詢 A 股、美股、港股與場內基金行情，並透過 Node.js、瀏覽器、CLI 或 MCP 快速接取。",
+   "machine_zh": true
   },
   {
    "full_name": "hectorm/hblock",
@@ -21289,7 +23933,8 @@ window.RADAR_DATA = {
     "blocker"
    ],
    "section": "established",
-   "desc_zh": "透過封鎖廣告、追蹤和惡意軟體網域來提高您的安全性和隱私性。"
+   "desc_zh": "透過封鎖廣告、追蹤和惡意軟體網域來提高您的安全性和隱私性。",
+   "machine_zh": true
   },
   {
    "full_name": "surjithctly/astroship",
@@ -21316,7 +23961,8 @@ window.RADAR_DATA = {
     "template"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Astroship is a starter template for startups, marketing websites, landing pages & blog.使用 Astro 和 TailwindCSS 构建",
+   "machine_zh": true
   },
   {
    "full_name": "beikeshop/beikeshop",
@@ -21346,7 +23992,8 @@ window.RADAR_DATA = {
     "laravel"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "免费开源、易于使用的 Laravel 电子商务平台，支持多种语言和货币，集成 AI 代理和 MCP。該平台具有可自訂的視覺設計和豐富的市場插件。",
+   "machine_zh": true
   },
   {
    "full_name": "wiedehopf/tar1090",
@@ -21373,7 +24020,67 @@ window.RADAR_DATA = {
     "readsb"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為 readsb 等航空訊號解碼工具提供網頁介面，方便從瀏覽器查看接收到的航班資訊。"
+  },
+  {
+   "full_name": "mxpv/podsync",
+   "url": "https://github.com/mxpv/podsync",
+   "desc": "Turn YouTube or Vimeo channels, users, or playlists into podcast feeds",
+   "lang": "Go",
+   "stars": 1999,
+   "pushed_at": "2026-12-14T01:31:48Z",
+   "created_at": "2016-10-02T13:10:28Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "cron-expression",
+    "docker",
+    "golang",
+    "playlists",
+    "podcast",
+    "podcast-fetcher"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "將 YouTube 或 Vimeo 頻道、使用者或播放清單轉換為播客來源",
+   "machine_zh": true
+  },
+  {
+   "full_name": "JimLiu/baocut",
+   "url": "https://github.com/JimLiu/baocut",
+   "desc": "BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate.",
+   "lang": "TypeScript",
+   "stars": 1989,
+   "pushed_at": "2026-12-14T22:24:24Z",
+   "created_at": "2026-07-13T07:06:42Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Codex",
+    "Claude",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skill",
+    "claude-code",
+    "codex",
+    "macos",
+    "skills",
+    "subtitles"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "BaoCut：具有可編輯時間軸的人工智慧視訊代理。轉錄、字幕、翻譯、配音、剪輯和動畫。",
+   "machine_zh": true
   },
   {
    "full_name": "sganggs/Stronghold-Protocol",
@@ -21400,7 +24107,8 @@ window.RADAR_DATA = {
     "websocket"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "明日方舟「衛戍協定：盟約」非官方同人復刻：瀏覽器自走棋塔防，單人或 1–4 人聯機合作（非商業）",
+   "machine_zh": true
   },
   {
    "full_name": "MoeNetwork/Tieba-Cloud-Sign",
@@ -21421,7 +24129,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "百度貼吧雲簽到，在伺服器上配置好就無需進行任何操作便可以實現貼吧的全自動簽到。配合插件使用還可實現雲端灌水、按讚、封鎖、刪帖、審查等功能。注意：Gitee (原Git@osc) 倉庫將不再維護，目前唯一指定的倉庫為 Github。本計畫沒有官方交流群，如需交流可以直接使用Github的Discussions。沒有商業版本，目前貼吧雲簽到由社群共同維護，不會停止更新（PR 通常在一天內處理）。",
+   "machine_zh": true
   },
   {
    "full_name": "8680/GOODBYEADS",
@@ -21448,7 +24157,8 @@ window.RADAR_DATA = {
     "adguardhome"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於AdGuard、Quantumult X、SmartDNS的去廣告規則，合併優質上游規則並去重整理排列。",
+   "machine_zh": true
   },
   {
    "full_name": "WordPress/mcp-adapter",
@@ -21469,7 +24179,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一个 MCP 适配器，将功能 API 桥接到模型上下文协议，使 MCP 客户端能够以编程方式发现和调用 WordPress 插件、主题和核心功能。",
+   "machine_zh": true
   },
   {
    "full_name": "nitefood/asn",
@@ -21496,7 +24207,8 @@ window.RADAR_DATA = {
     "bash"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "ASN / RPKI 有效性 / BGP 統計資料 / IPv4v6 / 前綴 / URL / ASPath / 組織 / IP 信譽 / IP 地理位置 / IP 指紋 / 網路偵查 / 尋找 API 伺服器 / Web 追蹤路由伺服器",
+   "machine_zh": true
   },
   {
    "full_name": "ReScienceLab/opc-skills",
@@ -21546,7 +24258,8 @@ window.RADAR_DATA = {
    "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "智慧求職 Agent（source-available，PolyForm 非商業許可；商業使用需另行書面授權）",
+   "machine_zh": true
   },
   {
    "full_name": "mercurjs/mercur",
@@ -21573,7 +24286,8 @@ window.RADAR_DATA = {
     "marketplace"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於運行整個市場的完整開源平台。店面、供應商面板、管理控制台以及您擁有的一個企業級平台中的整合。",
+   "machine_zh": true
   },
   {
    "full_name": "FossifyOrg/File-Manager",
@@ -21599,7 +24313,8 @@ window.RADAR_DATA = {
     "open-source"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "簡單的應用程序，用於管理您的文件，沒有廣告，尊重您的隱私和安全",
+   "machine_zh": true
   },
   {
    "full_name": "woniuniuniu/dsh-media-desk",
@@ -21613,9 +24328,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-14T17:42:11Z",
    "created_at": "2026-11-02T04:49:29Z",
    "keywords": [
-    "Plugin"
+    "Plugin",
+    "內容製作"
    ],
-   "category": "mkt",
+   "category": "create",
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [
     "content-creation",
@@ -21625,7 +24341,8 @@ window.RADAR_DATA = {
     "xiaohongshu"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "DeepSeek Harness 自媒體工作台外掛：一句話記靈感，一鍵生成腳本、封面、配圖和分鏡",
+   "machine_zh": true
   },
   {
    "full_name": "BroadleafCommerce/BroadleafCommerce",
@@ -21651,7 +24368,8 @@ window.RADAR_DATA = {
     "spring-security"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Broadleaf Commerce CE - 基於Java和Spring的電子商務框架",
+   "machine_zh": true
   },
   {
    "full_name": "DangJin/awesome-social-media-downloader",
@@ -21666,9 +24384,10 @@ window.RADAR_DATA = {
    "created_at": "2024-06-21T17:01:58Z",
    "keywords": [
     "awesome",
-    "社群"
+    "社群",
+    "內容製作"
    ],
-   "category": "list",
+   "category": "create",
    "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [
     "awesome-list",
@@ -21679,7 +24398,8 @@ window.RADAR_DATA = {
     "tiktok"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "精選社群媒體下載工具與字幕工具，涵蓋 YouTube、B 站、抖音、TikTok 和 Instagram。 Curated social media downloaders and subtitle tools for YouTube, Bilibili, Douyin, TikTok and Instagram.",
+   "machine_zh": true
   },
   {
    "full_name": "joyce677/TrendRadar",
@@ -21699,7 +24419,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一鍵監控今日頭條、百度熱搜、微博、抖音、知乎、B站等35個平台，智慧關鍵字篩選，自動產生熱點分析報告。支援企業微信、飛書、釘釘、Telegram推送，30秒網頁部署，1分鐘手機通知，無需編程基礎。還有文字和圖片版api可調用",
+   "machine_zh": true
   },
   {
    "full_name": "tsingyuai/growth-lab",
@@ -21751,7 +24472,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "藍隊分析研判工具箱，功能包括記憶體馬反編譯分析、各種程式碼格式化、網空資產測繪功能、溯源輔助、解密冰蠍流量、解密哥吉拉流量、解密Shiro/CAS/Log4j2的攻擊payload、IP/連接埠連線分析、各種編碼/解碼功能、藍隊分析常用網址、反序列化資料包、IP/埠連線分析、各種編碼/解碼功能、藍隊分析常用網址、反序列化資料包搜尋、javaf、FterFet等。",
+   "machine_zh": true
   },
   {
    "full_name": "Moh4696/cinematic-skill",
@@ -21780,7 +24502,8 @@ window.RADAR_DATA = {
     "motion-graphics"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "完全由程式碼建構的敘事電影的代理技能。",
+   "machine_zh": true
   },
   {
    "full_name": "paipiange/uncensored-nsfw-ai-zh",
@@ -21800,7 +24523,8 @@ window.RADAR_DATA = {
    "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "無審查 NSFW AI 圖像與視訊工具導航（簡體中文漢化版，含 54 款工具與 8 款精選模型教程，18+）",
+   "machine_zh": true
   },
   {
    "full_name": "younesaassila/ttv-lol-pro",
@@ -21824,7 +24548,37 @@ window.RADAR_DATA = {
     "web-extension"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "TTV LOL PRO 刪除了 Twitch 上的大部分直播廣告。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "chinesehuazhou/python-weekly",
+   "url": "https://github.com/chinesehuazhou/python-weekly",
+   "desc": "A free weekly newsletter featuring noteworthy articles, tutorials, open-source projects, podcasts, videos, trending topics, and more.Python 潮流周刊，分享文章、教程、开源项目、软件工具、播客和视频、热门话题等内容。",
+   "lang": null,
+   "stars": 1911,
+   "pushed_at": "2026-12-14T00:28:49Z",
+   "created_at": "2023-05-13T09:37:13Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai",
+    "github",
+    "mechine-learing",
+    "newsletter",
+    "opensource",
+    "pep"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "A free weekly newsletter featuring noteworthy articles, tutorials, open-source projects, podcasts, videos, trending topics, and more.Python 潮流周刊，分享文章、教程、開源專案、軟體工具、播客和影片、熱門話題等內容。",
+   "machine_zh": true
   },
   {
    "full_name": "hacks-guide/Guide_3DS",
@@ -21849,7 +24603,8 @@ window.RADAR_DATA = {
     "nintendo-3ds"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "3DS 自訂韌體的完整指南，從庫存到 boot9strap。",
+   "machine_zh": true
   },
   {
    "full_name": "mumuy/browser",
@@ -21873,7 +24628,8 @@ window.RADAR_DATA = {
     "useragent"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "瀏覽器偵測 - Useragent分析/瀏覽器辨識/瀏覽器判斷/使用者代理資訊/瀏覽器指紋/Useragent analysis tool/Browser detection",
+   "machine_zh": true
   },
   {
    "full_name": "tradytics/surpriver",
@@ -21902,7 +24658,8 @@ window.RADAR_DATA = {
     "machine-learning"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "使用機器學習和異常檢測在大的行動股票發生變化之前發現它們",
+   "machine_zh": true
   },
   {
    "full_name": "fudiwei/DotNetCore.SKIT.FlurlHttpClient.Wechat",
@@ -21929,7 +24686,8 @@ window.RADAR_DATA = {
     "wechat-pay-sdk"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "可能是全網最完整的 C# 版微信 SDK，封裝全部已知的微信 OpenAPI，包含微信公眾平台（訂閱號+服務號+小程式+小遊戲+小商店+視訊號碼）、微信開放平台、微信商家平台（微信支付+微商戶）、企業微信、微信廣告平台、微信商家平台等模組，可跨信平台。持續隨官方更新，歡迎 Star/Fork/PR。 QQ 交流群 875580418【滿】、930461548【滿】、611974621。",
+   "machine_zh": true
   },
   {
    "full_name": "ADWMC/helm-d",
@@ -21958,7 +24716,38 @@ window.RADAR_DATA = {
     "jailbreak"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "DeepSeek Harness 破甲一體化安全分析外掛：Android · Web · Native · Protocol · Malware · AI-Security 全領域聚合（9 bundle + 1 preset）",
+   "machine_zh": true
+  },
+  {
+   "full_name": "veedstudio/open-edit",
+   "url": "https://github.com/veedstudio/open-edit",
+   "desc": "Open-source, agent-driven editing pipeline: create subtitles, motion graphics, slides, edit and render videos.",
+   "lang": "TypeScript",
+   "stars": 1884,
+   "pushed_at": "2026-12-14T09:56:44Z",
+   "created_at": "2026-07-22T12:22:15Z",
+   "keywords": [
+    "AI",
+    "Claude",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-agents",
+    "captions",
+    "claude-code",
+    "ffmpeg",
+    "macos",
+    "subtitles"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "開源、代理驅動的編輯管道：創建字幕、動態圖形、幻燈片、編輯和渲染影片。",
+   "machine_zh": true
   },
   {
    "full_name": "raoxwup/haka_comic",
@@ -21985,7 +24774,8 @@ window.RADAR_DATA = {
     "linux-app"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "嗶咔漫畫(PicACG/Bika/Pica)第三方跨平台客戶端，清爽無廣告",
+   "machine_zh": true
   },
   {
    "full_name": "ever-co/demand",
@@ -22012,7 +24802,8 @@ window.RADAR_DATA = {
     "ecommerce-platform"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Ever® Demand™ - 開放商務平台 - https://everdemand.co",
+   "machine_zh": true
   },
   {
    "full_name": "tony/tmux-config",
@@ -22039,7 +24830,36 @@ window.RADAR_DATA = {
     "terminal"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": ":green_book: tmux 設定範例 - 螢幕 + vim 鍵綁定、系統統計、CPU 負載列。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "daya0576/beaverhabits",
+   "url": "https://github.com/daya0576/beaverhabits",
+   "desc": "A self-hosted habit tracking app without \"Goals\"",
+   "lang": "Python",
+   "stars": 1874,
+   "pushed_at": "2026-12-13T23:02:41Z",
+   "created_at": "2024-03-11T14:54:02Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "habit-tracker",
+    "habit-tracking",
+    "habits",
+    "python",
+    "self-hosted",
+    "streaks"
+   ],
+   "category": "life",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "一個沒有「目標」的自託管習慣追蹤應用程式",
+   "machine_zh": true
   },
   {
    "full_name": "tanrax/maza-ad-blocking",
@@ -22066,7 +24886,8 @@ window.RADAR_DATA = {
     "macos"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "簡單、原生且高效的本地廣告攔截器。只有巴什。",
+   "machine_zh": true
   },
   {
    "full_name": "Automattic/jetpack",
@@ -22094,7 +24915,37 @@ window.RADAR_DATA = {
     "wordpress"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "安全性、效能、行銷和設計工具 — Jetpack 由 WordPress 專家製作，旨在使 WP 網站更安全、更快，並幫助您增加流量。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "MiczFlor/RPi-Jukebox-RFID",
+   "url": "https://github.com/MiczFlor/RPi-Jukebox-RFID",
+   "desc": "A Raspberry Pi jukebox, playing local music, podcasts, web radio and streams triggered by RFID cards, web app or home automation. All plug and play via USB. GPIO scripts available.",
+   "lang": "PHP",
+   "stars": 1847,
+   "pushed_at": "2026-11-28T21:14:26Z",
+   "created_at": "2017-02-02T11:41:41Z",
+   "keywords": [
+    "內容製作",
+    "生活應用"
+   ],
+   "topics": [
+    "audio",
+    "contactless",
+    "jukebox",
+    "musicbox",
+    "raspberry",
+    "rfid"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Raspberry Pi 自動點唱機，播放本地音樂、播客、網路廣播和由 RFID 卡、網路應用程式或家庭自動化觸發的串流媒體。全部透過 USB 即插即用。 GPIO 腳本可用。",
+   "machine_zh": true
   },
   {
    "full_name": "liyupi/yulegeyu",
@@ -22121,7 +24972,8 @@ window.RADAR_DATA = {
     "h5"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "魚了個魚（yulegeyu）是程式設計師魚皮基於 Vue 3、TypeScript、Vite 與 Ant Design Vue 實現的純前端開源三消 H5 網頁小遊戲，完整復刻了熱門疊層消除遊戲羊了個羊的核心玩法。遊戲內建 4 種預設難度並支援深度自訂關卡參數，讓玩家可以自由替換方塊圖案、無廣告暢玩、無限使用撤回移出洗牌等輔助道具且保證可以順利通關。專案在核心演算法層面清晰實現了全局參數抽取、24x24 虛擬棋盤網格定位、洗牌​​隨機方塊分佈以及生成階段直接綁定上下層覆蓋關係的高效碰撞檢測邏輯，代碼精煉易讀且無後端依賴，適合前端初學者學習 Vue 3 遊戲開發、組件狀態管理與創意魔改，在線試玩地址為 h",
+   "machine_zh": true
   },
   {
    "full_name": "itswadesh/svelte-commerce",
@@ -22148,7 +25000,8 @@ window.RADAR_DATA = {
     "headless"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "開源無頭 SvelteKit 店面，適用於 26 個商業後端 - Medusa、Shopify、Saleor、Vendure、WooCommerce、Litekart 等 - 以及透過早期連接器的 GoCommerce。",
+   "machine_zh": true
   },
   {
    "full_name": "APIParkLab/APIPark",
@@ -22207,6 +25060,27 @@ window.RADAR_DATA = {
    "desc_zh": "Symfony 網站框架用的分頁套件，產生的分頁對 SEO 友善，可排序與分頁，屬於工程師使用的開發元件。"
   },
   {
+   "full_name": "dlsandy/Transub-Player",
+   "url": "https://github.com/dlsandy/Transub-Player",
+   "desc": "Open a video. Subtitles follow. Windows player with live dual-language subtitles.",
+   "lang": "C#",
+   "stars": 1819,
+   "pushed_at": "2026-12-10T04:59:09Z",
+   "created_at": "2026-09-01T08:50:16Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "打開視頻。字幕如下。帶有即時雙語字幕的 Windows 播放器。",
+   "machine_zh": true
+  },
+  {
    "full_name": "fushengqian/fuint",
    "url": "https://github.com/fushengqian/fuint",
    "desc": "fuint会员营销系统是基于Java开发，集线上商城、线下门店收银管理与会员营销的系统，整合POS收银、二级分销、大转盘抽奖、线上积分商城等营销功能，支持小程序H5商城。具有会员分享奖励、优惠券、预存卡、实体卡、次卡、储值卡、电子券、会员积分、会员等级、员工提成、分销裂变等完整营销工具。系统采用SpringBoot3、Vue3、Uniapp主流技术栈，支持微信小程序、H5端、后台管理端。适用生鲜、零售超市、汽车4S店、健身场馆、花店、甜品店、餐饮、干洗店等各类实体门店，可单独作为收银系统，打通线下收银和线上商城。",
@@ -22218,9 +25092,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-15T06:47:31Z",
    "created_at": "2020-06-30T08:03:10Z",
    "keywords": [
-    "行銷"
+    "行銷",
+    "生活應用"
    ],
-   "category": "mkt",
+   "category": "life",
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [
     "java",
@@ -22228,7 +25103,8 @@ window.RADAR_DATA = {
     "vue"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "fuint會員行銷系統是基於Java開發，集線上商城、線下門市收銀管理與會員行銷的系統，整合POS收銀、二級分銷、大轉盤抽獎、線上積分商城等行銷功能，支援小程式H5商城。有會員分享獎勵、優惠券、預存卡、實體卡、次卡、儲值卡、電子券、會員積分、會員等級、員工提成、分銷裂變等完整行銷工具。系統採用SpringBoot3、Vue3、Uniapp主流技術棧，支援微信小程式、H5端、後台管理端。適用生鮮、零售超市、汽車4S店、健身場館、花店、甜點店、餐飲、乾洗店等各類實體門市，可單獨作為收銀系統，打通線下收銀、線上商城。",
+   "machine_zh": true
   },
   {
    "full_name": "apache/plc4x",
@@ -22255,7 +25131,8 @@ window.RADAR_DATA = {
     "cpp"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "PLC4X 工業物聯網轉接器",
+   "machine_zh": true
   },
   {
    "full_name": "adsbypasser/adsbypasser",
@@ -22275,7 +25152,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "如果可能的话，绕过广告计数器。",
+   "machine_zh": true
   },
   {
    "full_name": "gitcoffee-os/postbot",
@@ -22283,17 +25161,13 @@ window.RADAR_DATA = {
    "desc": "PostBot 内容同步助手 一款开源的多平台内容同步分发生产力工具。 支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。覆盖微信/微博/今日头条/小红书/知乎/百家号/企鹅号/视频号/抖音/快手/哔哩哔哩（B站）等国内主流媒体平台，可轻松扩展兼容 X（Twitter）、Facebook、Instagram、TikTok、YouTube、LinkedIn 等国际媒体平台。",
    "lang": "TypeScript",
    "stars": 1784,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
    "pushed_at": "2026-12-06T09:27:12Z",
    "created_at": "2025-05-30T16:05:36Z",
    "keywords": [
     "行銷",
-    "社群"
+    "社群",
+    "內容製作"
    ],
-   "category": "mkt",
-   "usage": "這是開源的多平台內容同步發布生產力工具，可將文章、圖片、影片等內容一鍵同步發布到微信、微博、小紅書、抖音、B站等十多個中國主流平台，具體安裝方式請參考專案文件連結，需一定技術背景設定，適合需要中國多平台社群同步發布的內容行銷團隊評估導入。",
    "topics": [
     "article",
     "audio",
@@ -22302,6 +25176,11 @@ window.RADAR_DATA = {
     "cms",
     "content"
    ],
+   "category": "create",
+   "usage": "這是開源的多平台內容同步發布生產力工具，可將文章、圖片、影片等內容一鍵同步發布到微信、微博、小紅書、抖音、B站等十多個中國主流平台，具體安裝方式請參考專案文件連結，需一定技術背景設定，適合需要中國多平台社群同步發布的內容行銷團隊評估導入。",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
    "desc_zh": "PostBot 內容同步助手：開源的多平台內容分發工具，可把文章、筆記、動態、圖片、影片與音訊一鍵同步發布到微信、微博、今日頭條、小紅書、知乎、抖音、快手、bilibili 等中國主流平台，也可擴充支援 X、Facebook、Instagram、TikTok、YouTube、LinkedIn。"
   },
@@ -22323,7 +25202,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "SpringBlade 5.0 架構核心工具包，SpringBlade 是一個由商業級專案升級優化而來的微服務架構，採用Spring Boot 4 、Spring Cloud 2025 等核心技術構建，完全遵循阿里巴巴編碼規範。提供基於React和Vue的兩個前端框架用於快速建立企業級的SaaS多租戶微服務平台。 官網：https://bladex.cn",
+   "machine_zh": true
   },
   {
    "full_name": "feichanggege/ecommerce-visual-copywriting-skill",
@@ -22331,9 +25211,6 @@ window.RADAR_DATA = {
    "desc": "电商视觉文案设计SOP Skill - 让电商设计小白也能一键做出5年资深设计经验的商品图片.兼容 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main images, PDP/A+, copywriting, localization, evidence-aware compliance and image prompts.",
    "lang": "Python",
    "stars": 1775,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
    "pushed_at": "2026-10-30T03:59:53Z",
    "created_at": "2026-04-15T03:57:06Z",
    "keywords": [
@@ -22341,10 +25218,9 @@ window.RADAR_DATA = {
     "AI",
     "Codex",
     "Claude",
-    "電商"
+    "電商",
+    "內容製作"
    ],
-   "category": "mkt",
-   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [
     "agent-skills",
     "ai-image-generation-api",
@@ -22353,8 +25229,14 @@ window.RADAR_DATA = {
     "ecommerce",
     "prompt-engineering"
    ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "電商視覺文案設計SOP Skill - 讓電商設計小白也能一鍵做出5年資深設計經驗的商品圖片.相容於 Claude / Codex / Cursor / Workbuddy 等 SKILL.md Agent. AI-powered e-commerce visual strategy skill for main maining, PDP/powered e-commerce visual strategy skill for main mainware, PDP/Awion, fpyance, nvidic, ​​Um​​wence, 管, n. image prompts.",
+   "machine_zh": true
   },
   {
    "full_name": "bitbonsai/mcpvault",
@@ -22374,7 +25256,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於安全存取黑曜石金庫的輕量級模型上下文協定 (MCP) 伺服器",
+   "machine_zh": true
   },
   {
    "full_name": "elvisun/newsjack",
@@ -22400,7 +25283,68 @@ window.RADAR_DATA = {
     "skills"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "開源技能可將您的代理商轉變為完整的公關團隊。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "FriesI23/mhabit",
+   "url": "https://github.com/FriesI23/mhabit",
+   "desc": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design, and support for Android, iOS, Windows, macOS, and Linux.",
+   "lang": "Dart",
+   "stars": 1753,
+   "pushed_at": "2026-12-14T00:53:06Z",
+   "created_at": "2023-04-26T00:03:15Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "android",
+    "cross-platform",
+    "dart",
+    "flutter",
+    "goal-tracking",
+    "habit-tracker"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "開源 Flutter 習慣追蹤器，具有智慧評分、WebDAV 同步、本地優先儲存、注重隱私的設計，並支援 Android、iOS、Windows、macOS 和 Linux。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "Agents365-ai/video-podcast-maker",
+   "url": "https://github.com/Agents365-ai/video-podcast-maker",
+   "desc": "Agent skill that turns a topic into a narrated explainer video.",
+   "lang": "Python",
+   "stars": 1750,
+   "pushed_at": "2026-12-13T12:07:19Z",
+   "created_at": "2026-02-16T14:15:27Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Codex",
+    "Claude",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-video",
+    "azure-tts",
+    "chinese",
+    "claude-code",
+    "codex"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "將主題轉化為解說影片的代理技能。",
+   "machine_zh": true
   },
   {
    "full_name": "khscience/OSkhQuant",
@@ -22427,7 +25371,8 @@ window.RADAR_DATA = {
     "pyqt5"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "看海量化回測平台 khQuant 開源版 V2.2：免費開源的 A 股量化回測桌面軟體。不用開戶、不用裝 QMT，BaoStock / Tushare 下載資料到本地 DuckDB，Python 寫策略，一鍵出回測報表。",
+   "machine_zh": true
   },
   {
    "full_name": "smartstore/Smartstore",
@@ -22454,7 +25399,7 @@ window.RADAR_DATA = {
     "bootstrap"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "採用模組化設計的開源電商平台，方便團隊按自家商店需求組合與擴充功能。"
   },
   {
    "full_name": "stefanzweifel/laravel-stats",
@@ -22480,7 +25425,7 @@ window.RADAR_DATA = {
     "statistics"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為 Laravel 和 Lumen 專案整理程式統計資訊，方便開發團隊快速了解專案概況。"
   },
   {
    "full_name": "egoist/mygo-music",
@@ -22500,7 +25445,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "您可以使用插件擴充的本機音樂播放器",
+   "machine_zh": true
   },
   {
    "full_name": "jekyll/jekyll-seo-tag",
@@ -22556,7 +25502,40 @@ window.RADAR_DATA = {
     "keystonejs"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "連接銷售管道和履行的開源訂單路由器，基於 Next.js 和 Keystone.js 構建",
+   "machine_zh": true
+  },
+  {
+   "full_name": "dacnay816y62-hub/cinema-dna-21x9x3",
+   "url": "https://github.com/dacnay816y62-hub/cinema-dna-21x9x3",
+   "desc": "梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示词 + HTML 工作台；实际生成依赖可用图像/视频后端。",
+   "lang": "HTML",
+   "stars": 1719,
+   "pushed_at": "2026-12-02T07:34:13Z",
+   "created_at": "2026-07-20T18:46:29Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Codex",
+    "Claude",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-director",
+    "cinematic",
+    "cinematography",
+    "claude-code",
+    "codex"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "梵想美學 CINEMA DNA｜電影感影像生成、分鏡與影片生成前期 Skill：AI 導演、影視攝影、底片濾鏡質感與色彩設計。 Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示詞 + HTML 工作台；實際產生依賴可用圖片/視訊後端。",
+   "machine_zh": true
   },
   {
    "full_name": "shengshu-ai/Vidu-S3",
@@ -22576,7 +25555,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Vidu S3 的開源儲存庫：即時互動、編輯和程式碼驅動遊戲。",
+   "machine_zh": true
   },
   {
    "full_name": "sorenlouv/fb-sleep-stats",
@@ -22596,7 +25576,7 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "作者嘗試從 Facebook 活動推估睡眠習慣。線上狀態無法證明實際睡眠時間，請尊重他人隱私。"
   },
   {
    "full_name": "nexscope-ai/eCommerce-Skills",
@@ -22629,7 +25609,8 @@ window.RADAR_DATA = {
     "claude-code-skills"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "AI 代理商的電子商務技能——針對 Amazon、Shopify、Etsy、TikTok Shop 和所有平台的線上賣家的產品研究、行銷自動化、供應鏈優化和業務分析。",
+   "machine_zh": true
   },
   {
    "full_name": "modelcontextprotocol/php-sdk",
@@ -22654,7 +25635,8 @@ window.RADAR_DATA = {
     "php"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於模型上下文協定伺服器和客戶端的官方 PHP SDK。與 PHP 基金會合作維護。",
+   "machine_zh": true
   },
   {
    "full_name": "svnscha/mcp-windbg",
@@ -22681,7 +25663,8 @@ window.RADAR_DATA = {
     "mcp-server"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "WinDbg 的模型上下文協定。",
+   "machine_zh": true
   },
   {
    "full_name": "FossifyOrg/Messages",
@@ -22707,7 +25690,7 @@ window.RADAR_DATA = {
     "sms-messenger"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "在手機上集中管理一般簡訊與多媒體簡訊，適合想找不含廣告的訊息管理工具的人。"
   },
   {
    "full_name": "BilibiliSponsorBlock/plugin",
@@ -22727,7 +25710,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "我將如閃電般空降！",
+   "machine_zh": true
   },
   {
    "full_name": "C0nw0nk/Nginx-Lua-Anti-DDoS",
@@ -22754,7 +25738,8 @@ window.RADAR_DATA = {
     "ddos-attack"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一個 Anti-DDoS 腳本，使用 Lua 和基於 HTML Javascript 的身份驗證拼圖來保護 Nginx Web 伺服器，靈感來自 Cloudflare 我處於攻擊模式下 Anti-DDoS 身份驗證頁面可以保護自己免受每種攻擊類型 所有第 7 層攻擊 緩解歷史攻擊 DoS DoS 影響 DDo",
+   "machine_zh": true
   },
   {
    "full_name": "trypostit/trypost",
@@ -22783,7 +25768,8 @@ window.RADAR_DATA = {
     "linkedin"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為人工智慧代理及其背後的團隊建立的開源社交媒體調度程序。透過 MCP 或 REST API 創建、安排貼文並將其發佈到每個網絡，或自行用您的團隊喜歡的作曲家編寫它們。",
+   "machine_zh": true
   },
   {
    "full_name": "sysgears/apollo-universal-starter-kit",
@@ -22810,7 +25796,8 @@ window.RADAR_DATA = {
     "graphql"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Apollo 通用入門套件是一款 SEO 友好、完全配置的模組化入門應用程序，可協助開發人員利用尖端技術和終極程式碼重用來簡化 Web、伺服器和行動開發。",
+   "machine_zh": true
   },
   {
    "full_name": "JDhruv14/line-art-animation",
@@ -22836,7 +25823,8 @@ window.RADAR_DATA = {
     "typescript"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於動畫線條藝術 SVG 組件的 Claude 技能和 TypeScript 庫：行走和反應的墨水人物、具有晝夜循環的場景。",
+   "machine_zh": true
   },
   {
    "full_name": "xixihhhh/clipforge",
@@ -22852,9 +25840,10 @@ window.RADAR_DATA = {
    "keywords": [
     "AI",
     "MCP",
-    "電商"
+    "電商",
+    "內容製作"
    ],
-   "category": "mkt",
+   "category": "create",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "ai-ugc",
@@ -22865,7 +25854,36 @@ window.RADAR_DATA = {
     "douyin"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "ClipForge（原‘帶貨剪手’/ daihuo-jianshou）：開源 AI 帶貨短視頻神器——上傳一張商品圖，AI 自動提煉賣點 + 寫種草腳本 + 鎖定商品原圖不變形 + 配畫面/配音/字幕，一鍵產出抖音小店 / 快點 / 小紅視頻 賣0 成本批量出片、開源無浮水印、本地自部署。也支持一句話主題成片。 Open-source AI e-commerce/UGC short-video generator.",
+   "machine_zh": true
+  },
+  {
+   "full_name": "huacnlee/autocorrect",
+   "url": "https://github.com/huacnlee/autocorrect",
+   "desc": "A linter and formatter to help you to improve copywriting, correct spaces, words, and punctuations between CJK (Chinese, Japanese, Korean).",
+   "lang": "Rust",
+   "stars": 1672,
+   "pushed_at": "2026-11-11T12:05:02Z",
+   "created_at": "2020-05-26T11:26:24Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "autocorrect",
+    "copywriting",
+    "formatter",
+    "linter",
+    "lsp",
+    "rust"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "一個 linter 和格式化程序，可幫助您改進文案寫作、修正 CJK（中文、日文、韓文）之間的空格、單字和標點符號。",
+   "machine_zh": true
   },
   {
    "full_name": "karust/openserp",
@@ -22894,7 +25912,8 @@ window.RADAR_DATA = {
     "google-search"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於 AI 代理和 SEO 的自架網站搜尋。 Google、Bing、Yandex、百度、DuckDuckGo 和 Ecosia，在真實瀏覽器中呈現：排名結果和乾淨的頁面 Markdown。 API、CLI、MCP 🎉",
+   "machine_zh": true
   },
   {
    "full_name": "nonbili/NouTube",
@@ -22921,7 +25940,8 @@ window.RADAR_DATA = {
     "youtube-music"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "YouTube 和 YouTube Music 位於一個應用程式中。無廣告，後台播放。",
+   "machine_zh": true
   },
   {
    "full_name": "Phishing-Database/Phishing.Database",
@@ -22948,7 +25968,8 @@ window.RADAR_DATA = {
     "phishing-domains"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "網路釣魚網域、url 網站和威脅資料庫。我們使用 PyFenceble 測試工具來驗證所有已知網路釣魚網域的狀態，並提供統計資料以揭示有多少用於網路釣魚的唯一網域仍然處於活動狀態。",
+   "machine_zh": true
   },
   {
    "full_name": "saleor/storefront",
@@ -22975,7 +25996,8 @@ window.RADAR_DATA = {
     "graphql"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Saleor Storefront 使用 React、Next.js 以及 App Router、TypeScript、GraphQL 和 Tailwind CSS 建置。",
+   "machine_zh": true
   },
   {
    "full_name": "datagouv/datagouv-mcp",
@@ -23001,7 +26023,8 @@ window.RADAR_DATA = {
     "opendata"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "官方 data.gouv.fr 模型上下文協議 (MCP) 伺服器允許人工智慧聊天機器人直接透過對話搜尋、探索和分析來自法國國家開放資料平台的資料集。",
+   "machine_zh": true
   },
   {
    "full_name": "johnson7788/MultiAgentPPT",
@@ -23021,7 +26044,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "MultiAgentPPT 是一個整合了 A2A（Agent2Agent）+ MCP（Model Context Protocol）+ ADK（Agent Development Kit） 架構的智慧化簡報產生系統，支援透過多智慧體協作和串流並發機制",
+   "machine_zh": true
   },
   {
    "full_name": "kevinschaich/mintable",
@@ -23037,9 +26061,10 @@ window.RADAR_DATA = {
    "keywords": [
     "理財",
     "廣告",
-    "分析"
+    "分析",
+    "生活應用"
    ],
-   "category": "list",
+   "category": "life",
    "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [
     "analytics",
@@ -23078,7 +26103,8 @@ window.RADAR_DATA = {
     "llm"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "運行比 RAM 更大的 MoE 模型。手機、筆記型電腦、邊緣設備上的前沿尺寸 MoE。無損，現貨 llama.cpp。自適應流優化器。本地 OpenAI 相容伺服器背後的任何硬體、任何作業系統、任何模型、任何量化。",
+   "machine_zh": true
   },
   {
    "full_name": "vesaaa/vstv",
@@ -23098,7 +26124,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "VsTV 讓你在 智慧電視、電視盒、平面或手機 上觀看直播頻道，支援國產及常見品牌電視 / 盒子（如 TCL、海信、酷開、華為智慧螢幕、榮耀、小米電視等）",
+   "machine_zh": true
   },
   {
    "full_name": "meta/facebook-python-business-sdk",
@@ -23119,7 +26146,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於元行銷 API 的 Python SDK",
+   "machine_zh": true
   },
   {
    "full_name": "prebid/Prebid.js",
@@ -23143,7 +26171,8 @@ window.RADAR_DATA = {
     "prebid"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "設定和管理標頭競價廣告合作夥伴，無需編寫程式碼或混淆訂單項目。 Prebid.js 是開源且免費的。",
+   "machine_zh": true
   },
   {
    "full_name": "likeadmin-likeshop/likeshop",
@@ -23170,7 +26199,8 @@ window.RADAR_DATA = {
     "likeshop"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🔥🔥🔥 likeshop開源免費商用電商系統，PC商城、H5商城、小型程式商城、安卓APP商城、蘋果APP商城，免費商用。場景：B2C商城，新零售商城，社交電商商城，分銷系統商城，分銷電商商城，小程序商城，商城源碼，商城系統，單商戶，多商戶，電商系統，直播，uniapp，uni-app，B2B2C，B2B，O2O，ERP，Wechat，交易系統，內容。",
+   "machine_zh": true
   },
   {
    "full_name": "MiniMax-AI/MiniMax-MCP",
@@ -23178,17 +26208,13 @@ window.RADAR_DATA = {
    "desc": "Official MiniMax Model Context Protocol (MCP) server that enables interaction with powerful Text to Speech, image generation and video generation APIs.",
    "lang": "Python",
    "stars": 1619,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
    "pushed_at": "2026-11-10T09:49:32Z",
    "created_at": "2025-04-10T06:15:56Z",
    "keywords": [
     "AI",
-    "MCP"
+    "MCP",
+    "內容製作"
    ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [
     "image-generation",
     "image-to-video",
@@ -23197,8 +26223,42 @@ window.RADAR_DATA = {
     "mcp-tools",
     "text-to-image"
    ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "官方 MiniMax 模型上下文協定 (MCP) 伺服器，支援與強大的文字轉語音、圖像生成和視訊生成 API 進行互動。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "Tencent-Hunyuan/HunyuanWorld-Voyager",
+   "url": "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager",
+   "desc": "Voyager is an interactive RGBD video generation model conditioned on camera input, and supports real-time 3D reconstruction.",
+   "lang": "Python",
+   "stars": 1618,
+   "pushed_at": "2026-11-25T06:01:05Z",
+   "created_at": "2025-08-27T09:34:10Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "3d",
+    "3d-generation",
+    "aigc",
+    "hunyuan3d",
+    "image-to-3d",
+    "image-to-video"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Voyager 是一種以攝影機輸入為條件的互動式 RGBD 視訊生成模型，支援即時 3D 重建。",
+   "machine_zh": true
   },
   {
    "full_name": "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
@@ -23226,7 +26286,8 @@ window.RADAR_DATA = {
     "prompt-engineering"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "AI 跨國電商營運智慧體工具箱 · 把營運 SOP 拆成 7 個可重複使用的 AI Agent 工作流程，含 Prompt、範本與真實案例",
+   "machine_zh": true
   },
   {
    "full_name": "modelcontextprotocol/swift-sdk",
@@ -23249,7 +26310,8 @@ window.RADAR_DATA = {
     "swift"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於模型上下文協定伺服器和客戶端的官方 Swift SDK。與 Apple 合作維護",
+   "machine_zh": true
   },
   {
    "full_name": "openartifactsai/open-artifacts",
@@ -23281,7 +26343,8 @@ window.RADAR_DATA = {
     "claude-design"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "開放的、與代理和模型無關的工件，全部在本地保存為純文件 - 編輯、評論和導出幻燈片、UI 設計、設計系統、白板、工作表、儀表板、文件和動作。",
+   "machine_zh": true
   },
   {
    "full_name": "dansugc/reverse-engineer-marketing",
@@ -23315,7 +26378,8 @@ window.RADAR_DATA = {
     "growth"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "貼上一個鏈接，獲得背後的整個行銷機器：付費廣告、有機社交、搜尋引擎優化、Reddit、創始人、漏斗——引用證據。 CLI、MCP 伺服器和使用您的 Claude Code 或 Codex 計畫的本機 Web 應用程式。",
+   "machine_zh": true
   },
   {
    "full_name": "xuliang2024/minitv",
@@ -23342,7 +26406,36 @@ window.RADAR_DATA = {
     "short-drama-overseas"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "開源的垂直螢幕微短劇分發平台：短劇系統 / 短劇分銷 / 短劇源碼全開放，面向短劇出海。 Open-source vertical micro-drama distribution platform (drama CMS + H5 + App). 同時提供短劇出海全鏈路服務：收款通道 / 短劇製作 / 系統定制 / 廣告投放，歡迎諮詢。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "xpavle00/Habo",
+   "url": "https://github.com/xpavle00/Habo",
+   "desc": "Privacy-first habit tracker for iOS and Android. E2EE sync, self-hostable, built with Flutter.",
+   "lang": "Dart",
+   "stars": 1590,
+   "pushed_at": "2026-11-16T14:50:46Z",
+   "created_at": "2020-07-19T10:54:24Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "android",
+    "backup",
+    "e2e-encryption",
+    "flutter",
+    "habit-tracker",
+    "ios"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "適用於 iOS 和 Android 的隱私優先習慣追蹤器。 E2EE 同步，可自架，使用 Flutter 建置。",
+   "machine_zh": true
   },
   {
    "full_name": "aimeos/aimeos-typo3",
@@ -23433,6 +26526,36 @@ window.RADAR_DATA = {
    "desc_zh": "Qdrant（一款向量資料庫，常用於 AI 語意搜尋）官方推出的 MCP 伺服器實作。"
   },
   {
+   "full_name": "pireel/pireel",
+   "url": "https://github.com/pireel/pireel",
+   "desc": "Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative.",
+   "lang": "TypeScript",
+   "stars": 1580,
+   "pushed_at": "2026-12-10T12:43:18Z",
+   "created_at": "2026-07-20T09:34:24Z",
+   "keywords": [
+    "AI",
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-video",
+    "ai-video-editor",
+    "capcut",
+    "capcut-alternative",
+    "captions",
+    "chatcut"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "開源 AI 影片編輯器：字幕、剪切、B-roll、匯出到 Premiere 和 DaVinci。透過 MCP 從任何 AI 代理程式驅動它。 CapCut 和 ChatCut 的替代方案。",
+   "machine_zh": true
+  },
+  {
    "full_name": "roncoo/roncoo-education",
    "url": "https://github.com/roncoo/roncoo-education",
    "desc": "领课教育系统是一套基于点播、直播、考试、题库、任务等功能完善的在线教育系统，开源版是基于商业版精简实现的一个网课网校系统，致力于打造一个各行业都适用的在线培训系统、远程教学平台、学习管理系统、知识付费系统。",
@@ -23457,7 +26580,8 @@ window.RADAR_DATA = {
     "spring-cloud-alibaba"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "領課教育系統是一套基於點播、直播、考試、題庫、任務等功能完善的線上教育系統，開源版是基於商業版精簡實現的一個網課網校系統，致力於打造一個各行業都適用的線上培訓系統、遠距教學平台、學習管理系統、知識付費系統。",
+   "machine_zh": true
   },
   {
    "full_name": "frutik/awesome-search",
@@ -23485,7 +26609,8 @@ window.RADAR_DATA = {
     "natural-language-processing"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "很棒的搜尋 - 這一切都是關於（但不僅僅是電子商務）搜尋及其令人驚嘆的",
+   "machine_zh": true
   },
   {
    "full_name": "fossasia/eventyay-socialmedia",
@@ -23507,6 +26632,56 @@ window.RADAR_DATA = {
    "topics": [],
    "section": "established",
    "desc_zh": "eventyay（活動平台）的社群媒體外掛。"
+  },
+  {
+   "full_name": "tin2tin/Pallaidium",
+   "url": "https://github.com/tin2tin/Pallaidium",
+   "desc": "PALLAIDIUM — a generative AI movie studio, seamlessly integrated into the Blender Video Editor (VSE), enabling end-to-end production from script to screen and back.",
+   "lang": "Python",
+   "stars": 1572,
+   "pushed_at": "2026-12-10T10:39:25Z",
+   "created_at": "2023-03-20T18:40:16Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai",
+    "aicinema",
+    "blender",
+    "chatterbox",
+    "diffusion",
+    "flux"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "PALLAIDIUM — 一個生成式 AI 電影工作室，無縫整合到 Blender 視訊編輯器 (VSE) 中，實現從腳本到螢幕再到返回的端到端製作。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "McCloudS/subgen",
+   "url": "https://github.com/McCloudS/subgen",
+   "desc": "Autogenerate subtitles using OpenAI Whisper Model via Jellyfin, Plex, Emby, Tautulli, or Bazarr",
+   "lang": "Python",
+   "stars": 1566,
+   "pushed_at": "2026-12-15T04:10:54Z",
+   "created_at": "2023-01-28T17:36:37Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "透過 Jellyfin、Plex、Emby、Tautulli 或 Bazarr 使用 OpenAI Whisper 模型自動產生字幕",
+   "machine_zh": true
   },
   {
    "full_name": "aimeos/aimeos-symfony",
@@ -23533,7 +26708,8 @@ window.RADAR_DATA = {
     "marketplace"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Symfony 電子商務捆綁包，適用於專業、超快速的線上商店、複雜的 B2B 應用程式和#gigacommerce",
+   "machine_zh": true
   },
   {
    "full_name": "everyinfra/seo-skills",
@@ -23564,7 +26740,8 @@ window.RADAR_DATA = {
     "claude-skills"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Claude Code、Codex 和 10 個代理主機的免費全球 SEO/GEO 技能 — 18 個市場入口網站、56 個 stdlib 腳本、672 個黃金測試、自我更新英特爾循環、監控守護程式、CI 閘。多語 GEO、pSEO、CWV、罰金追償。",
+   "machine_zh": true
   },
   {
    "full_name": "jealous/stockstats",
@@ -23613,7 +26790,8 @@ window.RADAR_DATA = {
     "gradient-based-optimisation"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Robyn 是 Meta Marketing Science 推出的一個實驗性的、由 AI/ML 驅動的開源行銷組合建模 (MMM) 套件。我們的使命是民主化建模知識，透過創新激勵產業，減少建模過程中的人為偏見並建立強大的開源行銷科學",
+   "machine_zh": true
   },
   {
    "full_name": "liquidmetal-dev/flintlock",
@@ -23639,7 +26817,31 @@ window.RADAR_DATA = {
     "oci"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "鎖定、庫存和兩個冒煙的 MicroVM。創建和管理由containerd支援的MicroVM的生命週期。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "konlu/story-studio",
+   "url": "https://github.com/konlu/story-studio",
+   "desc": "从选题到剪映草稿的一站式 AI 短视频内容创作 Agent Skill",
+   "lang": "Python",
+   "stars": 1541,
+   "pushed_at": "2026-11-24T09:33:10Z",
+   "created_at": "2026-10-26T09:20:06Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "從選題到剪映草稿的一站式 AI 短影片內容創作 Agent Skill",
+   "machine_zh": true
   },
   {
    "full_name": "debugtheworldbot/keyStats",
@@ -23659,7 +26861,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "macOS/Windows 的鍵盤和滑鼠統計訊息",
+   "machine_zh": true
   },
   {
    "full_name": "spatie/schema-org",
@@ -23712,7 +26915,8 @@ window.RADAR_DATA = {
     "discord-plugins"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於 Android、iOS、Windows、macOS 和 Linux 上 Discord 原生客戶端的外掛程式（以前稱為 phoenix-unlocker）",
+   "machine_zh": true
   },
   {
    "full_name": "lance0/ttl",
@@ -23739,7 +26943,8 @@ window.RADAR_DATA = {
     "latency-test"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "快速、現代的追蹤路由，具有即時 TUI、每跳統計、ASN/地理查找、ECMP 檢測和 MPLS 標籤解析。更好的地鐵。",
+   "machine_zh": true
   },
   {
    "full_name": "lgazo/drawio-mcp-server",
@@ -23759,7 +26964,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Draw.io 模型上下文協定 (MCP) 伺服器",
+   "machine_zh": true
   },
   {
    "full_name": "modelcontextprotocol/kotlin-sdk",
@@ -23782,7 +26988,8 @@ window.RADAR_DATA = {
     "mcp"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於模型上下文協定伺服器和客戶端的官方 Kotlin SDK。與 JetBrains 合作維護",
+   "machine_zh": true
   },
   {
    "full_name": "sethblack/python-seo-analyzer",
@@ -23809,7 +27016,8 @@ window.RADAR_DATA = {
     "search-engine"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一種 SEO 工具，可分析網站的結構、抓取網站、計算網站正文中的字數並警告任何技術 SEO 問題。",
+   "machine_zh": true
   },
   {
    "full_name": "liangdabiao/amazon-sorftime-research-MCP-skill",
@@ -23836,7 +27044,8 @@ window.RADAR_DATA = {
     "agent"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "亞馬遜選品 之 Listing全維度穿透分析報告 加上 全品類分析 ，關鍵字分析，差評分析 ，市場研究 等等。 codex/claude code agent skill, amazon sorftime MCP/西柚mcp/sif mcp/賣家精靈sellersprite 智能體skill. 亞馬遜跨國電商skill工具集。",
+   "machine_zh": true
   },
   {
    "full_name": "EL4CTEO/rust-blender-mcp",
@@ -23865,7 +27074,8 @@ window.RADAR_DATA = {
     "claude"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Blender MCP，使用 Rust。工具呼叫速度提高 20 倍。",
+   "machine_zh": true
   },
   {
    "full_name": "aeon-toolkit/aeon",
@@ -23894,7 +27104,8 @@ window.RADAR_DATA = {
     "deep-learning"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於時間序列機器學習和深度學習的工具包",
+   "machine_zh": true
   },
   {
    "full_name": "Auriti-Labs/geo-optimizer-skill",
@@ -23925,7 +27136,8 @@ window.RADAR_DATA = {
     "astro"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "由 Auriti Labs 開發的開源 GEO 引擎，GeoReady (georady.dev) 背後的引擎：審核網站對於 AI 答案引擎（爬蟲存取、結構化資料、內容、發現）和樣本引用的準備程度。 CLI、Python、MCP。",
+   "machine_zh": true
   },
   {
    "full_name": "sybil-solutions/skill-distill",
@@ -23947,7 +27159,65 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "將良好的 Claude Code / Codex 會話提煉為開放權重模型可以遵循的技能來重現任務",
+   "machine_zh": true
+  },
+  {
+   "full_name": "zackees/transcribe-anything",
+   "url": "https://github.com/zackees/transcribe-anything",
+   "desc": "Multi-backend whisper app. Blazing fast. Mac-arm optimized. Easy install. Input a local file or url and this service will transcribe it using Whisper AI. Completely private and Free 🤯🤯🤯",
+   "lang": "Python",
+   "stars": 1492,
+   "pushed_at": "2026-10-26T01:31:42Z",
+   "created_at": "2021-05-09T00:41:07Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "cli",
+    "diarization",
+    "python",
+    "speech-to-text",
+    "subtitles",
+    "transcription"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "多後端耳語應用程式。速度極快。 Mac-arm 優化。易於安裝。輸入本機檔案或 URL，該服務將使用 Whisper AI 進行轉錄。完全私人且免費🤯🤯🤯",
+   "machine_zh": true
+  },
+  {
+   "full_name": "tejaswigowda/ffmpeg-webCLI",
+   "url": "https://github.com/tejaswigowda/ffmpeg-webCLI",
+   "desc": "A browser-based video editor powered by ffmpeg.wasm. No uploads, no servers -- all processing happens locally in your browser using WebAssembly.",
+   "lang": "JavaScript",
+   "stars": 1482,
+   "pushed_at": "2026-11-28T01:36:19Z",
+   "created_at": "2026-05-30T22:31:34Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "audio-editor",
+    "browser-based",
+    "client-side",
+    "ffmpeg-wasm",
+    "javascript",
+    "local-first"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "由 ffmpeg.wasm 提供支援的基於瀏覽器的影片編輯器。沒有上傳，沒有伺服器－所有處理都使用 WebAssembly 在瀏覽器本地進行。",
+   "machine_zh": true
   },
   {
    "full_name": "Ozark-Connect/NetworkOptimizer",
@@ -23974,7 +27244,8 @@ window.RADAR_DATA = {
     "isp-health"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於 UniFi 網路的自託管最佳化、監控 (NMS) 和安全審核工具。包括用於無線健康評分和通道優化的 Wi-Fi 優化器、高級 DNS/VLAN/防火牆安全檢查、配置優化建議、帶有 L2 追蹤的集中式 WAN 和 LAN 速度測試伺服器、",
+   "machine_zh": true
   },
   {
    "full_name": "21stware/bowel",
@@ -24001,7 +27272,8 @@ window.RADAR_DATA = {
     "gui"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於 macOS、Windows、Linux 和 Android 的本機 mihomo (Clash Meta) 用戶端：GPU 渲染的 Go UI，無 Electron 或 WebView。規則、TUN、網關模式、CLI/TUI 和內建 MCP 伺服器。",
+   "machine_zh": true
   },
   {
    "full_name": "harlan-zw/nuxt-seo",
@@ -24021,7 +27293,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為忙碌的 Nuxters 配備齊全的技術 SEO 和 AEO。",
+   "machine_zh": true
   },
   {
    "full_name": "SamurAIGPT/postiz-cheap",
@@ -24049,7 +27322,29 @@ window.RADAR_DATA = {
     "free"
    ],
    "section": "established",
-   "desc_zh": "免費、開源的 Postiz 替代方案：自行託管一個社交媒體調度程序，其中包含人工智慧貼文撰寫器、內容日曆和跨 8 個平台的發布。麻省理工學院許可；外部提供者可能會收取費用。"
+   "desc_zh": "免費、開源的 Postiz 替代方案：自行託管一個社交媒體調度程序，其中包含人工智慧貼文撰寫器、內容日曆和跨 8 個平台的發布。麻省理工學院許可；外部提供者可能會收取費用。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "gpodder/gpodder",
+   "url": "https://github.com/gpodder/gpodder",
+   "desc": "The gPodder podcast client.",
+   "lang": "Python",
+   "stars": 1459,
+   "pushed_at": "2026-12-15T08:08:41Z",
+   "created_at": "2011-04-28T20:53:14Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "gPodder 播客客戶端。",
+   "machine_zh": true
   },
   {
    "full_name": "liebridunin1973/meshmuse",
@@ -24077,7 +27372,8 @@ window.RADAR_DATA = {
     "blender-addon"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Blender 的 AI 助理和 MCP 橋接器：與本地或雲端模型聊天，在場景中建立物件、材質和燈光，並讓外部 AI 用戶端進行連接。",
+   "machine_zh": true
   },
   {
    "full_name": "6551Team/opentwitter-mcp",
@@ -24120,7 +27416,8 @@ window.RADAR_DATA = {
     "rss"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Github Actions採集RSS, 打造無廣告內容優質的頭版頭條超讚寶藏頁",
+   "machine_zh": true
   },
   {
    "full_name": "jianweie/CoreShop",
@@ -24145,7 +27442,8 @@ window.RADAR_DATA = {
     "uniapp"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "基於 Asp.Net Core 9.0、Uni-App開發，支援視覺化佈局的小程式商城系統，前後端分離，支援分散部署，跨平台運行，擁有分銷、代理、團購、拼團、秒殺、直播、優惠券、自訂表單等眾多行銷功能，擁有完整SKU、下單、售後、物流流程。支援一套程式碼編譯發布微信小程式版、H5版、Android版、iOS版、支付寶小程式版、位元組跳動小程式版、QQ小程式版等共10個平台。",
+   "machine_zh": true
   },
   {
    "full_name": "kirilkirkov/Ecommerce-CodeIgniter-Bootstrap",
@@ -24172,7 +27470,36 @@ window.RADAR_DATA = {
     "e-commerce"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "響應式、多供應商、多語言線上商店平台（購物車解決方案）",
+   "machine_zh": true
+  },
+  {
+   "full_name": "OpenMOSS/MOSS-TTSD",
+   "url": "https://github.com/OpenMOSS/MOSS-TTSD",
+   "desc": "A multilingual model for long-form, multi-speaker dialogue synthesis with flexible speaker control and zero-shot voice cloning",
+   "lang": "Python",
+   "stars": 1435,
+   "pushed_at": "2026-12-01T05:53:58Z",
+   "created_at": "2025-06-17T06:32:14Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "finetune",
+    "large-language-models",
+    "multilingual",
+    "podcast",
+    "sglang",
+    "speech-dialogue-generation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "用於長格式、多說話人對話合成的多語言模型，具有靈活的說話者控制和零樣本語音克隆",
+   "machine_zh": true
   },
   {
    "full_name": "liyupi/daxigua",
@@ -24199,7 +27526,8 @@ window.RADAR_DATA = {
     "daxigua"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "合成大西瓜（daxigua）開源魔改與快速發布專案由程式設計師魚皮整理製作，基於 Cocos2d-js 物理引擎與 Canvas 剛體碰撞實現經典的合成大西瓜 H5 休閒網頁小遊戲，並提供開箱即用的零代碼魔改配置方案。開發者與普通玩家無需修改複雜源碼，只需調整 extraSettings.js 配置文件並配合專屬在線改圖工具替換圖片音頻素材，即可輕鬆實現自定義水果圖案、替換背景與音樂、修改分數倍率、開啟無敵模式、大水果合成小水果、調節彈性與速度、選分彈窗以及去除廣告等十五種下落。倉庫附帶中文註解的 project.js 原始碼、Serve 與 Docker 本地運行腳本以及 Vercel 與騰訊",
+   "machine_zh": true
   },
   {
    "full_name": "designcomputer/mysql_mcp_server",
@@ -24228,7 +27556,36 @@ window.RADAR_DATA = {
     "mcp"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "模型上下文協定 (MCP) 伺服器，可實現與 MySQL 資料庫的安全交互",
+   "machine_zh": true
+  },
+  {
+   "full_name": "DualSubs/Universal",
+   "url": "https://github.com/DualSubs/Universal",
+   "desc": "通用流媒体平台增强及双语字幕解决方案",
+   "lang": "JavaScript",
+   "stars": 1423,
+   "pushed_at": "2026-12-12T09:26:41Z",
+   "created_at": "2022-02-28T11:53:06Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "dual-subtitles",
+    "streaming",
+    "streaming-services",
+    "subtitles",
+    "video",
+    "webvtt-subtitles"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "通用串流平台增強及雙語字幕解決方案",
+   "machine_zh": true
   },
   {
    "full_name": "lmy414/ai-chan-sheets",
@@ -24256,7 +27613,37 @@ window.RADAR_DATA = {
     "cc-by-nc-sa"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "基於 ZipZipPipe（胖次狐）AI 娘立繪的橫版完整設定圖補全：拆解為三視圖/表情/服裝/道具獨立素材，推定補全側背面，原生像素 1:1 拼接。 CC BY-NC-SA 4.0 非商業。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "Hao0321/Editkin",
+   "url": "https://github.com/Hao0321/Editkin",
+   "desc": "Community source for Editkin, a local-first video editor with an editable timeline and structured AI commands",
+   "lang": "TypeScript",
+   "stars": 1419,
+   "pushed_at": "2026-12-11T04:39:36Z",
+   "created_at": "2026-09-23T05:01:59Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-video-editing",
+    "local-first",
+    "open-source",
+    "tauri",
+    "typescript",
+    "video-editor"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Editkin 的社群資源，這是一款本地優先的影片編輯器，具有可編輯的時間軸和結構化的 AI 命令",
+   "machine_zh": true
   },
   {
    "full_name": "RIP-Comm/sossoldi",
@@ -24270,9 +27657,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-12T17:45:45Z",
    "created_at": "2022-09-05T16:26:53Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "免安裝設定，直接到App Store、Google Play或F-Droid搜尋「Sossoldi」下載安裝即可使用，是免費開源的個人財富管理／淨值追蹤App（支援iOS/Android），用來記錄資產、支出與投資，屬個人理財工具，非企業行銷用途。",
    "topics": [
     "dart",
@@ -24311,7 +27699,8 @@ window.RADAR_DATA = {
     "creative-writing"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "代理技能使模型遠離其在創意工作中第一個、最普通的選擇：名稱、想法、徽標、海報、UI。",
+   "machine_zh": true
   },
   {
    "full_name": "ChatbotXIO/ChatbotX",
@@ -24339,7 +27728,37 @@ window.RADAR_DATA = {
     "manychat-alternative"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "開源 ManyChat 替代方案，專為 AI 打造。跨 WhatsApp、TikTok、Facebook、Instagram、Telegram、Zalo、電子郵件、API 和網路聊天的全通路行銷 🤖",
+   "machine_zh": true
+  },
+  {
+   "full_name": "ttop32/MouseTooltipTranslator",
+   "url": "https://github.com/ttop32/MouseTooltipTranslator",
+   "desc": "Mouseover Translate Any Language At Once - Chrome Extension: PDF Translator, EBOOK, EPUB, OCR, TTS, NETFLIX, YOUTUBE DUAL SUBTITLES, GOOGLE DOCS, AI, VIEWER, GMAIL, WRITING, IMAGE, DUAL SUBS, MANGA, HOVER, DICTIONARY, WEBTOON, EDGE, JAPANESE, ENGLISH",
+   "lang": "JavaScript",
+   "stars": 1400,
+   "pushed_at": "2026-12-08T12:05:42Z",
+   "created_at": "2020-12-24T00:11:12Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "browser-extension",
+    "chatgpt",
+    "chrome",
+    "chrome-extension",
+    "dictionaries",
+    "dictionary"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "滑鼠懸停即可翻譯任何語言 - Chrome 擴充功能：PDF 翻譯器、電子書、EPUB、OCR、TTS、NETFLIX、YOUTUBE 雙字幕、GOOGLE DOCS、AI、閱讀器、GMAIL、寫作、圖像、雙字幕、漫畫、懸停、字典、WEBTOON、EDGE、日文、英文",
+   "machine_zh": true
   },
   {
    "full_name": "Dodaios/ste80-humanizer",
@@ -24369,7 +27788,8 @@ window.RADAR_DATA = {
     "codex"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "STE80 Humanizer：消除 AI 敘述並重寫文字 80% 的代理技能，達到 ASD-STE100（簡化技術英語），Andrej Karpathy 分享的方法。",
+   "machine_zh": true
   },
   {
    "full_name": "spiral-project/ihatemoney",
@@ -24420,7 +27840,8 @@ window.RADAR_DATA = {
     "swift"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "IDE 用於在原生 iOS 上開發本機程式碼 iOS 應用程式和實用程序，只需透過憑證和這些應用程式的自訂微內核即可。",
+   "machine_zh": true
   },
   {
    "full_name": "brianlee0113/hire-your-mck",
@@ -24449,7 +27870,8 @@ window.RADAR_DATA = {
     "mckinsey-style"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "像合作夥伴一樣簡單介紹。幾分鐘內即可獲得甲板。麥肯錫風格的平台，帶有可編輯的圖表和每個數字的來源 - 由前麥肯錫顧問創建。不隸屬於麥肯錫公司。",
+   "machine_zh": true
   },
   {
    "full_name": "oxylabs/how-to-scrape-google-finance",
@@ -24476,7 +27898,8 @@ window.RADAR_DATA = {
     "google-scraper"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "使用 Web Scraper API 從 Google 財經提取數據，包括股票名稱、定價和價格變化百分比。",
+   "machine_zh": true
   },
   {
    "full_name": "AllenDowney/ThinkStats",
@@ -24503,7 +27926,40 @@ window.RADAR_DATA = {
     "textbook"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Think Stats 第三版筆記本",
+   "machine_zh": true
+  },
+  {
+   "full_name": "chubbyguan/chubbyskills",
+   "url": "https://github.com/chubbyguan/chubbyskills",
+   "desc": "把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content into your personal knowledge base — image/video routing, subtitle-first transcription, feed subscriptions with daily digests, and a KB MCP server.",
+   "lang": "Python",
+   "stars": 1383,
+   "pushed_at": "2026-10-14T09:48:00Z",
+   "created_at": "2026-06-08T09:22:13Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Claude",
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "bilibili",
+    "chinese",
+    "claude-code",
+    "douyin"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "把中文全通路內容（抖音 / B站 / 小紅書 / 公眾號 / X / 播客）採集進個人知識庫的 14 個 AI Skill：圖文存圖、影片轉文字稿、字幕優先免 GPU、RSS/YouTube 訂閱調度與每日情報簡報，附帶知識庫 MCP server。 ｜ Ingest 中文 content into your personal knowledge base — image/video routing, subtitle-first transcription, feed subscriptions with daily digests, and a KB MCP server.",
+   "machine_zh": true
   },
   {
    "full_name": "onvoyage-ai/gtm-engineer-skills",
@@ -24533,7 +27989,8 @@ window.RADAR_DATA = {
     "seo"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "用於提高網站 AEO（人工智慧引擎優化）和 GEO（生成引擎優化）分數的 Claude Code 技能 — 16 項基礎檢查、6 個智慧維度、特定於框架的修復",
+   "machine_zh": true
   },
   {
    "full_name": "scrolltide/ai-studio-skill",
@@ -24563,7 +28020,36 @@ window.RADAR_DATA = {
     "claude-skills"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "克勞德的免費技能，用於滾動時移動的網站：滾動電影、分層視差、自繪製路徑。根據 Scrolltide 構建的真實來源構建，並在桌面和手機上的滾動檢查點進行檢查。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "InlitX/streak",
+   "url": "https://github.com/InlitX/streak",
+   "desc": "Minimal, private, ad-free habit tracker built with Flutter — track habits, build streaks, all offline.",
+   "lang": "Dart",
+   "stars": 1375,
+   "pushed_at": "2026-12-14T20:10:39Z",
+   "created_at": "2026-06-08T13:30:49Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "android",
+    "dart",
+    "fdroid",
+    "flutter",
+    "google",
+    "habit"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "使用 Flutter 建立的最小、私密、無廣告的習慣追蹤器 — 追蹤習慣、建立連續記錄，全部離線。",
+   "machine_zh": true
   },
   {
    "full_name": "neodevpro/neodevhost",
@@ -24590,7 +28076,40 @@ window.RADAR_DATA = {
     "adblocking"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "The Powerful Friendly Uptodate AD Blocking Hosts 最新強大而友善的去廣告",
+   "machine_zh": true
+  },
+  {
+   "full_name": "renezander030/capcut-cli",
+   "url": "https://github.com/renezander030/capcut-cli",
+   "desc": "Independent, unofficial CLI to edit CapCut and JianYing (剪映) projects — subtitles, timing, speed, volume, templates, cut long-form to shorts. No API needed, reads draft_content.json and draft_info.json (剪映草稿) directly. Not affiliated with ByteDance.",
+   "lang": "JavaScript",
+   "stars": 1373,
+   "pushed_at": "2026-12-13T01:55:27Z",
+   "created_at": "2026-04-13T08:19:44Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Claude",
+    "Plugin",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-agent",
+    "automation",
+    "capcut",
+    "capcut-api",
+    "capcut-automation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Independent, unofficial CLI to edit CapCut and JianYing (剪映) projects — subtitles, timing, speed, volume, templates, cut long-form to shorts. No API needed, reads draft_content.json and Not_infojson and draft.",
+   "machine_zh": true
   },
   {
    "full_name": "getmoneynote/moneynote",
@@ -24604,13 +28123,75 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-13T09:17:40Z",
    "created_at": "2023-05-31T05:33:20Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": "個人財務追蹤器"
+   "desc_zh": "個人財務追蹤器",
+   "machine_zh": true
+  },
+  {
+   "full_name": "kurbaitaev/ghost-editor",
+   "url": "https://github.com/kurbaitaev/ghost-editor",
+   "desc": "Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 21 styles.",
+   "lang": "Python",
+   "stars": 1367,
+   "pushed_at": "2026-12-15T01:05:41Z",
+   "created_at": "2026-09-24T02:02:11Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Codex",
+    "Claude",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-video-editor",
+    "capcut-alternative",
+    "captions",
+    "claude-code",
+    "claude-skills"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Claude Code 的開源 AI 影片編輯器。原始的談話頭接受，完成捲出。 21 種款式。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "henriquesebastiao/downtify",
+   "url": "https://github.com/henriquesebastiao/downtify",
+   "desc": "Download and listen to your music, playlists, and podcasts, along with album art and metadata",
+   "lang": "Python",
+   "stars": 1367,
+   "pushed_at": "2026-12-07T23:12:01Z",
+   "created_at": "2025-02-05T11:31:59Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "downloader",
+    "mp3",
+    "music",
+    "music-downloader",
+    "music-player",
+    "playlists"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "下載並收聽您的音樂、播放清單和播客，以及專輯封面和元數據",
+   "machine_zh": true
   },
   {
    "full_name": "borghei/Claude-Skills",
@@ -24643,7 +28224,8 @@ window.RADAR_DATA = {
     "claude-code"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為每個團隊提供 411 項 AI 技能、16 個代理商和 1,099 個 stdlib Python 工具：工程、UI/UX 設計、PM、行銷、C 級、合規性、業務運營、研究、創始人和 LinkedIn 工具包。安裝在 Claude Code、Cursor、Codex、Gemini、Copilot 和其他 6 個 AI 助理上。",
+   "machine_zh": true
   },
   {
    "full_name": "datalayer/jupyter-mcp-server",
@@ -24670,7 +28252,8 @@ window.RADAR_DATA = {
     "tools"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "🪐 🔧 Jupyter 的模型上下文協定 (MCP) 伺服器。",
+   "machine_zh": true
   },
   {
    "full_name": "infinitary-labs/infinitary-apps",
@@ -24699,7 +28282,36 @@ window.RADAR_DATA = {
     "multi-agent"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "您自己的人工智慧工作室，擁有一群人工智慧代理。與 iPhone 和 iPad 配套的開源桌面應用程式。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "cfig/Android_boot_image_editor",
+   "url": "https://github.com/cfig/Android_boot_image_editor",
+   "desc": "Parsing and re-packing Android boot.img/vbmeta.img/payload.bin, supporting Android 16",
+   "lang": "Java",
+   "stars": 1335,
+   "pushed_at": "2026-12-15T04:56:11Z",
+   "created_at": "2016-04-14T13:12:18Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "amg",
+    "android-boot",
+    "avb",
+    "mkboot",
+    "mkbootimg",
+    "recovery"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "解析並重新包裝Android boot.img/vbmeta.img/payload.bin，支援Android 16",
+   "machine_zh": true
   },
   {
    "full_name": "1276486/ZERO-X-Bypass-Jailbreak",
@@ -24728,7 +28340,8 @@ window.RADAR_DATA = {
     "claude"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection shell· jailbreak · prompt injection 代碼 L web shell shellby · pentest · red team · Windows. |",
+   "machine_zh": true
   },
   {
    "full_name": "pymc-labs/pymc-marketing",
@@ -24755,7 +28368,8 @@ window.RADAR_DATA = {
     "marketing"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "PyMC 中的貝葉斯行銷工具箱。媒體組合 (MMM)、客戶終身價值 (CLV)、買死 (BTYD) 模型等。",
+   "machine_zh": true
   },
   {
    "full_name": "aimeos/aimeos-typo3-dist",
@@ -24775,7 +28389,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "TYPO3 高效能網路商店電子商務分發",
+   "machine_zh": true
   },
   {
    "full_name": "Rishabh-creator601/Books",
@@ -24802,7 +28417,8 @@ window.RADAR_DATA = {
     "hypothesis-testing"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於不同程式領域的書籍/PDFS/EPUBS。閱讀成長並享受😊😊😊😊",
+   "machine_zh": true
   },
   {
    "full_name": "VirtoCommerce/vc-platform",
@@ -24829,7 +28445,8 @@ window.RADAR_DATA = {
     "e-commerce"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Virto 的商業創新平台。基於 Virto Atomic Architecture™ 建置的可用來源、模組化 .NET 商務後端。",
+   "machine_zh": true
   },
   {
    "full_name": "codelitdev/courselit",
@@ -24856,7 +28473,53 @@ window.RADAR_DATA = {
     "elearning"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "創建/銷售課程和數位下載，並在您自己的品牌網站上發布部落格。 Teachable、Thinkific、Podia 等的開源替代品。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "glink25/Cent",
+   "url": "https://github.com/glink25/Cent",
+   "desc": "完全免费、开源的多人协作记账 Web App | Completely free, open-source, collaborative accounting Web App",
+   "lang": "TypeScript",
+   "stars": 1307,
+   "pushed_at": "2026-12-15T03:54:41Z",
+   "created_at": "2025-08-29T05:29:30Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "accounting",
+    "pwa"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "完全免費、開放原始碼的多人協作記帳 Web App | Completely free, open-source, collaborative accounting Web App",
+   "machine_zh": true
+  },
+  {
+   "full_name": "Soul-AILab/SoulX-FlashHead",
+   "url": "https://github.com/Soul-AILab/SoulX-FlashHead",
+   "desc": "SoulX-FlashHead: A unified 1.3B-parameter framework designed for high-fidelity, infinite-length, and real-time streaming portrait video generation.",
+   "lang": "Python",
+   "stars": 1305,
+   "pushed_at": "2026-12-08T06:17:01Z",
+   "created_at": "2026-02-05T08:23:09Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "SoulX-FlashHead：統一的1.3B參數框架，專為高保真、無限長度、即時串流人像影片生成而設計。",
+   "machine_zh": true
   },
   {
    "full_name": "NVlabs/nanolize",
@@ -24886,7 +28549,36 @@ window.RADAR_DATA = {
     "mcp"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "將任何儲存庫重寫為 Nano 儲存庫。 https://discord.com/invite/dfVuTAB4GD",
+   "machine_zh": true
+  },
+  {
+   "full_name": "Chevron7Locked/kima-hub",
+   "url": "https://github.com/Chevron7Locked/kima-hub",
+   "desc": "Kima Hub is built for music lovers who want the convenience of streaming services without sacrificing ownership of their library. Point it at your music collection, and Kima handles the rest: artist discovery, personalized playlists, podcast subscriptions, and seamless integration with tools you alr",
+   "lang": "TypeScript",
+   "stars": 1301,
+   "pushed_at": "2026-12-10T03:26:37Z",
+   "created_at": "2025-11-30T01:01:04Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "audiobook-player",
+    "lyrics",
+    "lyrics-fetcher",
+    "music",
+    "music-sharing",
+    "musicplayer"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Kima Hub 專為希望享受串流媒體服務便利而又不犧牲音樂庫所有權的音樂愛好者而打造。將其指向您的音樂收藏，Kima 將處理剩下的事情：藝術家發現、個性化播放清單、播客訂閱以及與您常用的工具的無縫集成",
+   "machine_zh": true
   },
   {
    "full_name": "alexeyw/lot-map",
@@ -24916,7 +28608,36 @@ window.RADAR_DATA = {
     "developer-tools"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Claude Code 的地塊地圖：聊天旁邊的即時地圖，顯示代理商正在做什麼。工具呼叫、模型步驟、掛鉤、技能和子代理程式會在發生時亮起。僅本地化，支援 8 種語言。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "SethRobinson/Patchy",
+   "url": "https://github.com/SethRobinson/Patchy",
+   "desc": "Open-source image editor focused on PSD compatibility and workflows familiar to Adobe Photoshop users.",
+   "lang": "C++",
+   "stars": 1294,
+   "pushed_at": "2026-12-15T01:50:05Z",
+   "created_at": "2026-05-29T04:35:06Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "affinity",
+    "editor",
+    "image",
+    "layer",
+    "photoshop",
+    "psd"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "開源影像編輯器專注於 PSD 相容性和 Adob​​e Photoshop 使用者熟悉的工作流程。",
+   "machine_zh": true
   },
   {
    "full_name": "yjz211/vivid-illustration-skill",
@@ -24938,7 +28659,64 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "讓 AI 用你的數據生成科研圖表：108 個配方，鮮豔與穩重兩種風格，多套配色，交付圖片與源碼。僅限個人非商業使用。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "denizsafak/AutoSubSync",
+   "url": "https://github.com/denizsafak/AutoSubSync",
+   "desc": "Automatic subtitle synchronization tool.",
+   "lang": "Python",
+   "stars": 1286,
+   "pushed_at": "2026-11-30T15:42:47Z",
+   "created_at": "2024-03-21T23:52:27Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "automatic-subtitle",
+    "caption",
+    "captions",
+    "ffmpeg",
+    "srt",
+    "srt-subtitles"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "自動字幕同步工具。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "SkyD666/PodAura",
+   "url": "https://github.com/SkyD666/PodAura",
+   "desc": "All-in-on podcast app for RSS, media dl & play. MVI arch, Material You style. ⭐️ Star to support!",
+   "lang": "Kotlin",
+   "stars": 1285,
+   "pushed_at": "2026-12-14T17:50:44Z",
+   "created_at": "2024-02-07T16:20:43Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "android",
+    "apple",
+    "compose",
+    "compose-multiplatform",
+    "jetpack-compose",
+    "kotlin"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "用於 RSS、媒體 dl 和播放的一體化播客應用程式。 MVI 拱門，Material You 風格。 ⭐️星星支持！",
+   "machine_zh": true
   },
   {
    "full_name": "shopperlabs/shopper",
@@ -24965,7 +28743,8 @@ window.RADAR_DATA = {
     "livewire"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "使用 Laravel 建立的無頭電子商務管理系統，用於建立和管理線上商店。",
+   "machine_zh": true
   },
   {
    "full_name": "ravikiranvm/aws-finops-dashboard",
@@ -24985,7 +28764,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "使用 Python 和 Rich 庫建立的基於終端的 AWS 成本和資源儀表板。它概述了按帳戶劃分的 AWS 支出、服務等級細分、預算追蹤和 EC2 執行個體摘要。",
+   "machine_zh": true
   },
   {
    "full_name": "komako-workshop/stringers",
@@ -25017,7 +28797,56 @@ window.RADAR_DATA = {
     "cursor"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "提供 AI 助理製作手機應用的開發資源，包含多種 iOS 介面風格，方便獨立開發者參考。"
+  },
+  {
+   "full_name": "tharunbirla/LibreCuts",
+   "url": "https://github.com/tharunbirla/LibreCuts",
+   "desc": "LibreCuts is a free, open-source video editor for Android that prioritizes simplicity and efficiency.",
+   "lang": "Kotlin",
+   "stars": 1271,
+   "pushed_at": "2026-12-04T21:08:09Z",
+   "created_at": "2024-10-16T12:26:39Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "LibreCuts 是一款適用於 Android 的免費開源影片編輯器，優先考慮簡單性和效率。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "zexadev/gemini-web2api-go",
+   "url": "https://github.com/zexadev/gemini-web2api-go",
+   "desc": "Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. Gemini 4 Argon from a paid account cookie, strict_model (429 instead of a silent downgrade), cookie pool with auto-renewal, proxy pool, admin panel, image & video generation, single Go binary · 把 Gemini 网页反代成 OpenAI 兼容 / Ge",
+   "lang": "Go",
+   "stars": 1269,
+   "pushed_at": "2026-12-15T08:19:55Z",
+   "created_at": "2026-05-29T10:23:52Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "api-proxy",
+    "chrome-fingerprint",
+    "free-gemini-api",
+    "gemini",
+    "gemini-4-argon",
+    "gemini-api"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. Gemini 4 Argon from a paid account cookie, strict_model (429 instead of a silent downgrade), cookie pool with auto-renewal,xy pool, admin isalsion, Gora​​an binity, binity, bin 面, gene binvidels, binity, bin 面網頁反代成 OpenAI 相容 / Ge",
+   "machine_zh": true
   },
   {
    "full_name": "facioquo/stock-indicators-dotnet",
@@ -25045,7 +28874,36 @@ window.RADAR_DATA = {
     "indicator"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Stock Indicators for .NET is a C# NuGet package that transforms raw equity, commodity, forex, or cryptocurrency financial market price quotes into technical indicators and trading insights.您建立在交易演算法、這些基本資料的投資工具中需要這些基本資料",
+   "machine_zh": true
+  },
+  {
+   "full_name": "shub39/Grit",
+   "url": "https://github.com/shub39/Grit",
+   "desc": "🔨 A Simple todo list and habit tracker for Android",
+   "lang": "Kotlin",
+   "stars": 1264,
+   "pushed_at": "2026-12-14T08:51:30Z",
+   "created_at": "2024-06-06T12:37:31Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "android-application",
+    "habit-tracking",
+    "hacktoberfest",
+    "jetpack",
+    "jetpack-compose",
+    "jetpackcompose"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "🔨 適用於 Android 的簡單待辦事項清單和習慣追蹤器",
+   "machine_zh": true
   },
   {
    "full_name": "yuxingxin/RxJava-Essentials-CN",
@@ -25068,7 +28926,8 @@ window.RADAR_DATA = {
     "rxjava-essentials"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "RxJava Essentials 中文翻譯版 僅供交流學習使用，嚴禁商業用途",
+   "machine_zh": true
   },
   {
    "full_name": "loganmarchione/homelab-svg-assets",
@@ -25088,7 +28947,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "家庭實驗室相關軟體、產品和品牌的全彩 SVG 圖標",
+   "machine_zh": true
   },
   {
    "full_name": "failsafe-security/artex",
@@ -25116,7 +28976,7 @@ window.RADAR_DATA = {
     "cybersecurity"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "面向資安團隊的多代理測試專案，讓多個 AI 助理分工評估風險，實際適用範圍需核對專案文件。"
   },
   {
    "full_name": "modelcontextprotocol/quickstart-resources",
@@ -25136,7 +28996,8 @@ window.RADAR_DATA = {
    "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "模型上下文協定教程中的伺服器和客戶端儲存庫",
+   "machine_zh": true
   },
   {
    "full_name": "warmbly/warmbly",
@@ -25163,7 +29024,8 @@ window.RADAR_DATA = {
     "email-sender"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "最大的開源 B2B 冷外展和電子郵件預熱服務。",
+   "machine_zh": true
   },
   {
    "full_name": "zxcvbn-ts/zxcvbn",
@@ -25207,7 +29069,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於網頁瀏覽器的 Stockfish 西洋棋引擎",
+   "machine_zh": true
   },
   {
    "full_name": "ALwrity/ALwrity",
@@ -25253,13 +29116,44 @@ window.RADAR_DATA = {
    "pushed_at": "2026-09-29T12:19:34Z",
    "created_at": "2026-08-25T03:53:33Z",
    "keywords": [
-    "電商"
+    "電商",
+    "內容製作"
    ],
-   "category": "mkt",
+   "category": "create",
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "KwaiMind，一種用於通用和電子商務編輯的影像編輯模型。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "rockbenben/subtitle-translator",
+   "url": "https://github.com/rockbenben/subtitle-translator",
+   "desc": "Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 130+ languages, 28 LLM providers, timing untouched ｜ 整季字幕一次译完，时轴不动，支持 130+ 语言",
+   "lang": "TypeScript",
+   "stars": 1229,
+   "pushed_at": "2026-12-14T20:38:13Z",
+   "created_at": "2025-03-23T10:13:20Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-translation",
+    "ass",
+    "batch-translation",
+    "bilingual",
+    "bilingual-subtitles",
+    "captions"
+   ],
+   "category": "create",
+   "usage": "到專案頁 Releases 區下載安裝檔使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Translate a whole season of subtitles in one pass — .srt/.ass/.vtt/.lrc, 130+ languages, 28 LLM providers, timing untouched ｜ 整季字幕一次譯完，時軸不動，支援 130+ 語言",
+   "machine_zh": true
   },
   {
    "full_name": "Artemis-RGB/Artemis",
@@ -25285,7 +29179,36 @@ window.RADAR_DATA = {
     "rgb-perhipherals"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為許多不同品牌的 RGB 週邊提供先進的統一照明",
+   "machine_zh": true
+  },
+  {
+   "full_name": "libass/libass",
+   "url": "https://github.com/libass/libass",
+   "desc": "libass is a portable subtitle renderer for the ASS/SSA (Advanced Substation Alpha/Substation Alpha) subtitle format.",
+   "lang": "C",
+   "stars": 1226,
+   "pushed_at": "2026-12-14T04:47:57Z",
+   "created_at": "2013-07-26T23:11:51Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "advanced-substation-alpha",
+    "ass",
+    "c",
+    "cross-platform",
+    "libass",
+    "ssa"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "libass 是 ASS/SSA（Advanced Substation Alpha/Substation Alpha）字幕格式的便攜式字幕渲染器。",
+   "machine_zh": true
   },
   {
    "full_name": "openstack/kolla",
@@ -25332,7 +29255,8 @@ window.RADAR_DATA = {
     "workflow"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Human-led MAS toolkit: 16 roles, 6 group templates, four platform bundles, evidence-based review and handoff. 一人成队：一个人统筹多智能体协作。",
+   "machine_zh": true
   },
   {
    "full_name": "sbwml/halflife-list",
@@ -25352,7 +29276,64 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "ABP/ublock 广告过滤规则（每周一早上 8 点更新）",
+   "machine_zh": true
+  },
+  {
+   "full_name": "aizhimou/pigeon-pod",
+   "url": "https://github.com/aizhimou/pigeon-pod",
+   "desc": "Listen to YouTube & Bilibili. Anywhere.",
+   "lang": "Java",
+   "stars": 1221,
+   "pushed_at": "2026-10-09T08:20:55Z",
+   "created_at": "2025-08-23T05:28:12Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "listenbox",
+    "mantine-ui",
+    "podcast",
+    "podsync",
+    "react",
+    "self-hosted"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "收聽 YouTube 和 Bilibili。任何地方。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "syntaxfm/website",
+   "url": "https://github.com/syntaxfm/website",
+   "desc": "Syntax Podcast Website",
+   "lang": "TypeScript",
+   "stars": 1215,
+   "pushed_at": "2026-12-14T19:57:37Z",
+   "created_at": "2017-06-19T21:28:08Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "css",
+    "hacktoberfest",
+    "html",
+    "javascript",
+    "svelte",
+    "sveltekit"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "文法播客網站",
+   "machine_zh": true
   },
   {
    "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
@@ -25379,7 +29360,8 @@ window.RADAR_DATA = {
     "gta-vi"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "開源 GTA VI (GTA 6) 逆向工程工具、RAGE 9 / RPF9 存檔瀏覽器、TTPF 紋理和 ADAT/AWC 音訊解碼器、格式文件和 Xbox Series / PS5 轉換層的精選清單。",
+   "machine_zh": true
   },
   {
    "full_name": "learningequality/kolibri",
@@ -25434,7 +29416,8 @@ window.RADAR_DATA = {
     "threejs"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "給你的代理人一個目標、一個標準和時間，然後就讓它開始吧。必須匹配參考圖像或視頻的視覺構建的代理技能。",
+   "machine_zh": true
   },
   {
    "full_name": "Zen-Labs-Corp/hatamoto",
@@ -25465,7 +29448,39 @@ window.RADAR_DATA = {
     "go"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Hatamoto：Go 中的快速、安全、自架 CMS，具有簽名的 WebAssembly 插件和自動更新以及內建的 AI 分析",
+   "machine_zh": true
+  },
+  {
+   "full_name": "jackwener/bilibili-cli",
+   "url": "https://github.com/jackwener/bilibili-cli",
+   "desc": "A CLI for Bilibili — browse videos, users, search, and feeds from the terminal",
+   "lang": "Python",
+   "stars": 1199,
+   "pushed_at": "2026-12-08T06:47:31Z",
+   "created_at": "2026-03-04T09:17:54Z",
+   "keywords": [
+    "AI",
+    "Claude",
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-agent",
+    "automation",
+    "bilibili",
+    "bilibili-cli",
+    "claude-code",
+    "cli"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Bilibili 的 CLI — 從終端瀏覽影片、使用者、搜尋和提要",
+   "machine_zh": true
   },
   {
    "full_name": "Yaozhil/mpv-Yaozhi",
@@ -25492,7 +29507,36 @@ window.RADAR_DATA = {
     "mpv-scripts"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "mpv-Yaozhi 自制整合包 -重构mpv播放内核 - 自制 UI 优化、可视化配置脚本、弹幕、中文 stats",
+   "machine_zh": true
+  },
+  {
+   "full_name": "wladradchenko/wunjo.wladradchenko.ru",
+   "url": "https://github.com/wladradchenko/wunjo.wladradchenko.ru",
+   "desc": "Wunjo Make: Face Swap, Lip Sync, Control Remove Objects & Text & Background, Restyling, Audio Separator, Clone Voice, Video Generation. Open Source, Local & Free.",
+   "lang": "C++",
+   "stars": 1193,
+   "pushed_at": "2026-10-21T11:22:21Z",
+   "created_at": "2023-04-26T05:44:09Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "controlnet",
+    "deepfake",
+    "diffusion-models",
+    "face-animation",
+    "face-swap",
+    "free"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Wunjo Make：臉部交換、嘴唇同步、控制刪除物件、文字和背景、重新造型、音訊分離器、克隆語音、視訊生成。開源、本地且免費。",
+   "machine_zh": true
   },
   {
    "full_name": "mars-tw/anti-gambling-trader-tw",
@@ -25522,7 +29566,8 @@ window.RADAR_DATA = {
     "claude-code"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "免費開源的投資反詐、交易統計與自動化交易程式工具：預設 PaperBroker，提供 14 種券商／交易所選項；交易紀錄分析在本機執行。",
+   "machine_zh": true
   },
   {
    "full_name": "kostja94/marketing-skills",
@@ -25587,6 +29632,40 @@ window.RADAR_DATA = {
    "desc_zh": "開源的中國 A 股本地資料湖：涵蓋滬深行情、財務、期貨、資金流向、公告、指數與總體經濟等 86 個每日更新資料集，內建還原權息與歷史成分，免註冊、免 Token，可自架，並提供 MCP 供 AI 助手使用。屬量化研究用途，不構成投資建議。"
   },
   {
+   "full_name": "ChatCut-Inc/agent-plugin",
+   "url": "https://github.com/ChatCut-Inc/agent-plugin",
+   "desc": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and filler words, create motion graphics, and export an editable t",
+   "lang": "JavaScript",
+   "stars": 1189,
+   "pushed_at": "2026-12-15T08:54:40Z",
+   "created_at": "2026-06-25T09:45:29Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Codex",
+    "Claude",
+    "Plugin",
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-video-editor",
+    "captions",
+    "chatgpt",
+    "claude-code",
+    "codex"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "面向特工的人工智慧影片編輯器。適用於 Codex、ChatGPT、Claude Code、Cursor、Grok、Gemini CLI、WorkBuddy、Doubao Work 和 Qwen Work 的 ChatCut 插件和 MCP 伺服器：透過聊天編輯您自己的素材、添加字幕和副標題、刪除靜音和填充詞、建立動態圖形以及可編輯的文字",
+   "machine_zh": true
+  },
+  {
    "full_name": "ldqk/Masuit.MyBlogs",
    "url": "https://github.com/ldqk/Masuit.MyBlogs",
    "desc": "基于C#/.NET10+vue3的 masuit.org个人博客站项目源码，https://masuit.org ，供参考、学习、引用、非商业性质的部署。",
@@ -25611,7 +29690,8 @@ window.RADAR_DATA = {
     "masuit"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "基于C#/.NET10+vue3的 masuit.org个人博客站项目源码，https://masuit.org ，供参考、学习、引用、非商业性质的部署。",
+   "machine_zh": true
   },
   {
    "full_name": "rampstackco/claude-skills",
@@ -25643,7 +29723,8 @@ window.RADAR_DATA = {
     "claude-code"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "與堆疊無關的 Claude 技能涵蓋整個網站生命週期：品牌、設計、內容、SEO、開發、營運、成長和研究。建置、交付、審核、優化。",
+   "machine_zh": true
   },
   {
    "full_name": "chr233/PureNGA",
@@ -25669,7 +29750,8 @@ window.RADAR_DATA = {
     "xposed"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "NGA 去广告Xposed模块 支持 Lspatch",
+   "machine_zh": true
   },
   {
    "full_name": "erkamyaman/safe-anything",
@@ -25700,7 +29782,8 @@ window.RADAR_DATA = {
     "devsecops"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "在別人之前找到漏洞。您的程式碼和 AI 代理程式的安全審查者：110 個規則 · 9 種語言 · 15 種鎖定檔案格式 · MCP 伺服器、Claude Code 外掛程式和 GitHub Action。 100% 生鏽。",
+   "machine_zh": true
   },
   {
    "full_name": "JKorf/Binance.Net",
@@ -25782,7 +29865,8 @@ window.RADAR_DATA = {
     "sandbox"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Okou 連接到您的團隊已經使用的工具並在您的控制下完成行銷、銷售、工程和營運方面的工作。",
+   "machine_zh": true
   },
   {
    "full_name": "whisper-money/whisper-money",
@@ -25796,9 +29880,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-14T15:02:38Z",
    "created_at": "2025-11-07T21:43:02Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "budgeting",
@@ -25836,7 +29921,8 @@ window.RADAR_DATA = {
     "drawing-tablet"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+   "machine_zh": true
   },
   {
    "full_name": "zhanghao123vip/ai-manju-skills",
@@ -25864,7 +29950,8 @@ window.RADAR_DATA = {
     "prompt-engineering"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "21 個題材的 AI 漫劇全流程 Skill：一點點子生成企圖案、資產圖提示詞、分集劇本、分鏡與視訊提示詞。可用於 Claude Code、WorkBuddy、DeepSeek",
+   "machine_zh": true
   },
   {
    "full_name": "CoderL98/hghub-plugins",
@@ -25884,7 +29971,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "HGhub HPP 1.0 單一檔案外掛程式與訂閱源",
+   "machine_zh": true
   },
   {
    "full_name": "finlater/weread.koplugin",
@@ -25912,7 +30000,8 @@ window.RADAR_DATA = {
     "koreader-plugins"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一款輕量、簡約、省電的微信讀書 koreader 插件，在 koreader 裡閱讀微信讀書裡的書籍、公眾號文章，支持閱讀進度同步，閱讀時長上報和統計，本地書籍支持獲取微信讀書劃線和想法內容，支持Kindle、Kobo等所有能安裝 koreader 的設備。",
+   "machine_zh": true
   },
   {
    "full_name": "TanStack/tanstack.com",
@@ -25932,7 +30021,36 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "所有 TanStack 專案的行銷和文件網站",
+   "machine_zh": true
+  },
+  {
+   "full_name": "madeofpendletonwool/PinePods",
+   "url": "https://github.com/madeofpendletonwool/PinePods",
+   "desc": "Pinepods is a complete podcast management system that allows you to play, download, and keep track of podcasts you enjoy. All self hosted and enjoyed on your own server!",
+   "lang": "Rust",
+   "stars": 1140,
+   "pushed_at": "2026-12-06T21:06:06Z",
+   "created_at": "2022-09-03T02:39:09Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "fastapi",
+    "hacktoberfest",
+    "mariadb",
+    "podcast-player",
+    "podcasts",
+    "postgres"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Pinepods 是一個完整的播客管理系統，可讓您播放、下載和追蹤您喜歡的播客。全部自行託管並在您自己的伺服器上享用！",
+   "machine_zh": true
   },
   {
    "full_name": "elax46/custom-brand-icons",
@@ -25946,9 +30064,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-14T08:06:54Z",
    "created_at": "2021-05-12T21:48:11Z",
    "keywords": [
-    "品牌"
+    "品牌",
+    "生活應用"
    ],
-   "category": "agent",
+   "category": "life",
    "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
    "topics": [
     "custom-icons",
@@ -25959,7 +30078,8 @@ window.RADAR_DATA = {
     "icons-pack"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "家庭助理的自訂品牌圖標",
+   "machine_zh": true
   },
   {
    "full_name": "lmdk321321/GPT-Rankings",
@@ -25989,7 +30109,8 @@ window.RADAR_DATA = {
     "chatgpt-api"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "AI 轉機 · API 轉機 · GPT 轉機 · 大模型 API 排行 · 轉機站排行榜 · AI中轉站排行榜 · 最好用的AI中轉站 · 國內AI中轉站排行榜 · 全網最全AI中轉站 · AI中轉站推薦· 國內AI轉站 · OpenAI API Proxy 排行 · Claude API 轉機 · Claude Code 轉 · Codex 轉 · Codex API 轉 · 國內無法支付 OpenAI API 怎麼辦 · 找 ChatGPT API 優惠 · GPT API 便宜",
+   "machine_zh": true
   },
   {
    "full_name": "Ibexoft/awesome-startup-tools-list",
@@ -26020,7 +30141,8 @@ window.RADAR_DATA = {
     "crm"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "新創公司應使用的所有工具的清單。",
+   "machine_zh": true
   },
   {
    "full_name": "rapidloop/pgmetrics",
@@ -26047,7 +30169,8 @@ window.RADAR_DATA = {
     "monitoring"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "從正在運行的 PostgreSQL 伺服器收集並顯示資訊和統計信息",
+   "machine_zh": true
   },
   {
    "full_name": "The-Osint-Toolbox/Social-Media-OSINT",
@@ -26074,7 +30197,8 @@ window.RADAR_DATA = {
     "kik"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "社群媒體 OSINT 集合包含 - 工具、科技和間諜技術。",
+   "machine_zh": true
   },
   {
    "full_name": "mozilla-ai/otari",
@@ -26102,7 +30226,8 @@ window.RADAR_DATA = {
     "cost-tracking"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "您自己運行的開源人工智慧網關。適用於 40 多家供應商的一個端點，具有虛擬金鑰、預算和使用情況追蹤功能。",
+   "machine_zh": true
   },
   {
    "full_name": "aimeos/ai-admin-jqadm",
@@ -26123,7 +30248,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Aimeos電商基於Vue.js+Bootstrap的管理介面",
+   "machine_zh": true
   },
   {
    "full_name": "JC0v0/Customer-Agent",
@@ -26144,7 +30270,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "電商智慧客服系統，支援AI客服回复，關鍵字轉人工",
+   "machine_zh": true
   },
   {
    "full_name": "marcus/nightshift",
@@ -26187,7 +30314,37 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Aimeos 電子商務 HTML 用戶端元件",
+   "machine_zh": true
+  },
+  {
+   "full_name": "xuliang2024/video-watermark-remover",
+   "url": "https://github.com/xuliang2024/video-watermark-remover",
+   "desc": "开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase logos & embedded subtitles by video inpainting. Batch cleanup for TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted",
+   "lang": "TypeScript",
+   "stars": 1099,
+   "pushed_at": "2026-11-30T23:12:28Z",
+   "created_at": "2026-11-24T22:48:47Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-watermark-remover",
+    "hardsub",
+    "inpainting",
+    "logo-remover",
+    "remove-watermark-from-video",
+    "short-drama"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "開源影片去浮水印工具：AI 無痕去浮水印、批次去浮水印、視訊浮水印移除、抖音去浮水印，支援影片去字幕、去硬字幕與影片抹除，面對短劇出海 | AI Video Watermark Remover & Hardcoded Subtitle Remover: remove watermark from video, erase substeo embeerald 片. TikTok, Douyin, Sora, Veo, Kling, Seedance & YouTube. Open-source self-hosted",
+   "machine_zh": true
   },
   {
    "full_name": "ShiGuangSchedule/shiguangschedule",
@@ -26214,7 +30371,8 @@ window.RADAR_DATA = {
     "school-schedule"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "一款開源、無廣告、極簡主義的課程表 APP，支援教務匯入",
+   "machine_zh": true
   },
   {
    "full_name": "Runeicons/runeicons",
@@ -26234,7 +30392,8 @@ window.RADAR_DATA = {
    "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "開源圖示庫： 900 多個五種風格的圖示（輪廓、雙色調、填充、像素化、玻璃）、瀏覽器編輯器、1,100 多個品牌標誌和 npm 包",
+   "machine_zh": true
   },
   {
    "full_name": "Belluxx/sharp-search",
@@ -26254,7 +30413,8 @@ window.RADAR_DATA = {
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "搜尋通過機器人檢查的 MCP。沒有瀏覽器，沒有 API 金鑰。",
+   "machine_zh": true
   },
   {
    "full_name": "Chooloo/koler",
@@ -26278,6 +30438,35 @@ window.RADAR_DATA = {
    ],
    "section": "established",
    "desc_zh": "原文僅寫「只是一個手機 App」，說明極簡，無法判斷具體功能，需進入專案頁面確認用途。"
+  },
+  {
+   "full_name": "ucatal/awesome-ielts",
+   "url": "https://github.com/ucatal/awesome-ielts",
+   "desc": "A curated list of IELTS resources: practice tests, writing and speaking tools, vocabulary apps, YouTube channels and podcasts.",
+   "lang": null,
+   "stars": 1076,
+   "pushed_at": "2026-12-14T11:04:34Z",
+   "created_at": "2016-08-02T10:19:30Z",
+   "keywords": [
+    "awesome",
+    "內容製作"
+   ],
+   "topics": [
+    "awesome",
+    "awesome-list",
+    "english",
+    "english-learning",
+    "ielts",
+    "ielts-preparation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "精選的雅思資源清單：練習測驗、寫作和口語工具、詞彙應用程式、YouTube 頻道和播客。",
+   "machine_zh": true
   },
   {
    "full_name": "huangkaoya/ts-redalert2",
@@ -26304,7 +30493,8 @@ window.RADAR_DATA = {
     "webra2"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "「紅色警戒2」「尤里的復仇」網頁仿版原始碼 Red Alert2 & Yuri‘s Remaster Source Code. 基本上實現了功能復刻，而且可以平替一些商業化項目",
+   "machine_zh": true
   },
   {
    "full_name": "aimeos/ai-laravel",
@@ -26325,7 +30515,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於 Aimeos 網上商店和電子商務解決方案的 Laravel 適配器",
+   "machine_zh": true
   },
   {
    "full_name": "aimeos/ai-controller-jobs",
@@ -26346,17 +30537,76 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Aimeos 電子商務作業控制器",
+   "machine_zh": true
+  },
+  {
+   "full_name": "kingcharleslzy-ai/DSH-Spicy",
+   "url": "https://github.com/kingcharleslzy-ai/DSH-Spicy",
+   "desc": "完美适配 Purge 的 NSFW content creation 插件。在 DeepSeek Harness 中用自托管模型创作成人向图像、有声视频与多镜头短片，支持参考图编辑、LoRA 风格控制和 Agent 分镜剪辑。",
+   "lang": "TypeScript",
+   "stars": 1064,
+   "pushed_at": "2026-11-13T18:57:12Z",
+   "created_at": "2026-10-16T12:29:18Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Plugin",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-agent-tools",
+    "apple-silicon",
+    "comfyui",
+    "controlnet",
+    "cuda"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "完美適合 Purge 的 NSFW content creation 外掛程式。在 DeepSeek Harness 中以自架模型創作成人向影像、有聲影片與多鏡頭短片，支援參考圖編輯、LoRA 風格控制和 Agent 分鏡剪輯。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "MartinDelophy/ai-video-editor",
+   "url": "https://github.com/MartinDelophy/ai-video-editor",
+   "desc": "Open-source, local-first video editor where creators and AI agents edit the same real timeline.",
+   "lang": "JavaScript",
+   "stars": 1061,
+   "pushed_at": "2026-12-13T06:52:31Z",
+   "created_at": "2026-07-09T04:43:11Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-music",
+    "ai-video-editor",
+    "ai-voiceover",
+    "automatic-captions",
+    "browser-ai"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "開源、本地優先的影片編輯器，創作者和人工智慧代理可以編輯相同的真實時間軸。",
+   "machine_zh": true
   },
   {
    "full_name": "boringmarketer/boring-marketing-skills",
    "url": "https://github.com/boringmarketer/boring-marketing-skills",
    "desc": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
    "lang": "Python",
-   "stars": 1061,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
+   "stars": 1060,
    "pushed_at": "2026-11-17T22:53:58Z",
    "created_at": "2026-11-16T15:09:46Z",
    "keywords": [
@@ -26367,10 +30617,9 @@ window.RADAR_DATA = {
     "行銷",
     "SEO",
     "廣告",
-    "商業"
+    "商業",
+    "內容製作"
    ],
-   "category": "mkt",
-   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -26379,8 +30628,14 @@ window.RADAR_DATA = {
     "copywriting",
     "local-seo"
    ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為您的 AI 代理提供 32 種免費行銷技能：研究、定位、文案、頁面、SEO、AI 搜尋、廣告、電子郵件和內容，以及深入的本地業務包。麻省理工學院。",
+   "machine_zh": true
   },
   {
    "full_name": "my-name-is-alan/iDuanJu",
@@ -26407,7 +30662,37 @@ window.RADAR_DATA = {
     "swift"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "i短劇：免費開源的 iOS 多源短劇/影片/漫畫/Telegram 聚合播放器（SwiftUI + QuickJS 外掛程式沙箱）。 GPL-3.0，禁止付費分送。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "0xsline/StoryGen-Atelier",
+   "url": "https://github.com/0xsline/StoryGen-Atelier",
+   "desc": "AI-assisted storyboard and video generation tool. Uses Gemini for generating storyboard text and frames, Vertex AI Veo for generating transition clips, and ffmpeg for stitching the final video. Built-in logs and gallery management.",
+   "lang": "JavaScript",
+   "stars": 1055,
+   "pushed_at": "2026-09-17T04:29:39Z",
+   "created_at": "2025-12-03T12:30:22Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ffmpeg",
+    "gemini",
+    "google",
+    "google-cloud-platform",
+    "veo",
+    "veo3"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "人工智慧輔助故事板和視訊生成工具。使用 Gemini 產生故事板文字和幀，使用 Vertex AI Veo 產生過渡剪輯，使用 ffmpeg 拼接最終影片。內建日誌和圖庫管理。",
+   "machine_zh": true
   },
   {
    "full_name": "mylhyl/Android-CircleDialog",
@@ -26434,7 +30719,8 @@ window.RADAR_DATA = {
     "dialogs"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "仿IOS圓角對話框、進度條、列錶框、輸入框，ad廣告框，支援橫豎屏切換",
+   "machine_zh": true
   },
   {
    "full_name": "aimeos/ai-typo3",
@@ -26455,7 +30741,8 @@ window.RADAR_DATA = {
    "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "適用於 Aimeos 網上商店和電子商務解決方案的 TYPO3 適配器",
+   "machine_zh": true
   },
   {
    "full_name": "iDoka/awesome-automotive-can-id",
@@ -26483,7 +30770,37 @@ window.RADAR_DATA = {
     "can"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": ":tractor：將各種汽車品牌/型號的 CAN ID 及其有效負載收集到一處。可能對網路安全研究人員、逆向工程師和汽車電子愛好者有用。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "thu-ml/Causal-Forcing",
+   "url": "https://github.com/thu-ml/Causal-Forcing",
+   "desc": "[ICML 2026] Official codebase for \"Causal Forcing: Autoregressive Diffusion Distillation Done Right for High-Quality Real-Time Interactive Video Generation\" & Causal Forcing++",
+   "lang": "Python",
+   "stars": 1048,
+   "pushed_at": "2026-11-19T13:09:27Z",
+   "created_at": "2026-02-01T09:30:13Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "auto-regressive-diffusion-model",
+    "autoregressive-models",
+    "consistency-models",
+    "diffusion",
+    "diffusion-models",
+    "distillation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "[ICML 2026]「因果強迫：自回歸擴散蒸餾正確實現高品質即時互動視訊產生」和因果強迫++的官方程式碼庫",
+   "machine_zh": true
   },
   {
    "full_name": "worm128/AI-YinMei",
@@ -26503,7 +30820,8 @@ window.RADAR_DATA = {
    "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
    "topics": [],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "AI吟美-人工智慧主播-Vtuber-桌寵-智能體",
+   "machine_zh": true
   },
   {
    "full_name": "open-net-worth-ai/open-net-worth",
@@ -26520,9 +30838,10 @@ window.RADAR_DATA = {
     "AI",
     "Claude",
     "MCP",
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "agentic-trader",
@@ -26533,7 +30852,8 @@ window.RADAR_DATA = {
     "investment-tracker"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Claude 和 ChatGPT 個人理財的自架替代方案。人工智慧代理可以管理您的預算和投資，並可以進行交易。",
+   "machine_zh": true
   },
   {
    "full_name": "sherwinvishesh/clara",
@@ -26563,7 +30883,53 @@ window.RADAR_DATA = {
     "coding-agents"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "與編碼代理商合作的軟體團隊的專案管理。板子在你的倉庫中是 Markdown 的；人們使用 CLI 和網路板，代理商使用 MCP。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "steffest/DPaint-js",
+   "url": "https://github.com/steffest/DPaint-js",
+   "desc": "Webbased image editor, modeled after the legendary Deluxe Paint with a focus on retro Amiga file formats: read and write Amiga icon files and IFF ILBM images/animations",
+   "lang": "JavaScript",
+   "stars": 1038,
+   "pushed_at": "2026-11-20T08:04:33Z",
+   "created_at": "2022-05-09T20:33:55Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "amiga",
+    "javascript"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "基於網路的圖像編輯器，以傳奇的 Deluxe Paint 為藍本，重點關注復古 Amiga 檔案格式：讀取和寫入 Amiga 圖標檔案和 IFF ILBM 圖像/動畫",
+   "machine_zh": true
+  },
+  {
+   "full_name": "julianpoy/RecipeSage",
+   "url": "https://github.com/julianpoy/RecipeSage",
+   "desc": "A Collaborative Recipe Keeper, Meal Planner, and Shopping List Organizer in PWA form.",
+   "lang": "TypeScript",
+   "stars": 1036,
+   "pushed_at": "2026-12-14T14:11:12Z",
+   "created_at": "2019-01-07T03:40:49Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "PWA 形式的協作食譜管理器、膳食計劃器和購物清單管理器。",
+   "machine_zh": true
   },
   {
    "full_name": "leopard627/fire-your-seo-agency",
@@ -26593,7 +30959,8 @@ window.RADAR_DATA = {
     "llmo"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "解職대체합니다",
+   "machine_zh": true
   },
   {
    "full_name": "vstorm-co/agenticos",
@@ -26623,7 +30990,8 @@ window.RADAR_DATA = {
     "ai-governance"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "為您公司的 AI 團隊成員提供開源、自架的 AI 代理平台。在您自己的伺服器和模型上建立、運行和管理代理：共享聊天、RAG、技能、真實瀏覽器、4,700 多個 MCP 伺服器、預算、批准和審計追蹤。 ChatGPT Enterprise 和 Grok Bot 的替代品。阿帕契-2.0，",
+   "machine_zh": true
   },
   {
    "full_name": "jasp-stats/jasp-desktop",
@@ -26649,7 +31017,8 @@ window.RADAR_DATA = {
     "statistics"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "JASP 旨在成為貝葉斯統計方法和頻率統計方法的完整統計軟體包，易於使用且為 SPSS 使用者所熟悉",
+   "machine_zh": true
   },
   {
    "full_name": "indranilbanerjee/digital-marketing-pro",
@@ -26741,7 +31110,8 @@ window.RADAR_DATA = {
     "codex-skill"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "使用純 Three.js 和 Canvas 代碼重新創建 100 多個熱門 YouTube 3D 和動畫頻道（Vox、Kurzgesagt、Fern、3Blue1Brown 等）的視覺風格 — AI 影片成本為 0 美元。克勞德密碼、法典、反重力和遊標的技能。",
+   "machine_zh": true
   },
   {
    "full_name": "Moh4696/inkworks-skill",
@@ -26769,7 +31139,8 @@ window.RADAR_DATA = {
     "threejs"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Inkworks：一種代理技能，用於像工程圖一樣繪製互動式 3D 工作原理頁面。",
+   "machine_zh": true
   },
   {
    "full_name": "nkjDSLcvanv/antigravity-codex-theme",
@@ -26799,7 +31170,34 @@ window.RADAR_DATA = {
     "token-usage"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "Google Antigravity 桌面端增強插件：Codex 晝夜主題、自訂本機字體、5h/7d 模型額度、用量與分析（本機/SSH）、側邊欄活動視圖、中文介面與右鍵選單漢化、即時會話狀態與統計（支援分割畫面/SSH）、嵌入式設定頁與一鍵熱更新、可選 Tab 預測。不修改安裝包，支援按需安裝。",
+   "machine_zh": true
+  },
+  {
+   "full_name": "mean00/avidemux2",
+   "url": "https://github.com/mean00/avidemux2",
+   "desc": "Avidemux2, simple video editor",
+   "lang": "C",
+   "stars": 1010,
+   "pushed_at": "2026-12-13T09:01:21Z",
+   "created_at": "2014-08-12T11:00:02Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "edit",
+    "h264",
+    "mp4",
+    "video"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "established",
+   "desc_zh": "Avidemux2，簡單的影片編輯器",
+   "machine_zh": true
   },
   {
    "full_name": "0xkaka/homeport",
@@ -26827,7 +31225,8 @@ window.RADAR_DATA = {
     "proxy"
    ],
    "section": "established",
-   "desc_zh": null
+   "desc_zh": "把你的萬人機場改造成住宅 IP — Claude / AI 靜態住宅鍊式代理程式一鍵產生器 (Clash / Mihomo / Shadowrocket / Surge / Sing-box)",
+   "machine_zh": true
   },
   {
    "full_name": "sindresorhus/awesome",
@@ -27120,35 +31519,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:04:53+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "一款「會跟著你一起成長」的 AI 代理，隨著使用時間累積更了解你的習慣與需求。"
-  },
-  {
-   "full_name": "trimstray/the-book-of-secret-knowledge",
-   "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
-   "desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
-   "lang": null,
-   "stars": 266097,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-11-19T14:00:38Z",
-   "created_at": "2018-06-23T10:43:14Z",
-   "keywords": [
-    "awesome"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "awesome",
-    "awesome-list",
-    "bsd",
-    "cheatsheets",
-    "devops",
-    "guidelines"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "整理技術清單、操作手冊、速查表、部落格、指令範例與命令列及網頁工具的資源集合。適合需要查找工具或技術參考資料時，從分類清單中挑選進一步閱讀的來源。"
   },
   {
    "full_name": "multica-ai/andrej-karpathy-skills",
@@ -27882,17 +32252,13 @@ window.RADAR_DATA = {
    "url": "https://github.com/harry0703/MoneyPrinterTurbo",
    "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
    "lang": "Python",
-   "stars": 149220,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2026-12-15T03:38:26Z",
+   "stars": 149232,
+   "pushed_at": "2026-12-15T08:32:11Z",
    "created_at": "2024-03-11T02:57:34Z",
    "keywords": [
-    "AI"
+    "AI",
+    "內容製作"
    ],
-   "category": "agent",
-   "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
    "topics": [
     "ai-video-generator",
     "content-creation",
@@ -27901,9 +32267,14 @@ window.RADAR_DATA = {
     "llm",
     "python"
    ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "legends",
    "qualified_at": "2026-12-04T11:04:53+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
    "desc_zh": "輸入主題或關鍵字，就能透過自動化 AI 工作流一鍵生成高畫質短影音，適合需要大量產出短影片素材的行銷團隊。"
   },
   {
@@ -28181,9 +32552,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-14T17:46:50Z",
    "created_at": "2026-04-09T21:40:26Z",
    "keywords": [
-    "AI"
+    "AI",
+    "內容製作"
    ],
-   "category": "agent",
+   "category": "create",
    "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
    "topics": [
     "ai",
@@ -28753,9 +33125,10 @@ window.RADAR_DATA = {
    "created_at": "2025-06-07T04:32:30Z",
    "keywords": [
     "Claude",
-    "MCP"
+    "MCP",
+    "生活應用"
    ],
-   "category": "eco",
+   "category": "life",
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [
     "claude",
@@ -28775,21 +33148,17 @@ window.RADAR_DATA = {
    "url": "https://github.com/heygen-com/hyperframes",
    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "lang": "TypeScript",
-   "stars": 105198,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2026-12-15T07:49:46Z",
+   "stars": 105377,
+   "pushed_at": "2026-12-15T08:57:54Z",
    "created_at": "2026-03-10T01:51:06Z",
    "keywords": [
     "Skill",
     "AI",
     "Codex",
     "Claude",
-    "MCP"
+    "MCP",
+    "內容製作"
    ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [
     "agent-skills",
     "ai",
@@ -28798,9 +33167,14 @@ window.RADAR_DATA = {
     "ai-video-editor",
     "animation"
    ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "legends",
    "qualified_at": "2026-12-04T11:04:53+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
    "desc_zh": "HeyGen 推出的開源 AI 影片編輯器：可剪輯自己的素材，或搭配 Claude Code、Codex 或免費的 Studio App 製作、翻拍影片；做法是撰寫 HTML 後輸出成 MP4。"
   },
   {
@@ -28823,7 +33197,7 @@ window.RADAR_DATA = {
    "section": "legends",
    "qualified_at": "2026-12-04T11:37:30+08:00",
    "checked_at": "2026-12-07T13:36:06+08:00",
-   "desc_zh": null
+   "desc_zh": "DeepSeek 的大型語言模型。每次產生文字時只動用部分模型參數，讓研究者探索如何降低運算需求。"
   },
   {
    "full_name": "karpathy/autoresearch",
@@ -29083,6 +33457,36 @@ window.RADAR_DATA = {
    "desc_zh": "Model Context Protocol 的參考伺服器實作，可供開發者了解 AI 工具如何透過 MCP 介接資料與功能；屬技術參考，實際部署前需檢查設定與權限。"
   },
   {
+   "full_name": "home-assistant/core",
+   "url": "https://github.com/home-assistant/core",
+   "desc": ":house_with_garden: Open source home automation that puts local control and privacy first.",
+   "lang": "Python",
+   "stars": 92872,
+   "pushed_at": "2026-12-15T08:59:00Z",
+   "created_at": "2013-09-17T07:29:48Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [
+    "asyncio",
+    "hacktoberfest",
+    "home-automation",
+    "internet-of-things",
+    "iot",
+    "mqtt"
+   ],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": ":house_with_garden：開源家庭自動化，將本地控制和隱私放在首位。",
+   "machine_zh": true
+  },
+  {
    "full_name": "MunGell/awesome-for-beginners",
    "url": "https://github.com/MunGell/awesome-for-beginners",
    "desc": "A list of awesome beginners-friendly projects.",
@@ -29216,9 +33620,10 @@ window.RADAR_DATA = {
    "created_at": "2026-03-29T15:23:22Z",
    "keywords": [
     "AI",
-    "Claude"
+    "Claude",
+    "內容製作"
    ],
-   "category": "eco",
+   "category": "create",
    "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [
     "agent",
@@ -29290,18 +33695,14 @@ window.RADAR_DATA = {
    "url": "https://github.com/bytedance/deer-flow",
    "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
    "lang": "Python",
-   "stars": 86482,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2026-12-15T04:04:17Z",
+   "stars": 86484,
+   "pushed_at": "2026-12-15T07:53:29Z",
    "created_at": "2025-05-07T02:50:19Z",
    "keywords": [
     "Skill",
-    "AI"
+    "AI",
+    "內容製作"
    ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [
     "agent",
     "agentic",
@@ -29310,39 +33711,15 @@ window.RADAR_DATA = {
     "ai",
     "ai-agents"
    ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "整合沙箱、記憶、工具、技能、子代理與訊息通道的開源代理執行框架，面向研究、寫程式及內容製作等較長任務。實際可完成範圍取決於工具與設定。"
-  },
-  {
-   "full_name": "DopplerHQ/awesome-interview-questions",
-   "url": "https://github.com/DopplerHQ/awesome-interview-questions",
-   "desc": ":octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board:",
-   "lang": null,
-   "stars": 86023,
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "gain": null,
    "gain_days": null,
    "gain_source": null,
-   "pushed_at": "2024-07-29T14:21:23Z",
-   "created_at": "2015-11-28T09:48:17Z",
-   "keywords": [
-    "awesome"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "android-interview-questions",
-    "angularjs-interview-questions",
-    "awesome",
-    "awesome-list",
-    "awesomeness",
-    "interview-practice"
-   ],
    "section": "legends",
    "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "彙整各類面試問題清單的資源目錄。適合準備技術面試時尋找練習方向，再依連結查看各主題的問題；題目清單本身不代表特定公司的現行面試內容。"
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "整合沙箱、記憶、工具、技能、子代理與訊息通道的開源代理執行框架，面向研究、寫程式及內容製作等較長任務。實際可完成範圍取決於工具與設定。"
   },
   {
    "full_name": "macrozheng/mall",
@@ -29373,31 +33750,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:04:53+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "一套完整的電商系統原始碼（mall 專案），以 Spring Boot + MyBatis 開發並支援 Docker 容器化部署，前台涵蓋首頁、商品搜尋、購物車、訂單、會員中心等功能，後台則有商品、訂單、會員、促銷、財務、權限等管理模組，適合想自建電商網站或學習電商系統架構的人。"
-  },
-  {
-   "full_name": "fighting41love/funNLP",
-   "url": "https://github.com/fighting41love/funNLP",
-   "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&摘要相关工具、cocoNLP信息抽取",
-   "lang": "Python",
-   "stars": 85053,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-05-10T07:38:24Z",
-   "created_at": "2018-08-21T11:20:39Z",
-   "keywords": [
-    "AI",
-    "awesome",
-    "品牌",
-    "分析"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "收集中英文自然語言處理相關的詞庫、語料與工具，包含語言辨識、文字抽取、情緒詞彙、詞向量、摘要與文字生成等資源。適合需要尋找中文文字分析素材的開發者。"
   },
   {
    "full_name": "mvanhorn/last30days-skill",
@@ -30096,33 +34448,6 @@ window.RADAR_DATA = {
    "desc_zh": "自稱整理多款聊天機器人與程式助手外洩系統提示詞的清單。內容的來源、真實性與版本完整性未由此描述證實，僅宜作研究線索，不應當作官方文件。"
   },
   {
-   "full_name": "prakhar1989/awesome-courses",
-   "url": "https://github.com/prakhar1989/awesome-courses",
-   "desc": ":books: List of awesome university courses for learning Computer Science!",
-   "lang": null,
-   "stars": 73653,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2023-05-04T12:49:34Z",
-   "created_at": "2014-11-15T18:36:49Z",
-   "keywords": [
-    "awesome"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "awesome",
-    "awesome-list",
-    "computer-science",
-    "courses"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "整理適合學習資訊工程的大學課程資源。可用來尋找課程與學習方向，再依自己的程度挑選內容；各課程的修課方式與取得教材條件需查看原始連結。"
-  },
-  {
    "full_name": "vuejs/awesome-vue",
    "url": "https://github.com/vuejs/awesome-vue",
    "desc": "🎉 A curated list of awesome things related to Vue.js",
@@ -30404,10 +34729,7 @@ window.RADAR_DATA = {
    "url": "https://github.com/coreyhaines31/marketingskills",
    "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
    "lang": "JavaScript",
-   "stars": 66395,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
+   "stars": 66399,
    "pushed_at": "2026-12-14T19:10:48Z",
    "created_at": "2026-01-15T19:45:23Z",
    "keywords": [
@@ -30419,10 +34741,9 @@ window.RADAR_DATA = {
     "行銷",
     "內容行銷",
     "SEO",
-    "分析"
+    "分析",
+    "內容製作"
    ],
-   "category": "mkt",
-   "usage": "把專案連結貼給 Claude Code 請它安裝技能檔即可使用；內含 CRO、SEO、文案、廣告等數十個行銷技能，以 product-marketing 技能為共同基礎，行銷人可直接受益。",
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -30431,9 +34752,14 @@ window.RADAR_DATA = {
     "claude-code",
     "claude-code-plugin"
    ],
+   "category": "create",
+   "usage": "把專案連結貼給 Claude Code 請它安裝技能檔即可使用；內含 CRO、SEO、文案、廣告等數十個行銷技能，以 product-marketing 技能為共同基礎，行銷人可直接受益。",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "legends",
    "qualified_at": "2026-12-04T11:04:53+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
    "desc_zh": "一套給 Claude Code 與 AI 代理使用的行銷技能包，涵蓋轉換率優化（CRO）、文案寫作、SEO、數據分析與成長工程。"
   },
   {
@@ -30803,34 +35129,6 @@ window.RADAR_DATA = {
    "desc_zh": "精選的 Rust 程式語言程式碼與學習資源清單。"
   },
   {
-   "full_name": "tiimgreen/github-cheat-sheet",
-   "url": "https://github.com/tiimgreen/github-cheat-sheet",
-   "desc": "A list of cool features of Git and GitHub.",
-   "lang": null,
-   "stars": 60981,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-04-15T20:15:56Z",
-   "created_at": "2014-04-12T16:38:42Z",
-   "keywords": [
-    "awesome"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "awesome",
-    "awesome-list",
-    "git",
-    "github",
-    "list"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "彙整 Git 與 GitHub 的功能和操作技巧，作為快速查閱的速查表。適合已在使用版本控制、想探索更多功能或查找操作方法的開發者。"
-  },
-  {
    "full_name": "MemPalace/mempalace",
    "url": "https://github.com/MemPalace/mempalace",
    "desc": "The best-benchmarked open-source AI memory system. And it's free.",
@@ -30890,28 +35188,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:37:30+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "一套給 Claude Code 用的學術研究技能，涵蓋研究、寫作、審查、修改到定稿的完整流程。"
-  },
-  {
-   "full_name": "xingshaocheng/architect-awesome",
-   "url": "https://github.com/xingshaocheng/architect-awesome",
-   "desc": "后端架构师技术图谱",
-   "lang": null,
-   "stars": 60815,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-04-11T11:32:12Z",
-   "created_at": "2018-04-06T13:30:58Z",
-   "keywords": [
-    "awesome"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "整理後端架構師相關技術的知識圖譜。適合想了解後端架構涵蓋哪些主題、安排進階學習方向的人；詳細分類與內容需進入專案查看。"
   },
   {
    "full_name": "router-for-me/CLIProxyAPI",
@@ -31405,9 +35681,10 @@ window.RADAR_DATA = {
    "pushed_at": "2025-07-24T22:20:44Z",
    "created_at": "2024-01-01T22:23:46Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "README 已明確標示此儲存庫不再積極維護。若仍要評估自行部署，先閱讀 docs/hosting/docker.md 的 Docker 指南，不要把開發環境設定當成正式託管流程；財務功能與資料結果需自行核對，不構成投資建議。",
    "topics": [
     "finance",
@@ -31692,35 +35969,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:04:53+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "一款開源的 Windows 使用者模式除錯工具，特別針對逆向工程與惡意軟體分析做過最佳化。"
-  },
-  {
-   "full_name": "DovAmir/awesome-design-patterns",
-   "url": "https://github.com/DovAmir/awesome-design-patterns",
-   "desc": "A curated list of software and architecture related design patterns.",
-   "lang": null,
-   "stars": 50118,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-10-25T19:57:00Z",
-   "created_at": "2018-06-04T17:47:48Z",
-   "keywords": [
-    "awesome"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "architecture",
-    "awesome",
-    "awesome-list",
-    "cloud-computing",
-    "design-patterns",
-    "gof-patterns"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "整理軟體與系統架構相關設計模式的資源清單。適合開發者查找常見設計方法、比較解題思路，再依連結深入了解各模式的適用情境。"
   },
   {
    "full_name": "DeusData/codebase-memory-mcp",
@@ -32263,65 +36511,6 @@ window.RADAR_DATA = {
    "desc_zh": "微輿：人人可用的多代理輿情分析助手，訴求打破資訊繭房、還原輿情原貌並預測走向以輔助決策，從零實作、不依賴任何框架。可作為社群口碑監測的參考工具。"
   },
   {
-   "full_name": "apachecn/ailearning",
-   "url": "https://github.com/apachecn/ailearning",
-   "desc": "AiLearning：数据分析+机器学习实战+线性代数+PyTorch+NLTK+TF2",
-   "lang": "Python",
-   "stars": 42647,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-11-12T16:21:55Z",
-   "created_at": "2017-02-25T08:53:02Z",
-   "keywords": [
-    "分析"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "adaboost",
-    "apriori",
-    "deeplearning",
-    "dnn",
-    "fp-growth",
-    "kmeans"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "以資料分析與機器學習實作為主的學習資源，涵蓋線性代數、PyTorch、NLTK 與 TensorFlow 2 等主題。適合想把理論與 Python 相關工具實作結合的學習者。"
-  },
-  {
-   "full_name": "goabstract/Awesome-Design-Tools",
-   "url": "https://github.com/goabstract/Awesome-Design-Tools",
-   "desc": "The best design tools and plugins for everything 👉",
-   "lang": "JavaScript",
-   "stars": 42225,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-07-28T19:57:31Z",
-   "created_at": "2019-02-12T13:55:30Z",
-   "keywords": [
-    "Plugin",
-    "awesome"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "animations",
-    "awesome",
-    "awesome-list",
-    "design",
-    "design-systems",
-    "design-tools"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "整理設計工具與插件的清單，適合尋找設計工作所需工具時瀏覽。原文沒有細列分類，實際收錄項目、工具功能與授權需依各連結確認。"
-  },
-  {
    "full_name": "github/awesome-copilot",
    "url": "https://github.com/github/awesome-copilot",
    "desc": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
@@ -32724,6 +36913,36 @@ window.RADAR_DATA = {
    "desc_zh": "透過大型語言模型控制 Blender 3D 的社群插件。適合研究用 AI 協助 3D 操作的人；原文明確說明它與 Blender Foundation 官方沒有隸屬關係。"
   },
   {
+   "full_name": "Anil-matcha/Open-Generative-AI",
+   "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+   "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+   "lang": "JavaScript",
+   "stars": 38993,
+   "pushed_at": "2026-12-14T03:30:07Z",
+   "created_at": "2023-05-09T14:12:37Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-image-generation",
+    "ai-video-generation",
+    "fal-ai-alternative",
+    "generative-ai",
+    "image-to-video",
+    "invideo-alternative"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-04T11:04:53+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "可自行部署的 AI 圖片與影片生成介面，作者宣稱可串接多種模型，並標示 MIT 授權及不設內容過濾。模型的實際存取權、費用與生成內容使用條件仍需另行確認。"
+  },
+  {
    "full_name": "httpie/cli",
    "url": "https://github.com/httpie/cli",
    "desc": "🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more.",
@@ -32864,28 +37083,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:04:53+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "主打「最具彈性」的開源電商平台，同時為 AI 代理與開發者設計，適合需要高度客製化的電商團隊，需由工程師部署。"
-  },
-  {
-   "full_name": "Anil-matcha/Open-Generative-AI",
-   "url": "https://github.com/Anil-matcha/Open-Generative-AI",
-   "desc": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-   "lang": "JavaScript",
-   "stars": 37583,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2026-12-04T03:08:18Z",
-   "created_at": null,
-   "keywords": [
-    "AI"
-   ],
-   "category": "app",
-   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
-   "topics": [],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:04:53+08:00",
-   "checked_at": "2026-12-04T11:37:30+08:00",
-   "desc_zh": "可自行部署的 AI 圖片與影片生成介面，作者宣稱可串接多種模型，並標示 MIT 授權及不設內容過濾。模型的實際存取權、費用與生成內容使用條件仍需另行確認。"
   },
   {
    "full_name": "0voice/interview_internal_reference",
@@ -33546,9 +37743,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-14T15:22:49Z",
    "created_at": "2022-04-29T02:41:34Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "最簡單：到 actualbudget.org/download 下載 Windows／Mac／Linux 桌面版，在自己電腦上用。或用 PikaPods 一鍵雲端部署（約每月 2 美元），也能用 Docker 或 Fly.io 自架。完全免費開源，可跨裝置同步。",
    "topics": [
     "budgeting",
@@ -33560,28 +37758,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:04:53+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "本機優先的個人理財 App，資料存在自己的裝置上。"
-  },
-  {
-   "full_name": "alibaba/p3c",
-   "url": "https://github.com/alibaba/p3c",
-   "desc": "Alibaba Java Coding Guidelines pmd implements and IDE plugin",
-   "lang": "Kotlin",
-   "stars": 30845,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-08-06T08:22:02Z",
-   "created_at": "2017-06-23T06:15:51Z",
-   "keywords": [
-    "Plugin"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "阿里巴巴 Java 程式規範的相關實作，包含 PMD 檢查與 IDE 插件。適合 Java 開發團隊研究如何把程式規範帶進開發工具，協助檢查程式碼。"
   },
   {
    "full_name": "every-app/open-seo",
@@ -33854,6 +38030,37 @@ window.RADAR_DATA = {
    "desc_zh": "一款 Claude Code 外掛，能即時顯示目前的上下文視窗使用量、正在執行的工具、運作中的代理與待辦事項進度，方便掌握工作狀態。"
   },
   {
+   "full_name": "invoke-ai/InvokeAI",
+   "url": "https://github.com/invoke-ai/InvokeAI",
+   "desc": "Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation ",
+   "lang": "TypeScript",
+   "stars": 29353,
+   "pushed_at": "2026-12-15T04:16:25Z",
+   "created_at": "2022-08-17T01:04:27Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-art",
+    "artificial-intelligence",
+    "generative-art",
+    "image-generation",
+    "img2img",
+    "inpainting"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "Invoke 是一款領先的創意引擎，它使用圖像和視訊生成模型，使專業人士、藝術家和愛好者能夠使用最新的人工智慧驅動技術來產生和創建視覺媒體。該解決方案提供了業界領先的應用程式接口，並作為基礎",
+   "machine_zh": true
+  },
+  {
    "full_name": "slymnoyann/hey.xyz",
    "url": "https://github.com/slymnoyann/hey.xyz",
    "desc": "Hey is a decentralized and permissionless social media app built with Lens Protocol 🌿",
@@ -33909,6 +38116,29 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:37:30+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "一套用 JavaScript 外掛來轉換樣式（CSS）的工具。"
+  },
+  {
+   "full_name": "tastejs/todomvc",
+   "url": "https://github.com/tastejs/todomvc",
+   "desc": "Helping you select a JavaScript framework - Todo apps for React.js, Angular, Vue and many more",
+   "lang": "JavaScript",
+   "stars": 28977,
+   "pushed_at": "2026-06-06T23:35:53Z",
+   "created_at": "2011-06-03T19:56:33Z",
+   "keywords": [
+    "生活應用"
+   ],
+   "topics": [],
+   "category": "life",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "幫助您選擇 JavaScript 框架 - 適用於 React.js、Angular、Vue 等的 Todo 應用",
+   "machine_zh": true
   },
   {
    "full_name": "getredash/redash",
@@ -34035,34 +38265,34 @@ window.RADAR_DATA = {
    "desc_zh": "替 AI 寫程式代理與長時間任務做檔案式持久規劃：以 Markdown 計畫防當機、/clear 或壓縮後可恢復進度，每輪重新注入以避免遺忘。可經 npm 或 Claude Code 外掛市集安裝。"
   },
   {
-   "full_name": "CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers",
-   "url": "https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers",
-   "desc": "aka \"Bayesian Methods for Hackers\": An introduction to Bayesian methods + probabilistic programming with a computation/understanding-first, mathematics-second point of view. All in pure Python ;)",
-   "lang": "Jupyter Notebook",
-   "stars": 28223,
+   "full_name": "GraphiteEditor/Graphite",
+   "url": "https://github.com/GraphiteEditor/Graphite",
+   "desc": "Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine",
+   "lang": "Rust",
+   "stars": 28243,
+   "pushed_at": "2026-12-15T07:24:22Z",
+   "created_at": "2020-04-26T07:29:29Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "2d-graphics",
+    "animation",
+    "art",
+    "creative-coding",
+    "design",
+    "graphic-design"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
    "gain": null,
    "gain_days": null,
    "gain_source": null,
-   "pushed_at": "2024-06-25T20:42:58Z",
-   "created_at": "2013-01-14T15:46:28Z",
-   "keywords": [
-    "分析",
-    "統計"
-   ],
-   "category": "other",
-   "usage": "可先透過 README 的章節連結與 nbviewer 線上閱讀，無需先設定運算環境。想親自執行範例，再取得 notebooks 並依對應版本準備 PyMC、NumPy、SciPy 與 Matplotlib 等套件，注意不同章節的版本差異。",
-   "topics": [
-    "bayesian-methods",
-    "data-science",
-    "jupyter-notebook",
-    "mathematical-analysis",
-    "pymc",
-    "statistics"
-   ],
    "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "介紹貝氏方法與機率程式設計的 Python 學習資源，強調先透過計算與理解建立直覺，再接觸數學。適合想用實作方式入門這些統計方法的人。"
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "社群建構的綜合 2D 內容創建應用程序，用於圖形設計、數位藝術和互動式即時動態圖形，由基於節點的程式圖形引擎提供支持",
+   "machine_zh": true
   },
   {
    "full_name": "henrygd/beszel",
@@ -34458,9 +38688,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-15T04:54:33Z",
    "created_at": "2014-06-28T07:37:32Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "自架記帳工具：由略懂技術者以 Docker 架在自家主機（官方有詳細教學），之後全家用瀏覽器記帳、設預算、看財務報表；可先看官方線上 Demo。",
    "topics": [
     "accounting",
@@ -34672,19 +38903,15 @@ window.RADAR_DATA = {
    "url": "https://github.com/HBAI-Ltd/Toonflow-app",
    "desc": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-base",
    "lang": "TypeScript",
-   "stars": 24515,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
+   "stars": 24521,
    "pushed_at": "2026-12-12T08:26:37Z",
    "created_at": "2026-01-29T10:25:45Z",
    "keywords": [
     "AI",
     "Plugin",
-    "MCP"
+    "MCP",
+    "內容製作"
    ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
    "topics": [
     "ai-agents",
     "ai-comic",
@@ -34693,9 +38920,14 @@ window.RADAR_DATA = {
     "ai-short-drama",
     "generative-ai"
    ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "legends",
    "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
    "desc_zh": "製作短劇與漫劇的 AI 影片創作平台，整合劇本、分鏡、角色及場景資產、圖片與影片生成。提供畫布、代理與視覺化流程，原文並列出自行部署、自選模型與插件擴充能力。"
   },
   {
@@ -34726,6 +38958,38 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:37:30+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "透過簡單介面產生 GitHub 個人頁面的 README，並可加入訪客計數、GitHub 統計等內容。適合想整理個人展示頁、減少手動撰寫版面的人。"
+  },
+  {
+   "full_name": "zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "lang": "Python",
+   "stars": 24209,
+   "pushed_at": "2026-12-15T08:41:11Z",
+   "created_at": "2025-07-08T04:51:15Z",
+   "keywords": [
+    "AI",
+    "Claude",
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-agent",
+    "ai-video-editor",
+    "claude-code",
+    "content-repurposing",
+    "desktop-app",
+    "douyin"
+   ],
+   "category": "create",
+   "usage": "提供桌面版下載，也可用 Docker 架設網頁介面，或用 CLI／MCP 串接自動化；一般使用者直接下載桌面應用程式安裝即可匯入影片自動剪出精華片段。",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-04T11:04:53+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "開源的 AI 影片剪輯桌面工具（OpusClip 的替代品）：貼上連結即可把 Podcast、訪談、課程等長影片自動剪成短影音，並產生字幕、封面與發佈文案，適用抖音、小紅書、TikTok、Reels、YouTube Shorts。主打本機執行、免訂閱，也提供 MCP 伺服器。"
   },
   {
    "full_name": "obsidianmd/obsidian-releases",
@@ -34814,28 +39078,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:37:30+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "一套高效能的時間序列資料庫，以 Postgres 擴充套件的形式提供，適合用於即時數據分析。"
-  },
-  {
-   "full_name": "EnterpriseQualityCoding/FizzBuzzEnterpriseEdition",
-   "url": "https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition",
-   "desc": "FizzBuzz Enterprise Edition is a no-nonsense implementation of FizzBuzz made by serious businessmen for serious business purposes.",
-   "lang": "Java",
-   "stars": 23963,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-07-15T08:04:08Z",
-   "created_at": "2012-11-24T00:14:41Z",
-   "keywords": [
-    "商業"
-   ],
-   "category": "other",
-   "usage": "先閱讀 README 的 FizzBuzz 規則與程式結構，理解它如何以企業式架構處理簡單題目。文件明確說明這是帶有諷刺意味的示例，適合研究程式設計取捨，不是可直接導入營運的企業管理產品。",
-   "topics": [],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "名為 FizzBuzz Enterprise Edition 的程式實作，原始介紹以企業用途描述它。實際用途與設計方式需閱讀專案文件，不能僅憑名稱把它當成企業管理系統。"
   },
   {
    "full_name": "osquery/osquery",
@@ -35069,29 +39311,6 @@ window.RADAR_DATA = {
    "desc_zh": "BCC 是一套基於 BPF 技術的 Linux 工具集，能用來分析輸入輸出效能、網路狀況與系統監控。"
   },
   {
-   "full_name": "zhouxiaoka/autoclip",
-   "url": "https://github.com/zhouxiaoka/autoclip",
-   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-   "lang": "Python",
-   "stars": 22769,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2026-12-07T05:26:47Z",
-   "created_at": null,
-   "keywords": [
-    "AI",
-    "MCP"
-   ],
-   "category": "eco",
-   "usage": "提供桌面版下載，也可用 Docker 架設網頁介面，或用 CLI／MCP 串接自動化；一般使用者直接下載桌面應用程式安裝即可匯入影片自動剪出精華片段。",
-   "topics": [],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:04:53+08:00",
-   "checked_at": "2026-12-07T13:36:06+08:00",
-   "desc_zh": "開源的 AI 影片剪輯桌面工具（OpusClip 的替代品）：貼上連結即可把 Podcast、訪談、課程等長影片自動剪成短影音，並產生字幕、封面與發佈文案，適用抖音、小紅書、TikTok、Reels、YouTube Shorts。主打本機執行、免訂閱，也提供 MCP 伺服器。"
-  },
-  {
    "full_name": "jnMetaCode/agency-agents-zh",
    "url": "https://github.com/jnMetaCode/agency-agents-zh",
    "desc": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。",
@@ -35121,35 +39340,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:04:53+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "收錄 277 個即插即用的 AI 專家角色，支援 Claude Code、Cursor、Copilot 等 20 種工具，涵蓋工程、設計、行銷、金融等 20 個部門；其中 64 個是針對中國大陸市場設計的原創 AI 代理（小紅書、抖音、微信等），並附編排工具可讓多個專家角色自動分工協作。"
-  },
-  {
-   "full_name": "vuejs/vuepress",
-   "url": "https://github.com/vuejs/vuepress",
-   "desc": "📝 Minimalistic Vue-powered static site generator",
-   "lang": "JavaScript",
-   "stars": 22715,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-08-07T10:06:47Z",
-   "created_at": "2018-04-05T16:58:38Z",
-   "keywords": [
-    "SEO"
-   ],
-   "category": "mkt",
-   "usage": "先看 vuepress.vuejs.org 的文件；此儲存庫的 README 已將 VuePress v1 標示為維護模式。新專案可比較文件列出的 VitePress 或社群維護的 VuePress v2，再由工程人員依選定版本建立網站。",
-   "topics": [
-    "blog-engine",
-    "docs-generator",
-    "seo",
-    "static-site-generator",
-    "vue",
-    "vuepress"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "以 Vue 為基礎的精簡靜態網站產生器。適合研究靜態網站建置方式的開發者；原始描述沒有列出完整功能，設定、佈景與部署方式需查看文件。"
   },
   {
    "full_name": "MobSF/Mobile-Security-Framework-MobSF",
@@ -35476,16 +39666,12 @@ window.RADAR_DATA = {
    "desc": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-",
    "lang": "Java",
    "stars": 21535,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
    "pushed_at": "2026-11-23T01:40:27Z",
    "created_at": "2016-11-13T12:34:31Z",
    "keywords": [
-    "廣告"
+    "廣告",
+    "內容製作"
    ],
-   "category": "app",
-   "usage": "Android 開發元件：工程師在專案 gradle 加入依賴即可整合多核心影片播放（彈幕、字幕、濾鏡、廣告等）；非開發者看功能表評估即可。",
    "topics": [
     "16k",
     "android",
@@ -35494,9 +39680,14 @@ window.RADAR_DATA = {
     "gsy",
     "ijkplayer"
    ],
+   "category": "create",
+   "usage": "Android 開發元件：工程師在專案 gradle 加入依賴即可整合多核心影片播放（彈幕、字幕、濾鏡、廣告等）；非開發者看功能表評估即可。",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "legends",
    "qualified_at": "2026-12-04T11:04:53+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
    "desc_zh": "影片播放器整合方案：支援多種播放核心（IJKplayer、ExoPlayer、MediaPlayer），彈幕、外掛字幕、濾鏡浮水印、GIF 截圖、片頭片中廣告、多影片同播、音量亮度調整等功能一應俱全。"
   },
   {
@@ -35529,31 +39720,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:04:53+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "Cube Core：開源的「語意層」——把資料指標的定義統一管理，供 AI、BI 報表和嵌入式分析共用，數字口徑不再各說各話。"
-  },
-  {
-   "full_name": "openai/chatgpt-retrieval-plugin",
-   "url": "https://github.com/openai/chatgpt-retrieval-plugin",
-   "desc": "The ChatGPT Retrieval Plugin lets you easily find personal or work documents by asking questions in natural language.",
-   "lang": "Python",
-   "stars": 21289,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-07-04T22:00:16Z",
-   "created_at": "2023-03-23T06:06:22Z",
-   "keywords": [
-    "Plugin"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "chatgpt",
-    "chatgpt-plugins"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "讓使用者用自然語言提問，搜尋個人或工作文件的 ChatGPT 檢索插件。適合研究文件搜尋整合的開發者；目前產品相容性與設定需求需以專案最新文件為準。"
   },
   {
    "full_name": "allinurl/goaccess",
@@ -35697,6 +39863,36 @@ window.RADAR_DATA = {
    "desc_zh": "Roslyn 是 .NET 的 C# 與 Visual Basic 編譯器專案，提供豐富的程式碼分析 API。適合需要建立語言工具、分析程式或研究編譯器的開發者。"
   },
   {
+   "full_name": "jianchang512/pyvideotrans",
+   "url": "https://github.com/jianchang512/pyvideotrans",
+   "desc": "Translate the video from one language to another and embed dubbing & subtitles.",
+   "lang": "Python",
+   "stars": 20093,
+   "pushed_at": "2026-12-15T08:35:42Z",
+   "created_at": "2023-10-02T16:13:19Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "speech-to-text",
+    "stt",
+    "subtitle-translation",
+    "text-to-speech",
+    "tts",
+    "video-transition"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "將影片從一種語言翻譯成另一種語言並嵌入配音和字幕。",
+   "machine_zh": true
+  },
+  {
    "full_name": "preservim/nerdtree",
    "url": "https://github.com/preservim/nerdtree",
    "desc": "A tree explorer plugin for vim.",
@@ -35783,6 +39979,36 @@ window.RADAR_DATA = {
    "desc_zh": "《Go 語言高階程式設計》開源書籍，涵蓋 CGO、Go 組合語言、RPC、Protobuf 插件、Web 框架與分散式系統等進階主題，適合已有 Go 基礎的讀者深入學習。"
   },
   {
+   "full_name": "storytold/filmcraft",
+   "url": "https://github.com/storytold/filmcraft",
+   "desc": "FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust",
+   "lang": "Rust",
+   "stars": 19943,
+   "pushed_at": "2026-12-15T08:20:48Z",
+   "created_at": "2026-09-30T13:41:20Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "art",
+    "rust",
+    "video",
+    "video-editing",
+    "video-editor",
+    "video-processing"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "FilmCraft：一款以純 Rust 從頭開始編寫的開源非線性影片編輯器",
+   "machine_zh": true
+  },
+  {
    "full_name": "nexu-io/openmotion",
    "url": "https://github.com/nexu-io/openmotion",
    "desc": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude",
@@ -35851,9 +40077,10 @@ window.RADAR_DATA = {
    "pushed_at": "2026-12-15T07:36:45Z",
    "created_at": "2025-07-23T04:13:55Z",
    "keywords": [
-    "理財"
+    "理財",
+    "生活應用"
    ],
-   "category": "fin",
+   "category": "life",
    "usage": "這是被原開發團隊放棄的個人理財App「Maybe Finance」的社群接手延續版，屬於需要自行架設（self-host）的理財與淨值追蹤工具，README摘錄中未見簡易安裝步驟，建議請工程師協助部署後行銷／個人自行記帳使用，非企業行銷工具。",
    "topics": [],
    "section": "legends",
@@ -35890,6 +40117,40 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:04:53+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "阿布量化交易系統：以 Python 開發的開源量化交易與投資架構，涵蓋股票、選擇權、期貨、比特幣與機器學習。僅為工具，不構成投資建議。"
+  },
+  {
+   "full_name": "JuneYaooo/rea-video",
+   "url": "https://github.com/JuneYaooo/rea-video",
+   "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+   "lang": "Python",
+   "stars": 19240,
+   "pushed_at": "2026-12-15T05:34:12Z",
+   "created_at": "2026-10-29T16:15:01Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Codex",
+    "Claude",
+    "分析",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-video",
+    "aigc-detection",
+    "claude-code",
+    "codex",
+    "ffmpeg"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-04T11:37:30+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "能「逆向拆解」任何影片的工具：逐個鏡頭判斷是實拍、AI 生成或程式製作，並說明如何複刻，結果以開放的 VIDEO.md 格式輸出。可用來研究競品或爆紅影片的製作手法。"
   },
   {
    "full_name": "windmill-labs/windmill",
@@ -35944,51 +40205,18 @@ window.RADAR_DATA = {
    "desc_zh": "一套 AI 代理技能（Agent skills）的集合，原文介紹極簡，詳細內容與用途需進入專案頁面確認。"
   },
   {
-   "full_name": "xiaolincoder/CS-Base",
-   "url": "https://github.com/xiaolincoder/CS-Base",
-   "desc": "图解计算机网络、操作系统、计算机组成、数据库，共 1000 张图 + 50 万字，破除晦涩难懂的计算机基础知识，让天下没有难懂的八股文！🚀 在线阅读：https://xiaolincoding.com",
-   "lang": null,
-   "stars": 18689,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-11-27T06:32:13Z",
-   "created_at": "2022-03-20T05:24:11Z",
-   "keywords": [
-    "統計"
-   ],
-   "category": "other",
-   "usage": "可直接到 xiaolincoding.com 依電腦網路、作業系統等主題閱讀圖解文章。README 另提供 PDF 取得方式與勘誤入口，適合先挑需要的基礎主題學習，再用文章與實作交叉確認理解。",
-   "topics": [
-    "c",
-    "cpp",
-    "golang",
-    "java",
-    "linux",
-    "network"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "用圖解整理電腦網路、作業系統、計算機組成與資料庫等基礎知識。適合想建立資訊工程基礎、偏好透過圖片理解概念的讀者，原文也提供線上閱讀入口。"
-  },
-  {
    "full_name": "laoma528/awesome-zhuiju-free",
    "url": "https://github.com/laoma528/awesome-zhuiju-free",
    "desc": "免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。",
    "lang": "JavaScript",
-   "stars": 18511,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
+   "stars": 18524,
    "pushed_at": "2026-12-15T01:18:06Z",
    "created_at": "2026-06-05T18:14:45Z",
    "keywords": [
     "awesome",
-    "廣告"
+    "廣告",
+    "內容製作"
    ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
    "topics": [
     "awesome-list",
     "bt-search",
@@ -35997,9 +40225,14 @@ window.RADAR_DATA = {
     "free",
     "free-streaming"
    ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "legends",
    "qualified_at": "2026-12-04T11:04:53+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
    "desc_zh": "一份彙整免費、無廣告追劇資源的清單，內容包含線上影視連結、App、網路硬碟搜尋、磁力 BT、字幕、IPTV 直播源等，由社群共同維護並每日檢測連結有效性。提醒：內容多指向第三方非官方影視資源，可能涉及版權與合法性爭議，使用需自行評估風險。"
   },
   {
@@ -36215,35 +40448,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:37:30+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "Data Formulator 是以 AI 輔助的互動資料分析系統，協助連接、探索與視覺化資料。適合想透過互動方式理解資料的人，圖表與分析結果仍需核對來源。"
-  },
-  {
-   "full_name": "aFarkas/lazysizes",
-   "url": "https://github.com/aFarkas/lazysizes",
-   "desc": "High performance and SEO friendly lazy loader for images (responsive and normal), iframes and more, that detects any visibility changes triggered through user interaction, CSS or JavaScript without configuration.",
-   "lang": "JavaScript",
-   "stars": 17711,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-04-03T08:17:04Z",
-   "created_at": "2014-10-11T21:03:26Z",
-   "keywords": [
-    "SEO"
-   ],
-   "category": "mkt",
-   "usage": "前端工程人員可依 README 把 lazysizes 加入網頁，或透過 npm 整合，再為圖片及 iframe 設定 lazyload 類別與 data-src 等屬性。先參考線上範例測試載入行為，再套用到正式頁面。",
-   "topics": [
-    "javascript",
-    "lazy-evaluation",
-    "lazyload",
-    "lazysizes",
-    "performance",
-    "responsive-images"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "為圖片、iframe 等網頁內容提供延遲載入的工具，強調效能與 SEO，並可偵測使用者操作、CSS 或 JavaScript 造成的可見範圍變動。適合網站開發者研究載入效能。"
   },
   {
    "full_name": "lowlighter/metrics",
@@ -36550,6 +40754,71 @@ window.RADAR_DATA = {
    "desc_zh": "以 C++ 與 Qt 開發的跨平台 V2Ray 用戶端，支援多種代理協定及插件擴充。適合了解這類網路用戶端的使用者，實際版本相容性與設定方式需查看文件。"
   },
   {
+   "full_name": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+   "lang": "Python",
+   "stars": 16830,
+   "pushed_at": "2026-12-12T12:51:23Z",
+   "created_at": "2026-09-03T14:33:38Z",
+   "keywords": [
+    "Skill",
+    "AI",
+    "Codex",
+    "Claude",
+    "MCP",
+    "內容製作"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "audio-processing",
+    "captions",
+    "claude-code",
+    "codex"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "讓 Claude Code、Cursor、Codex 在本機操作影片的工具，提供 41 項 FFmpeg 功能與 MCP 介面，可剪輯、加字幕、調整畫面比例和音量，並輸出不同平台格式；描述表示不需雲端或 API 金鑰。"
+  },
+  {
+   "full_name": "duixcom/Duix-Avatar",
+   "url": "https://github.com/duixcom/Duix-Avatar",
+   "desc": "🚀 Truly open-source AI avatar(digital human) toolkit for offline video generation and digital human cloning.",
+   "lang": "C",
+   "stars": 16810,
+   "pushed_at": "2026-04-21T07:06:36Z",
+   "created_at": "2024-12-24T03:00:26Z",
+   "keywords": [
+    "AI",
+    "內容製作"
+   ],
+   "topics": [
+    "ai-avatar",
+    "ai-avatars",
+    "cloning",
+    "cloning-tool",
+    "digital-human",
+    "multimodal-ai"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "🚀 真正開源的人工智慧頭像（數位人）工具包，用於離線視訊生成和數位人克隆。",
+   "machine_zh": true
+  },
+  {
    "full_name": "erkamyaman/rust-anything",
    "url": "https://github.com/erkamyaman/rust-anything",
    "desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
@@ -36580,68 +40849,6 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-15T15:48:16+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "協助把既有應用逐步改寫成 Rust，並在各步驟與原程式比對。原文列出支援多種來源語言，適合研究漸進式遷移的工程團隊，轉換結果仍需測試。"
-  },
-  {
-   "full_name": "JuneYaooo/rea-video",
-   "url": "https://github.com/JuneYaooo/rea-video",
-   "desc": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
-   "lang": "Python",
-   "stars": 16803,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2026-12-07T05:36:13Z",
-   "created_at": "2026-10-29T16:15:01Z",
-   "keywords": [
-    "Skill",
-    "AI",
-    "Codex",
-    "Claude",
-    "分析"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "agent-skills",
-    "ai-video",
-    "aigc-detection",
-    "claude-code",
-    "codex",
-    "ffmpeg"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-07T13:36:06+08:00",
-   "desc_zh": "能「逆向拆解」任何影片的工具：逐個鏡頭判斷是實拍、AI 生成或程式製作，並說明如何複刻，結果以開放的 VIDEO.md 格式輸出。可用來研究競品或爆紅影片的製作手法。"
-  },
-  {
-   "full_name": "h2y/Shadowrocket-ADBlock-Rules",
-   "url": "https://github.com/h2y/Shadowrocket-ADBlock-Rules",
-   "desc": "提供多款 Shadowrocket 规则，带广告过滤功能。用于 iOS 未越狱设备选择性地自动翻墙。",
-   "lang": "Python",
-   "stars": 16735,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2021-04-12T16:11:40Z",
-   "created_at": "2016-08-13T01:30:46Z",
-   "keywords": [
-    "廣告"
-   ],
-   "category": "mkt",
-   "usage": "先閱讀各類規則的差異，再於 Shadowrocket 的設定頁依 README 掃描規則二維碼、啟用並重新連線。規則需要搭配該應用使用，文件也明確提醒無法保證完全過濾所有廣告。",
-   "topics": [
-    "gfw",
-    "proxy",
-    "shadowrocket",
-    "shadowsocks",
-    "shadowsocksr",
-    "ssr"
-   ],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "供 Shadowrocket 使用的規則集合，包含廣告過濾與選擇性代理設定，原文指向未越獄的 iOS 裝置。這是規則資源，使用方式需配合對應應用的說明確認。"
   },
   {
    "full_name": "diem/diem",
@@ -36791,19 +40998,14 @@ window.RADAR_DATA = {
    "url": "https://github.com/liketrek/TREK",
    "desc": "The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.",
    "lang": "TypeScript",
-   "stars": 16342,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
+   "stars": 16346,
    "pushed_at": "2026-12-14T20:40:51Z",
    "created_at": "2026-03-19T11:51:54Z",
    "keywords": [
     "AI",
     "MCP",
-    "理財"
+    "生活應用"
    ],
-   "category": "fin",
-   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
    "topics": [
     "budget-tracker",
     "collaborative",
@@ -36812,9 +41014,14 @@ window.RADAR_DATA = {
     "mcp-server",
     "offline-first"
    ],
+   "category": "life",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
    "section": "legends",
    "qualified_at": "2026-12-04T11:04:53+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
    "desc_zh": "開源旅行規劃工具，整合多人協作、預訂、預算、打包清單與旅遊日誌，並提供離線網頁應用、單一登入及 MCP 介面，適合整理團隊或個人行程。"
   },
   {
@@ -36965,28 +41172,6 @@ window.RADAR_DATA = {
    "desc_zh": "針對 Instagram 的公開來源情報分析工具，以互動式命令列介面依帳號名稱進行分析。原始描述未列出可取得的完整欄位，實際功能與使用限制需查看專案文件。"
   },
   {
-   "full_name": "dropbox/zxcvbn",
-   "url": "https://github.com/dropbox/zxcvbn",
-   "desc": "Low-Budget Password Strength Estimation",
-   "lang": "CoffeeScript",
-   "stars": 16104,
-   "gain": null,
-   "gain_days": null,
-   "gain_source": null,
-   "pushed_at": "2024-08-19T09:54:34Z",
-   "created_at": "2012-02-28T03:25:54Z",
-   "keywords": [
-    "理財"
-   ],
-   "category": "fin",
-   "usage": "開發者可依 README 以 npm 或網頁腳本方式加入 zxcvbn，再於註冊或變更密碼流程呼叫評估函式。它提供密碼強度估計，需配合產品的完整帳號保護措施；也應留意套件大小與載入時機。",
-   "topics": [],
-   "section": "legends",
-   "qualified_at": "2026-12-04T11:37:30+08:00",
-   "checked_at": "2026-12-15T15:48:16+08:00",
-   "desc_zh": "zxcvbn：聰明的密碼強度估算函式庫，網站註冊頁常用它即時提示使用者密碼夠不夠安全。"
-  },
-  {
    "full_name": "open-metadata/OpenMetadata",
    "url": "https://github.com/open-metadata/OpenMetadata",
    "desc": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
@@ -37045,6 +41230,35 @@ window.RADAR_DATA = {
    "qualified_at": "2026-12-04T11:37:30+08:00",
    "checked_at": "2026-12-15T15:48:16+08:00",
    "desc_zh": "PyGWalker 把 dataframe 資料轉成互動式視覺分析介面。適合已用程式整理資料、想再透過圖形介面探索的人，支援環境與操作方式需參考專案文件。"
+  },
+  {
+   "full_name": "mltframework/shotcut",
+   "url": "https://github.com/mltframework/shotcut",
+   "desc": "cross-platform (Qt), open-source (GPLv3) video editor",
+   "lang": "C++",
+   "stars": 15951,
+   "pushed_at": "2026-12-15T03:24:10Z",
+   "created_at": "2012-04-23T22:37:04Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "cross-platform",
+    "gplv3",
+    "mlt",
+    "shotcut",
+    "video-editor"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "跨平台 (Qt)、開源 (GPLv3) 影片編輯器",
+   "machine_zh": true
   },
   {
    "full_name": "avgupta456/github-trends",
@@ -37106,6 +41320,36 @@ window.RADAR_DATA = {
    "desc_zh": "一套開源電商平台，適用於 DTC（品牌直營）、B2B 批發、多商家市集與全通路銷售，提供 REST API、TypeScript SDK 與可直接上線的 Next.js 商店前台；可自行架設、資料自主掌控，不綁定特定廠商，也沒有平台抽成費用。"
   },
   {
+   "full_name": "sparanoid/chinese-copywriting-guidelines",
+   "url": "https://github.com/sparanoid/chinese-copywriting-guidelines",
+   "desc": "Chinese copywriting guidelines for better written communication／中文文案排版指北",
+   "lang": null,
+   "stars": 15885,
+   "pushed_at": "2026-10-12T09:37:50Z",
+   "created_at": "2014-03-17T08:27:16Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "chinese",
+    "chinese-simplified",
+    "chinese-traditional",
+    "copywriting",
+    "css",
+    "documentation"
+   ],
+   "category": "create",
+   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "中文 copywriting guidelines for better written communication／中文文案排版指北",
+   "machine_zh": true
+  },
+  {
    "full_name": "myhhub/stock",
    "url": "https://github.com/myhhub/stock",
    "desc": "stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。",
@@ -37157,6 +41401,35 @@ window.RADAR_DATA = {
    "desc_zh": "網盤資源搜尋 API，支援 Telegram 頻道與插件搜尋、並行查詢、結果排序及網盤類型分類。原文說明可透過 Docker 整合前後端，也明確要求僅供學習研究、不可營利用途。"
   },
   {
+   "full_name": "advplyr/audiobookshelf",
+   "url": "https://github.com/advplyr/audiobookshelf",
+   "desc": "Self-hosted audiobook and podcast server",
+   "lang": "JavaScript",
+   "stars": 15337,
+   "pushed_at": "2026-12-14T22:58:35Z",
+   "created_at": "2021-08-17T22:00:40Z",
+   "keywords": [
+    "內容製作"
+   ],
+   "topics": [
+    "audiobook-manager",
+    "audiobooks",
+    "audiobookshelf",
+    "podcasts",
+    "self-hosted"
+   ],
+   "category": "create",
+   "usage": "自架服務——請 IT／工程協助架設後，用瀏覽器使用",
+   "gain": null,
+   "gain_days": null,
+   "gain_source": null,
+   "section": "legends",
+   "qualified_at": "2026-12-15T17:04:14+08:00",
+   "checked_at": "2026-12-15T17:04:14+08:00",
+   "desc_zh": "自託管有聲書和播客伺服器",
+   "machine_zh": true
+  },
+  {
    "full_name": "XAMPPRocky/tokei",
    "url": "https://github.com/XAMPPRocky/tokei",
    "desc": "Count your code, quickly.",
@@ -37200,9 +41473,10 @@ window.RADAR_DATA = {
     "Skill",
     "AI",
     "Codex",
-    "社群"
+    "社群",
+    "內容製作"
    ],
-   "category": "mkt",
+   "category": "create",
    "usage": "從 OpenCreator 最新 Releases 下載 Windows 或 macOS 安裝檔，啟動後依引導設定 ChatGPT 登入或模型金鑰，再輸入創作需求。桌面版內含 Codex CLI，不需另裝 Node.js；模型使用仍受方案與額度限制。",
    "topics": [
     "agent-skills",

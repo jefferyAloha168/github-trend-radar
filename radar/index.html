@@ -269,7 +269,7 @@
   .desc-zh::before { content: "中譯｜"; color: var(--muted); font-size: 12.5px; }
   .usage { margin: 0; color: var(--ink-2); font-size: 13px; }
   .usage::before { content: "用法｜"; color: var(--muted); font-size: 12px; }
-  .card.expanded .desc, .card.expanded .desc-zh { -webkit-line-clamp: 12; }
+  .card.expanded .desc { -webkit-line-clamp: 12; }
   .card.expanded { border-color: var(--accent); }
   .exp-hint { margin-left: auto; color: var(--muted); flex: none; }
   .exp-hint::after { content: "展開 ▾"; }
@@ -413,13 +413,25 @@
   .reading-tools { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin-top:18px; color:var(--ink-2); }
   .reading-tools label { display:flex; align-items:center; gap:6px; cursor:pointer; }
   #clearFilters { border:1px solid var(--border); background:var(--surface); color:var(--ink); border-radius:8px; padding:8px 12px; cursor:pointer; }
-  .card .desc-zh { font-size:16px; line-height:1.75; color:var(--ink); -webkit-line-clamp:4; }
+  .card .desc-zh { font-size:16px; line-height:1.75; color:var(--ink); -webkit-line-clamp:5; }
   .desc-zh::before { content:"白話介紹｜"; }
   .usage { padding:10px 12px; background:var(--accent-tint); border-radius:8px; line-height:1.7; font-size:14px; }
   .usage::before { content:"怎麼開始｜"; }
   .card.has-zh .desc { display:none; }
   .show-original .card.has-zh .desc, .card.has-zh.expanded .desc { display:-webkit-box; font-size:13px; }
-  .card.expanded .desc, .card.expanded .desc-zh { display:block; overflow:visible; }
+  .card .desc-zh, .card .usage { overflow-wrap:anywhere; }
+  .card .usage, .guide-switch, .summary-switch { display:none; }
+  .card.expanded.full-summary .desc-zh { -webkit-line-clamp:10; }
+  .card.expanded.full-summary .usage, .card.expanded.full-summary .guide-switch { display:none; }
+  .card.expanded.long-summary .summary-switch { display:block; }
+  .summary-switch, .guide-switch { align-self:flex-start; font-size:13px; color:var(--accent-deep); background:none; padding:2px 0; border:none; cursor:pointer; }
+  .expanded .guide-switch { display:block; }
+  .guide-switch:hover { text-decoration:underline; }
+  .card.expanded .usage { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:5; overflow:hidden; }
+  .card .usage::before { content:attr(data-label) "｜"; color:var(--accent-deep); font-weight:700; }
+  .card .machine::before { content:"機器翻譯｜"; }
+  .card .original { order:1; overflow-wrap:anywhere; }
+  .card .meta-row, .card .tags { order:2; }
   .card { align-self:start; }
   .card-top { display:grid; grid-template-columns:32px minmax(0,1fr) 36px; gap:8px; }
   .card-top .mono { width:32px; height:32px; grid-column:1; grid-row:1; }
@@ -527,7 +539,7 @@
 
   <section id="blockLeg" role="tabpanel" aria-labelledby="tabLeg" hidden>
     <div class="block-head"><h2>🏆 累積破1.5萬星專案</h2>
-      <span class="block-sub">曾達 15,000 ★ 即永久保留・星數以卡片核對日期為準</span>
+      <span class="block-sub">曾達 15,000 ★・超過兩年未更新不顯示・星數以卡片核對日期為準</span>
       <span class="block-count" id="countLeg"></span></div>
     <p>限目前追蹤關鍵字範圍，並非全 GitHub 清單。沿用已收錄資料，每週搜尋補入新發現的達標專案；搜尋中再次遇到才更新星數，不逐一重抓。已入永久榜的專案不再列入快速增長榜或千星榜。</p>
     <div class="grid" id="gridLeg"></div>
@@ -551,7 +563,7 @@
         <tr><td>⭐ 千星專案</td><td>非本週爆紅、1,000 ≤ 累積星星 < 15,000（永久榜項目除外），且近三個月內有維護（2026-07 起放寬）</td></tr>
         <tr><td>🎯 關鍵字</td><td>專案名稱／描述／topics 至少命中一個追蹤關鍵字（不需同時具備；繁中／簡中／英文同義詞皆算命中，如 行銷=营销=marketing）</td></tr>
       </table>
-      <p>資料來源：GitHub Trending 週榜、GitHub Search API、每週星數快照比對。週增星數只使用相隔 7 天的快照，缺少時採用 Trending 週榜或最近 7 天成立專案的累積星數；無可靠週增量者不列入爆紅榜。搜尋每個查詢取星數前 40 筆，並非 GitHub 全量清單。各頁筆數是本次搜尋收錄數，不能解讀成所有符合門檻的 GitHub 專案總數。千星候選已取消顯示上限；週增榜最多 80 筆。永久榜達標門檻為 ≥15,000 星，即使日後星數下降、停止維護或查不到，也會保留。</p>
+      <p>資料來源：GitHub Trending 週榜、GitHub Search API、每週星數快照比對。週增星數只使用相隔 7 天的快照，缺少時採用 Trending 週榜或最近 7 天成立專案的累積星數；無可靠週增量者不列入爆紅榜。搜尋每個查詢取星數前 40 筆，並非 GitHub 全量清單。各頁筆數是本次搜尋收錄數，不能解讀成所有符合門檻的 GitHub 專案總數。千星候選已取消顯示上限；週增榜最多 80 筆。永久榜達標門檻為 ≥15,000 星，歷史資格永久保留。所有榜單及即時搜尋以最後推送日期為準，超過兩年未更新就不顯示。</p>
       <p>每週一 13:30（台北時間）開始更新，完成後在原網址檢視。頁首顯示實際資料時間；若更新失敗，保留上一份結果並回報原因。收藏儲存在目前瀏覽器，不會跨裝置同步。</p>
       <p>「來源待查證」依重複下載文案、下載標籤或近期建立等訊號標示，預設先隱藏；可勾選查看。這不是惡意程式判定，也不表示其他專案都經過安全驗證。</p>
       <p id="capNote"></p>
@@ -597,7 +609,26 @@ window.__radarInit = function () {
     document.getElementById("blockEst").style.display = "none";
     return;
   }
-  var M = D.meta, R = D.repos;
+  var M = D.meta;
+  // 與產生器使用相同的台北日曆日，跨週瀏覽也會排除剛過期的項目。
+  function taipeiDay(value) {
+    var time = Date.parse(value);
+    return Number.isFinite(time) ? new Date(time + 8 * 3600000).toISOString().slice(0, 10) : "";
+  }
+  var today = taipeiDay(new Date().toISOString());
+  var cutoff = (Number(today.slice(0, 4)) - 2) + (today.endsWith("-02-29") ? "-02-28" : today.slice(4));
+  function inactive(r) {
+    var day = taipeiDay(r.pushed_at);
+    return day && day < cutoff;
+  }
+  var hiddenNames = new Set(M.inactive_names || []);
+  var R = D.repos.filter(function (r) {
+    if (!inactive(r)) return true;
+    hiddenNames.add(r.full_name);
+    M.counts[r.section]--;
+    M.totals[r.section]--;
+    return false;
+  });
 
   /* ---------- 小工具 ---------- */
   function esc(s) {
@@ -628,6 +659,7 @@ window.__radarInit = function () {
   var staleDays = Math.floor((Date.now() - gen.getTime()) / 86400000);
   document.getElementById("metaLine").innerHTML =
     "<span>資料更新：<b>" + gen.toLocaleString("zh-TW", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Taipei" }) + "</b></span>" +
+    (M.supplement_at ? "<span>分類補搜：" + esc(M.supplement_at.slice(0,16).replace("T"," ")) + "</span>" : "") +
     "<span>統計區間：<b>" + esc(M.window_from) + " ～ " + esc(M.window_to) + "</b></span>" +
     "<span>🗓️ " + esc(M.schedule) + "</span>";
 
@@ -636,7 +668,7 @@ window.__radarInit = function () {
   document.getElementById("kpis").innerHTML =
     tile("🚀 本週爆紅", nf.format(M.totals.fast), "近 7 天 +" + M.rules.min_weekly_gain + " ★ 以上") +
     tile("⭐ 千星專案", nf.format(M.totals.established), "1,000–14,999 ★・本次搜尋收錄") +
-    tile("🏆 萬五星永久榜", nf.format(M.counts.legends || 0), "達標後保留・非即時星數") +
+    tile("🏆 萬五星永久榜", nf.format(M.counts.legends || 0), "近兩年有更新・非即時星數") +
     tile("📡 資料狀態", srcState, "來源：Trending＋API＋快照", srcState !== "正常");
   function tile(label, value, cap, small) {
     return '<div class="tile"><div class="label">' + esc(label) + '</div>' +
@@ -743,6 +775,49 @@ window.__radarInit = function () {
   catChipsEl.addEventListener("click", chipHandler("cats"));
 
   /* ---------- 卡片渲染 ---------- */
+  // 例子只示範閱讀及評估方式，不把分類推論當成已驗證的功能。
+  var examples = [
+    [/字幕|subtitles?|captioning/i, "拿一段有人名的短片試做字幕，對照發音和字幕出現的時間，最容易看出哪些地方要手動修正。"],
+    [/podcast|播客/i, "先選一集常聽的節目，確認專案著重錄製、整理還是收聽，再看是否符合你的工作流程。"],
+    [/video edit|video generat|影片剪輯|视频剪辑/i, "可以先做一段十秒鐘的短片，確認畫面比例、輸出格式和畫質是否符合發布平台的需求。"],
+    [/habit.track|習慣追蹤/i, "例如想養成每天閱讀的習慣，可以先記錄一週，再看看哪些日子最容易中斷。"],
+    [/recipe|meal.plan|食譜/i, "用家裡常煮的兩道菜試試，看看能否從食材一路整理到本週菜單。"],
+    [/smart.home|home.automation|home.assistant/i, "例如想讓家裡的燈自動開關，先核對燈具型號、通訊協定與是否需要額外的控制器。"],
+    [/expense.track|記帳|budgeting/i, "用幾筆虛構的餐費和交通費，檢查分類與每月合計是否符合你的記帳習慣。"],
+    [/todo.list|todo.app|task manager/i, "試著把一件工作拆成三個待辦，觀察期限、完成狀態和提醒方式是否符合你的習慣。"],
+    [/text.to.speech|voice clon|語音合成/i, "用一段含數字、英文和人名的中文稿試聽，比較停頓與讀音，判斷能否用於旁白。"],
+    [/backtest|回測/i, "先看回測有沒有計入手續費，再比較不同期間的虧損幅度。歷史結果不代表未來，不構成投資建議。"]
+  ];
+  var useCases = {
+    "semgrep/semgrep": "假設你修好一個程式錯誤，卻擔心其他檔案也有相同寫法。Semgrep 可以找出相似片段，讓工程師逐一確認哪些需要修改。",
+    "HabitRPG/habitica": "把「週一跑步」設成遊戲任務。每完成一次，就像角色過關一樣，讓原本枯燥的打卡多一點回饋。",
+    "mealie-recipes/mealie": "想安排下週晚餐時，可以先把常煮的食譜放在一起，再挑選每天的菜色，省去來回翻找食譜的時間。",
+    "liketrek/TREK": "規劃多人旅行時，讓同行的人一起調整行程，並在同一處查看訂房與預算，避免群組裡有好幾版計畫。",
+    "harry0703/MoneyPrinterTurbo": "例如輸入「台北雨天景點」當主題，先產生一版短片草稿，再核對景點資訊與畫面是否吻合。",
+    "HBAI-Ltd/Toonflow-app": "把一段故事拆成鏡頭，先整理主角外觀與場景，再按分鏡產生圖片和影片，方便檢查角色是否前後一致。",
+    "GraphiteEditor/Graphite": "例如替同一場活動設計海報和社群貼圖。可以從同一組圖形元素出發，再依不同版面調整構圖。"
+  };
+  function reading(r) {
+    if (r.review_required) return ["待查證", r.usage];
+    if (useCases[r.full_name]) return ["舉例", useCases[r.full_name]];
+    var text = [r.full_name, r.desc, (r.topics || []).join(" ")].join(" ");
+    for (var i=0; i<examples.length; i++) {
+      if (examples[i][0].test(text)) return ["試想", examples[i][1]];
+    }
+    if (r.usage && !(M.generic_usage || []).includes(r.usage)) return ["怎麼開始", r.usage];
+    var hints = {
+      list: "先從目錄挑一個想學的主題，對照範例、所需背景和最後更新時間，再決定要讀哪一篇。",
+      fin: "先確認涵蓋的市場、資料日期與計算方式，再用熟悉的標的核對結果。不構成投資建議。",
+      create: "先準備一小段自己的素材，對照範例的輸入和成品，確認它能幫你省下哪一步製作工作。",
+      life: "從每天重複做的一件小事開始，對照專案示範，確認使用裝置、資料存放和同步方式。",
+      mkt: "拿一次實際活動當例子，先比對支援的平台、需要提供的資料與最後能看到的成果。",
+      eco: "這類工具通常要搭配原本的應用程式。先核對支援的版本與權限，再用一個小任務測試。",
+      agent: "把工作拆成輸入、執行、確認三步，對照示範看哪些步驟可自動完成，哪些需要你決定。",
+      model: "先看範例需要哪個模型、多少記憶體，以及輸入輸出的格式，再判斷現有電腦能否執行。",
+      dev: "先對照範例使用的程式語言和版本，再用一個小型測試專案確認結果。"
+    };
+    return ["怎麼評估", hints[r.category] || r.usage || "先看專案首頁的示範與支援平台。"];
+  }
   function gainBadge(r) {
     if (r.gain == null) return "";
     var span = r.gain_source === "new" ? "成立至今" : ((r.gain_days === 7 || r.gain_days == null) ? "週" : r.gain_days + " 天");
@@ -771,6 +846,9 @@ window.__radarInit = function () {
     if (r.review_required) tags += '<span class="tag maint">⚠ ' + esc(r.review_required) + "</span>";
     if (r.maint_unknown) tags += '<span class="tag maint">⚠ 維護狀態待確認</span>';
     if (r.section === "legends") tags += '<span class="tag">星數核對：' + esc((r.checked_at || "").slice(0,10)) + "</span>";
+    var detail = reading(r);
+    var guideSwitch = r.usage && r.usage !== detail[1]
+      ? '<button type="button" class="guide-switch" aria-pressed="false">看怎麼開始 →</button>' : "";
     var fav = isFav(r.full_name);
     return '<div class="card' + (r.desc_zh ? " has-zh" : "") + (fav ? " faved" : "") + '" data-repo="' + esc(r.full_name) + '" tabindex="0" role="button" aria-expanded="false" title="點擊展開／收合完整介紹">' +
       '<div class="card-top">' +
@@ -781,9 +859,10 @@ window.__radarInit = function () {
         '<button class="heart fav-toggle" data-repo="' + esc(r.full_name) + '" aria-pressed="' + fav + '" title="' +
           (fav ? "從我的最愛移除" : "加入我的最愛") + '">' + (fav ? "♥" : "♡") + "</button>" +
       "</div>" +
-      '<p class="desc">' + esc(r.desc || "（沒有描述）") + "</p>" +
-      (r.desc_zh ? '<p class="desc-zh">' + esc(r.desc_zh) + "</p>" : "") +
-      (r.usage ? '<div class="usage">' + esc(r.usage) + "</div>" : "") +
+      '<p class="desc original">' + esc(r.desc || "") + "</p>" +
+      (r.desc_zh ? '<p class="desc-zh' + (r.machine_zh ? ' machine' : '') + '">' + esc(r.desc_zh) + "</p>" : "") +
+      '<button type="button" class="summary-switch" aria-pressed="false">看更多中文 ↓</button>' +
+      ('<div class="usage" data-label="' + esc(detail[0]) + '">' + esc(detail[1]) + '</div>') + guideSwitch +
       '<div class="meta-row">' + langDot + extra + "<span>🕒 更新於 " + relTime(r.pushed_at) + "</span>" +
         '<a class="gh-link" href="' + esc(r.url) + '" target="_blank" rel="noopener">GitHub ↗</a>' +
         '<span class="exp-hint"></span></div>' +
@@ -794,6 +873,7 @@ window.__radarInit = function () {
   }
 
   function filteredList(section, activeCats, active) {
+    var related = GHS_ALIAS[state.q];
     var list = R.filter(function (r) {
       if (r.section !== section) return false;
       if (state.onlyFavs && !isFav(r.full_name)) return false;
@@ -803,7 +883,10 @@ window.__radarInit = function () {
       if (state.q) {
         var hay = (r.full_name + " " + (r.desc || "") + " " + (r.desc_zh || "") + " " +
                    (r.usage || "") + " " + (r.topics || []).join(" ")).toLowerCase();
-        if (hay.indexOf(state.q) < 0) return false;
+        if (hay.indexOf(state.q) < 0 && !r.keywords.some(function (k) {
+          return k.toLowerCase().includes(state.q);
+        }) && !(related === r.category && (related === "create" || related === "life") &&
+          ["內容製作", "內容創作", "内容创作", "生活應用", "生活应用", "生活助手"].includes(state.q))) return false;
       }
       return true;
     });
@@ -875,7 +958,7 @@ window.__radarInit = function () {
       document.getElementById("block"+pair[1]).hidden = state.tab !== pair[0];
     });
     document.getElementById("tabCntLeg").textContent = ll.length;
-    document.getElementById("countLeg").textContent = "符合 " + ll.length + "／永久收錄 " + (M.counts.legends || 0) + " 筆";
+    document.getElementById("countLeg").textContent = "符合 " + ll.length + "／目前顯示 " + (M.counts.legends || 0) + " 筆";
     paintBlock("gridLeg", ll, "試著清除搜尋文字或篩選條件。");
     document.getElementById("tabCntFast").textContent = lf.length;
     document.getElementById("tabCntEst").textContent = le.length;
@@ -907,13 +990,16 @@ window.__radarInit = function () {
   var favDrawer = document.getElementById("favDrawer");
   var favScrim = document.getElementById("favScrim");
 
+  function visibleFavorites() {
+    return Object.keys(FAVS).filter(function (fn) { return !hiddenNames.has(fn); });
+  }
   function updateFavCount() {
-    var n = Object.keys(FAVS).length;
+    var n = visibleFavorites().length;
     document.getElementById("favCount").textContent = n ? "・" + n : "";
   }
   function renderFavList() {
     var el = document.getElementById("favList");
-    var names = Object.keys(FAVS).sort(function (a, b) {
+    var names = visibleFavorites().sort(function (a, b) {
       return (FAVS[b].added || "").localeCompare(FAVS[a].added || "");
     });
     if (!names.length) {
@@ -962,13 +1048,40 @@ window.__radarInit = function () {
 
   /* ---------- 點卡片展開／收合完整介紹（連結與愛心不觸發） ---------- */
   function toggleExpand(card) {
+    var summary = card.querySelector(".desc-zh");
+    if (!card.classList.contains("expanded") && summary) {
+      card.classList.toggle("long-summary", summary.scrollHeight > summary.clientHeight + 1);
+    }
+    card.classList.remove("full-summary");
+    var more = card.querySelector(".summary-switch");
+    more.textContent = "看更多中文 ↓";
+    more.setAttribute("aria-pressed", "false");
     card.classList.toggle("expanded");
     card.setAttribute("aria-expanded", String(card.classList.contains("expanded")));
   }
   document.addEventListener("click", function (ev) {
     var card = ev.target.closest(".card");
     if (!card) return;
-    if (ev.target.closest("a") || ev.target.closest(".fav-toggle")) return;
+    var more = ev.target.closest(".summary-switch");
+    if (more) {
+      var full = card.classList.toggle("full-summary");
+      more.textContent = full ? "← 回到補充說明" : "看更多中文 ↓";
+      more.setAttribute("aria-pressed", String(full));
+      return;
+    }
+    var button = ev.target.closest(".guide-switch");
+    if (button) {
+      var r = BYNAME[card.dataset.repo];
+      var showGuide = button.getAttribute("aria-pressed") !== "true";
+      var detail = showGuide ? ["怎麼開始", r.usage] : reading(r);
+      var box = card.querySelector(".usage");
+      box.dataset.label = detail[0];
+      box.textContent = detail[1];
+      button.setAttribute("aria-pressed", String(showGuide));
+      button.textContent = showGuide ? "← 回到補充說明" : "看怎麼開始 →";
+      return;
+    }
+    if (ev.target.closest("a,button")) return;
     toggleExpand(card);
   });
   document.addEventListener("keydown", function (ev) {
@@ -994,6 +1107,14 @@ window.__radarInit = function () {
 
   /* ---------- GitHub 即時搜尋（主題群集擴展：每主題中英文各 10 個相關詞，只列 500★ 以上） ---------- */
   var GHS_CLUSTERS = {
+    create: {
+      zh: ["內容製作", "內容創作", "内容创作", "影片剪輯", "视频剪辑", "配音", "字幕", "文案", "播客", "短影音"],
+      en: ["content creation", "video editor", "video generation", "podcast", "subtitles", "copywriting", "image editor", "audio editor", "screen recorder", "writing assistant"]
+    },
+    life: {
+      zh: ["生活應用", "生活助手", "生活应用", "記帳", "食譜", "健身", "待辦事項", "智慧家庭", "日記", "行程規劃"],
+      en: ["habit tracker", "meal planner", "recipe manager", "home automation", "travel planner", "todo app", "fitness tracker", "expense tracker", "smart home", "grocery list"]
+    },
     marketing: {
       zh: ["行銷", "品牌", "社群行銷", "內容行銷", "數位行銷", "行銷自動化", "成長駭客", "廣告投放", "市場分析", "行銷漏斗"],
       en: ["marketing", "martech", "brand", "social-media-marketing", "content-marketing", "digital-marketing", "marketing-automation", "growth-hacking", "advertising", "seo"]
@@ -1130,6 +1251,9 @@ window.__radarInit = function () {
       business: ["crm", "erp", "客戶管理", "商業", "business", "業務", "銷售", "sales"],
       image: ["圖片", "图片", "image", "設計", "设计", "design", "圖像", "繪圖", "midjourney"]
     };
+    ["create", "life"].forEach(function (id) {
+      A[id] = GHS_CLUSTERS[id].zh.concat(GHS_CLUSTERS[id].en);
+    });
     Object.keys(A).forEach(function (cid) {
       A[cid].forEach(function (alias) { GHS_ALIAS[alias.toLowerCase()] = cid; });
     });
@@ -1234,15 +1358,15 @@ window.__radarInit = function () {
     for (var i = 0; i < terms.length && queries.length < 4; i += 6) {
       queries.push(terms.slice(i, i + 6).map(function (t) {
         return /\s/.test(t) ? '"' + t + '"' : t;
-      }).join(" OR ") + " stars:>500");
+      }).join(" OR ") + " stars:>500 pushed:>=" + cutoff);
     }
     // awesome 保底查詢：名稱含 awesome 的清單型專案必列入清單
     var awTerm = /^[\x00-\x7F]+$/.test(qRaw) ? qRaw
       : terms.filter(function (t) { return /^[\x00-\x7F]+$/.test(t); })[0];
-    if (awTerm) queries.push("awesome " + awTerm + " in:name stars:>500");
+    if (awTerm) queries.push("awesome " + awTerm + " in:name stars:>500 pushed:>=" + cutoff);
     ghsPanel.hidden = false;
     ghsInfo.textContent = "已擴展 " + terms.length + " 個中英文相關詞：" + terms.join("、") +
-      "・只列 500★ 以上・同次瀏覽快取 5 分鐘" + (awTerm ? "・awesome 清單必列" : "");
+      "・排除超過兩年未更新・只列 500★ 以上・同次瀏覽快取 5 分鐘" + (awTerm ? "・awesome 清單必列" : "");
     ghsCountEl.textContent = "";
     ghsList.innerHTML = '<div class="ghs-msg">🛰️ 搜尋 GitHub 中（' + queries.length + " 批查詢並行）…</div>";
     ghsPanel.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -1270,6 +1394,7 @@ window.__radarInit = function () {
         if(r.incomplete_results) partial = true;
         if (!awTerm || idx < queries.length - 1) totalApprox += (r.total_count || 0);
         (r.items || []).forEach(function (it) {
+          if (inactive(it)) return;
           if (!byName[it.full_name]) byName[it.full_name] = it;
         });
       });

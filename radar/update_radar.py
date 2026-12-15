@@ -41,7 +41,7 @@ from pathlib import Path
 KEYWORDS = [
     "Skill", "AI", "Codex", "Claude", "Plugin", "MCP", "awesome", "Influencer",
     "理財", "股票", "期貨", "行銷", "內容行銷", "SEO", "品牌", "社群", "KOL",
-    "廣告", "商業", "分析", "統計", "電商",
+    "廣告", "商業", "分析", "統計", "電商", "內容製作", "生活應用",
 ]
 
 # 同義詞（搜尋與比對都會套用，顯示時仍歸到左邊的主關鍵字）
@@ -49,6 +49,10 @@ KEYWORDS = [
 # 注意：繁簡是不同字元必須各列一次；英文同義詞挑「精準」的，太廣的會抓進雜訊
 # （例：期貨不能用 futures，程式語言的非同步 futures 會全部誤中）。
 SEARCH_ALIASES = {
+    "內容製作": ["內容製作", "内容创作", "视频剪辑", "content creation", "video editor",
+                 "video generation", "podcast", "subtitles", "copywriting", "image editor"],
+    "生活應用": ["生活應用", "生活助手", "记账", "habit tracker", "meal planner",
+                 "recipe manager", "home automation", "travel planner", "todo app", "fitness tracker"],
     "Skill": ["Skill", "Skills"],
     "AI": ["AI", "人工智能"],
     "Plugin": ["Plugin", "Plugins", "插件"],
@@ -72,7 +76,19 @@ SEARCH_ALIASES = {
 
 # 內容型態分類：由上而下比對訊號詞，取第一個命中的分類（都沒中歸「其他」）。
 # 順序即優先權——例如「用 LLM 做量化交易」會先被歸進金融投資，而不是模型框架。
+EXTRA_KEYWORDS = {"create": "內容製作", "life": "生活應用"}
 CATEGORIES = [
+    ("create", "🎬 內容製作", SEARCH_ALIASES["內容製作"] + [
+        "內容創作", "内容制作", "影片剪輯", "影片生成", "影片製作", "剪映", "视频生成", "短视频",
+        "字幕", "配音", "文案", "播客", "寫作助手", "写作助手", "video editing", "video production",
+        "video generator", "audio editor", "image editing", "text to video", "video maker",
+        "voice cloning", "dubbing", "screen recorder", "writing assistant", "speech synthesis"]),
+    ("life", "🏡 生活應用", SEARCH_ALIASES["生活應用"] + [
+        "生活应用", "記帳", "習慣追蹤", "习惯养成", "食譜", "菜谱", "待辦事項", "待办事项",
+        "居家自動化", "智能家居", "智慧家庭", "健身", "旅行规划", "行程規劃", "日記", "日记",
+        "smart home", "home assistant", "meal planning", "grocery list", "shopping list",
+        "habit tracking", "sleep tracker", "gym log", "workout tracker", "workout", "fitness tracking", "to do list", "todo list",
+        "journaling", "diary", "expense tracker", "personal finance", "trip planner", "travel planning"]),
     ("list",  "📚 清單／學習資源", [
         "awesome", "curated", "collection", "tutorial", "course", "roadmap",
         "cheatsheet", "cheat sheet", "interview", "handbook", "cookbook",
@@ -397,6 +413,12 @@ def match_keywords(rec: dict) -> list[str]:
             if term_matches(alias, text, low):
                 hits.append(kw)
                 break
+    for cid, _, signals in CATEGORIES:
+        if cid not in EXTRA_KEYWORDS:
+            continue
+        keyword = EXTRA_KEYWORDS[cid]
+        if keyword not in hits and any(term_matches(t, text, low) for t in signals):
+            hits.append(keyword)
     return hits
 
 
@@ -407,6 +429,9 @@ def classify_category(rec: dict) -> str:
         for s in signals:
             if term_matches(s, text, low):
                 return cid
+    for category, label in EXTRA_KEYWORDS.items():
+        if label in rec.get("found_by", []):
+            return category
     return OTHER_CATEGORY["id"]
 
 
@@ -459,6 +484,34 @@ def load_legends() -> dict:
         return {r["full_name"]: {**r, "section": "legends", "qualified_at": data["meta"]["generated_at"],
                 "checked_at": data["meta"]["generated_at"], "gain": None, "gain_days": None, "gain_source": None} for r in data["repos"] if r["stars"] >= MIN_LEGEND_STARS}
     return {}
+
+
+def inactive(item: dict, today: date) -> bool:
+    """比對台北日曆日。缺少推送時間不推定為過期。"""
+    pushed = parse_iso(item.get("pushed_at"))
+    if not pushed:
+        return False
+    try:
+        cutoff = today.replace(year=today.year - 2)
+    except ValueError:  # 2 月 29 日
+        cutoff = today.replace(year=today.year - 2, day=28)
+    return pushed.astimezone(TPE).date() < cutoff
+
+
+def visible_legends(archive: dict) -> list[dict]:
+    rows = []
+    for item in archive.values():
+        if inactive(item, TODAY):
+            continue
+        # 歷史快取可能沿用新增分類前的資料。只更新顯示副本。
+        rec = {**item, "description": item.get("desc", "")}
+        category = classify_category(rec)
+        row = dict(item)
+        if category in ("create", "life"):
+            row["category"] = category
+            row["keywords"] = list(dict.fromkeys(item.get("keywords", []) + match_keywords(rec)))
+        rows.append(row)
+    return sorted(rows, key=lambda r: -r["stars"])
 
 
 def retain_legend(archive: dict, item: dict) -> bool:
@@ -535,6 +588,22 @@ def gtx_translate(text: str) -> str | None:
         return None
 
 
+# 無 GitHub 簡述時，依各專案 README 補充，不共用空字串的描述雜湊。
+README_BRIEFS = {
+    "MiniMax-AI/skills": "提供 AI 程式助理開發網頁、手機應用與圖形效果的操作指引，適合想讓助理依固定步驟開發的人。",
+    "android/skills": "把 Android 官方開發建議整理成 AI 助理可用的任務指引，協助開發者依照平台慣例製作應用程式。",
+    "charlie947/social-media-skills": "提供 Codex 和 Claude 使用的社群內容工具，涵蓋貼文語氣、LinkedIn 寫作、短片腳本與圖片提示詞。",
+    "MiniMax-AI/MFlashKV": "讓運算加速器批次讀寫固態硬碟上的小區塊資料，供工程師研究如何在運算過程中安排資料傳輸。",
+    "deepseek-ai/DeepSeek-V3": "DeepSeek 的大型語言模型。每次產生文字時只動用部分模型參數，讓研究者探索如何降低運算需求。",
+}
+
+
+def plain_queue(pending: list[dict]) -> list[dict]:
+    # 先處理尚無任何中譯的項目，避免被已有機譯的待辦擠出。
+    unique = {item["key"]: item for item in pending}
+    return sorted(unique.values(), key=lambda item: bool(item.get("zh_machine")))[:400]
+
+
 def translate_descriptions(repos: list[dict]) -> None:
     """為顯示清單的描述補中譯：先查本地快取，沒有才連線翻譯。
     服務異常時自動放棄剩餘翻譯（顯示原文），下次執行會補譯。"""
@@ -554,10 +623,11 @@ def translate_descriptions(repos: list[dict]) -> None:
         r["desc_zh"] = None
         d = (r.get("desc") or "").strip()
         if not d:
-            continue  # 作者沒寫描述 → 無從翻譯
+            r["desc_zh"] = README_BRIEFS.get(r.get("full_name"))
+            continue
         key = hashlib.md5(d.encode("utf-8")).hexdigest()[:16]
         # 原文已是中文（多為簡體）不必機器翻譯，但仍要走白話化（可轉繁體台灣用語）
-        if key not in plain and not re.search(r"[一-鿿]", d):
+        if key not in plain and (key in cache or not re.search(r"[一-鿿]", d)):
             ent = cache.get(key)
             if ent:
                 ent["t"] = today_key  # 標記仍在使用，避免被清掉
@@ -576,6 +646,10 @@ def translate_descriptions(repos: list[dict]) -> None:
                 time.sleep(TRANSLATE_SLEEP)
         # 白話化覆寫（每週 Codex 排程工作撰寫，優先於機器直譯）。
         # 不論機器翻譯成功與否都要套用，否則翻譯服務斷線時會把既有白話化一起弄掉。
+        if r.get("desc_zh") and key not in plain:
+            r["machine_zh"] = True
+        else:
+            r.pop("machine_zh", None)
         p = plain.get(key)
         if p:
             p["t"] = today_key
@@ -601,7 +675,7 @@ def translate_descriptions(repos: list[dict]) -> None:
     SHARE_DIR.mkdir(exist_ok=True)
     PENDING_PLAIN.write_text(json.dumps(
         {"generated_at": NOW.isoformat(timespec="seconds"),
-         "items": list({item["key"]: item for item in pending}.values())[:400]}, ensure_ascii=False, indent=1),
+         "items": plain_queue(pending)}, ensure_ascii=False, indent=1),
         encoding="utf-8")
     log(f"中文翻譯：新譯 {new_cnt} 筆、快取命中 {hit_cnt} 筆、"
         f"白話化 {plain_cnt} 筆、待白話化 {len(pending)} 筆")
@@ -680,10 +754,12 @@ def apply_plain_and_republish() -> None:
     for r in payload.get("repos", []):
         d = (r.get("desc") or "").strip()
         if not d:
-            continue  # 作者沒寫描述 → 無從翻譯
+            r["desc_zh"] = README_BRIEFS.get(r.get("full_name"))
+            continue
         key = hashlib.md5(d.encode("utf-8")).hexdigest()[:16]
         ent = plain.get(key)
         if ent:
+            r.pop("machine_zh", None)
             if r.get("desc_zh") != ent["zh"]:
                 r["desc_zh"] = ent["zh"]
                 applied += 1
@@ -699,7 +775,7 @@ def apply_plain_and_republish() -> None:
     SHARE_DIR.mkdir(exist_ok=True)
     PENDING_PLAIN.write_text(json.dumps(
         {"generated_at": NOW.isoformat(timespec="seconds"),
-         "items": list({item["key"]: item for item in pending}.values())[:400]}, ensure_ascii=False, indent=1),
+         "items": plain_queue(pending)}, ensure_ascii=False, indent=1),
         encoding="utf-8")
     write_share_file()
     log(f"白話化套用完成：本次更新 {applied} 筆、剩餘待白話化 {len(pending)} 筆")
@@ -910,7 +986,7 @@ def main() -> int:
     log(f"分類結果：本週爆紅 {total_fast} 筆（顯示 {len(fast)}）、"
         f"千星專案 {total_est} 筆（顯示 {len(established)}）")
 
-    legend_rows = sorted(legends.values(), key=lambda r: -r["stars"])
+    legend_rows = visible_legends(legends)
     repos = fast + established + legend_rows
     if not repos and DATA_JS.exists():
         log("❌ 本次結果為空，保留舊 data.js 不覆蓋")
@@ -935,6 +1011,8 @@ def main() -> int:
             "keywords": KEYWORDS,
             "keywords_hit": kw_hit,
             "categories": category_meta(),
+            "generic_usage": list(USAGE_LABELS.values()),
+            "inactive_names": [k for k, v in legends.items() if inactive(v, TODAY)],
             "counts": {"fast": len(fast), "established": len(established), "legends": len(legend_rows)},
             "totals": {"fast": total_fast, "established": total_est, "legends": len(legend_rows)},
             "rules": {
@@ -962,7 +1040,7 @@ def main() -> int:
 
     # 7. 存快照（含未達顯示門檻的候選，讓下週能精確算週增量）
     save_history(history, matched)
-    LEGENDS_FILE.write_text(json.dumps({r["full_name"]: r for r in legend_rows}, ensure_ascii=False, indent=1), encoding="utf-8")
+    LEGENDS_FILE.write_text(json.dumps(legends, ensure_ascii=False, indent=1), encoding="utf-8")
 
     log("=== 更新完成 ===")
     return 0

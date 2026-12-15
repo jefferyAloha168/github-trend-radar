@@ -1,7 +1,7 @@
 # 每次更新流程
 
 1. 使用同一專案最新 `main`。若工作區已有修改，保留修改並使用乾淨的獨立 checkout。確認 GitHub 存取有效，不變更原網址。
-2. `python radar/update_radar.py` 擷取 Trending、177 組 GitHub 搜尋、必要維護日期，計算並建置。約數分鐘；回傳非零即停止發佈，回報原因。記錄失敗原因；確認為暫時錯誤並修復／重試後，才可重新執行，不得掩蓋失敗。
+2. `python radar/update_radar.py` 擷取 Trending、237 組 GitHub 搜尋、必要維護日期，計算並建置。約數分鐘；回傳非零即停止發佈，回報原因。記錄失敗原因；確認為暫時錯誤並修復／重試後，才可重新執行，不得掩蓋失敗。
 3. `python radar/tools/weekly_helper.py status`；`python radar/tools/weekly_helper.py pending`。只讀待辦及必要原文，避免將整份 data.js 或歷史資料送進模型。
 4. 讀 `radar/tools/work/pending_plain.txt`，依原始描述撰寫 `radar/share/plain_additions.json`，格式 `{16位hex_key: 繁體中文白話介紹}`。避免無根據功能、費用、授權或成效。沒有內容不能編造；投資交易加「不構成投資建議」。
 5. `python radar/tools/weekly_helper.py readmes 200`，讀 `radar/tools/work/readmes.txt` 中的來源與節錄；若安裝或授權資訊不夠，讀列出的完整 README。只為成功抓到且有根據的待辦產出 `radar/share/usage_additions.json`。官方線上入口優先，其次下載或由工程人員部署；不能拿分類推測冒充已核實的安裝方式。抓不到則保留待辦，下次重試。
@@ -31,3 +31,9 @@
 - 萬五星榜使用 `radar/history/legends.json` 永久保留曾達 ≥15,000 星的項目；不得因下降、停更或本次搜尋沒找到而刪除。保留首次入榜與最後核對時間。每週搜尋發現新項目；既有項目只在搜尋再次遇見時順便更新，不逐一重抓。
 - 三榜互斥，曾達 15,000 星的專案只列永久榜。快榜先排除永久榜會員再取前 80 名，卡片並列增量與累積星數。資料列以 (section, full_name) 識別，收藏仍以 full_name 識別。
 - 永久榜快取星數不是即時值，頁面須顯示核對日期。白話介紹與導讀仍優先使用原快取。
+
+## 兩年活動門檻與中文導讀
+
+- 依 GitHub 最後推送的台灣日期判斷。超過兩年不顯示，剛滿兩年仍保留。永久榜資格及收藏紀錄不刪除。再次查到近期活動時可恢復顯示。
+- 內容製作、生活應用同時列入每週搜尋、關鍵字和分類，含繁簡中文與英文相關詞。
+- 中文摘要最多五行，展開後補充情境、評估提示或使用導讀，兩段合計最多十行。機翻須標示，人工介紹優先。
