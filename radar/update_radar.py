@@ -892,11 +892,12 @@ def main() -> int:
         if maintained_fast is None:
             item["maint_unknown"] = True
 
-        is_legend = retain_legend(legends, item)
+        if retain_legend(legends, item):
+            continue  # 永久榜優先，未達快榜上限前就排除重複項目
         if gain is not None and gain >= MIN_WEEKLY_GAIN and maintained_fast is True:
             item["section"] = "fast"
             fast.append(item)
-        elif not is_legend and stars >= MIN_ESTABLISHED_STARS and maintained_est:
+        elif stars >= MIN_ESTABLISHED_STARS and maintained_est:
             item["section"] = "established"  # 千星專案放寬：近三個月有維護即可
             established.append(item)
         # 其餘（星數不足門檻）不顯示，但仍寫入快照供下週比對

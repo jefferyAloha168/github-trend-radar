@@ -424,8 +424,10 @@
   .card-top { display:grid; grid-template-columns:32px minmax(0,1fr) 36px; gap:8px; }
   .card-top .mono { width:32px; height:32px; grid-column:1; grid-row:1; }
   .card-top .names { grid-column:2; grid-row:1; }
+  .star-pair { display:flex; flex-wrap:wrap; gap:5px; }
+  .star-pair .badge { padding-inline:8px; font-size:13px; }
   .card-top .heart { grid-column:3; grid-row:1; }
-  .card-top .badge { grid-column:2 / 4; grid-row:2; justify-self:start; }
+  .card-top > .badge, .star-pair { grid-column:2 / 4; grid-row:2; justify-self:start; }
   .meta-row { margin-top:auto; }
   .fav-hover { display:none; } /* 常駐愛心已可收藏，避免浮動按鈕遮住文字。 */
   .heart { min-width:36px; min-height:36px; }
@@ -508,7 +510,7 @@
   <section id="blockFast" role="tabpanel" aria-labelledby="tabFast">
     <div class="block-head">
       <h2>🚀 過去一週快速增長</h2>
-      <span class="block-sub">近 7 天 +100 ★ 以上・近一個月有維護・新成立者採成立至今星數</span>
+      <span class="block-sub">近 7 天 +100 ★ 以上・近一個月有維護・新成立者採成立至今星數・排除已入永久榜的專案</span>
       <span class="block-count" id="countFast"></span>
     </div>
     <div class="grid" id="gridFast"></div>
@@ -527,7 +529,7 @@
     <div class="block-head"><h2>🏆 累積破1.5萬星專案</h2>
       <span class="block-sub">曾達 15,000 ★ 即永久保留・星數以卡片核對日期為準</span>
       <span class="block-count" id="countLeg"></span></div>
-    <p>限目前追蹤關鍵字範圍，並非全 GitHub 清單。沿用已收錄資料，每週搜尋補入新發現的達標專案；搜尋中再次遇到才更新星數，不逐一重抓。與千星榜不重複；仍可出現在本週快速增長榜。</p>
+    <p>限目前追蹤關鍵字範圍，並非全 GitHub 清單。沿用已收錄資料，每週搜尋補入新發現的達標專案；搜尋中再次遇到才更新星數，不逐一重抓。已入永久榜的專案不再列入快速增長榜或千星榜。</p>
     <div class="grid" id="gridLeg"></div>
   </section>
 
@@ -545,7 +547,7 @@
       <summary>📖 資料說明（來源、篩選規則與限制）</summary>
       <table>
         <tr><th>分類</th><th>規則</th></tr>
-        <tr><td>🚀 本週爆紅</td><td>過去一週星星增加 ≥ 100，且近一個月內有維護（commit／push）</td></tr>
+        <tr><td>🚀 本週爆紅</td><td>過去一週星星增加 ≥ 100，且近一個月內有維護（commit／push），排除永久榜專案</td></tr>
         <tr><td>⭐ 千星專案</td><td>非本週爆紅、1,000 ≤ 累積星星 < 15,000（永久榜項目除外），且近三個月內有維護（2026-07 起放寬）</td></tr>
         <tr><td>🎯 關鍵字</td><td>專案名稱／描述／topics 至少命中一個追蹤關鍵字（不需同時具備；繁中／簡中／英文同義詞皆算命中，如 行銷=营销=marketing）</td></tr>
       </table>
@@ -752,13 +754,14 @@ window.__radarInit = function () {
     var rankHtml = rank
       ? '<span class="rank' + (rank <= 3 ? " top3" : "") + '" title="目前排序／篩選條件下的名次">' + rank + "</span>"
       : "";
-    var badge = (r.section === "fast") ? gainBadge(r) : '<span class="badge stars">★ ' + nf.format(r.stars) + "</span>";
+    var badge = (r.section === "fast")
+      ? '<div class="star-pair">' + gainBadge(r) + '<span class="badge stars" title="星數擷取日 ' + esc(M.window_to) + '">累積 ' + nf.format(r.stars) + ' ★</span></div>'
+      : '<span class="badge stars">★ ' + nf.format(r.stars) + "</span>";
     var langDot = r.lang
       ? '<span><span class="dot" style="background:' + (LANG_COLORS[r.lang] || "#898781") + '"></span>' + esc(r.lang) + "</span>"
       : "";
-    var extra = (r.section === "fast")
-      ? "<span>★ " + nf.format(r.stars) + "</span>"
-      : (r.gain != null && r.gain > 0 ? '<span>本週 +' + nf.format(r.gain) + "</span>" : "");
+    var extra = r.section !== "fast" && r.gain > 0
+      ? '<span>本週 +' + nf.format(r.gain) + "</span>" : "";
     var tags = '<span class="tag cat">' + esc(catLabel(r.category)) + "</span>";
     tags += r.keywords.map(function (k) { return '<span class="tag">' + esc(k) + "</span>"; }).join("");
     (r.topics || []).forEach(function (t, i) {

@@ -39,7 +39,7 @@ class UpdateTests(unittest.TestCase):
             return {"stars": stars, "found_by": {"AI"}, "description":"AI tool",
                     "pushed_at": recent, "created_at": (r.NOW-timedelta(days=40)).isoformat(), "topics": []}
         pool = {"x/mid"+str(i): repo(1000+i) for i in range(301)}
-        pool.update({"x/top":repo(15000), "x/growth":repo(20000), "x/small":repo(999)})
+        pool.update({"x/top":repo(15000), "x/growth":repo(20000), "x/small":repo(999), "x/former":repo(14000)})
         pool["x/older"] = {**repo(1400), "pushed_at": (r.NOW-timedelta(days=60)).isoformat()}
         cached = {"full_name":"x/missing", "section":"legends", "stars":16000,
                   "keywords":["AI"], "desc":"AI tool", "qualified_at":"2026-01-01",
@@ -49,18 +49,21 @@ class UpdateTests(unittest.TestCase):
             with patch.multiple(r, DATA_JS=root/"data.js", DATA_PREV=root/"prev.js",
                                 LEGENDS_FILE=root/"legends.json", LOG_DIR=root), \
                  patch.object(r, "load_history", return_value={}), \
-                 patch.object(r, "load_legends", return_value={"x/missing":cached}), \
-                 patch.object(r, "fetch_trending", return_value={"x/growth":{"trend_gain":150}, "x/older":{"trend_gain":150}}), \
+                 patch.object(r, "load_legends", return_value={"x/missing":cached, "x/former":dict(cached, full_name="x/former")}), \
+                 patch.object(r, "fetch_trending", return_value={name:{"trend_gain":150} for name in
+                     ("x/growth","x/top","x/older","x/former","x/small")}), \
                  patch.object(r, "run_searches", return_value=(pool,177,0)), \
                  patch.object(r, "translate_descriptions"), patch.object(r, "apply_usage_overrides"), \
                  patch.object(r, "write_share_file"), patch.object(r, "save_history"):
                 self.assertEqual(r.main(),0)
             payload=json.loads((root/"data.js").read_text().split("=",1)[1].strip().rstrip(";"))
-            self.assertEqual(payload["meta"]["counts"], {"fast":1,"established":302,"legends":3})
+            self.assertEqual(payload["meta"]["counts"], {"fast":1,"established":302,"legends":4})
             sections={k:{x["full_name"] for x in payload["repos"] if x["section"]==k}
                       for k in ["fast","established","legends"]}
             self.assertFalse(sections["established"] & sections["legends"])
-            self.assertEqual(sections["fast"] & sections["legends"], {"x/growth"})
+            self.assertEqual(sections["fast"], {"x/small"})
+            self.assertFalse(sections["fast"] & sections["legends"])
+            self.assertIn("x/former", sections["legends"])
             self.assertIn("x/missing", sections["legends"])
             saved=json.loads((root/"legends.json").read_text())
             self.assertEqual(saved["x/missing"]["checked_at"], "2026-01-01")

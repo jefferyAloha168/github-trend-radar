@@ -424,8 +424,10 @@
   .card-top { display:grid; grid-template-columns:32px minmax(0,1fr) 36px; gap:8px; }
   .card-top .mono { width:32px; height:32px; grid-column:1; grid-row:1; }
   .card-top .names { grid-column:2; grid-row:1; }
+  .star-pair { display:flex; flex-wrap:wrap; gap:5px; }
+  .star-pair .badge { padding-inline:8px; font-size:13px; }
   .card-top .heart { grid-column:3; grid-row:1; }
-  .card-top .badge { grid-column:2 / 4; grid-row:2; justify-self:start; }
+  .card-top > .badge, .star-pair { grid-column:2 / 4; grid-row:2; justify-self:start; }
   .meta-row { margin-top:auto; }
   .fav-hover { display:none; } /* 常駐愛心已可收藏，避免浮動按鈕遮住文字。 */
   .heart { min-width:36px; min-height:36px; }
@@ -508,7 +510,7 @@
   <section id="blockFast" role="tabpanel" aria-labelledby="tabFast">
     <div class="block-head">
       <h2>🚀 過去一週快速增長</h2>
-      <span class="block-sub">近 7 天 +100 ★ 以上・近一個月有維護・新成立者採成立至今星數</span>
+      <span class="block-sub">近 7 天 +100 ★ 以上・近一個月有維護・新成立者採成立至今星數・排除已入永久榜的專案</span>
       <span class="block-count" id="countFast"></span>
     </div>
     <div class="grid" id="gridFast"></div>
@@ -527,7 +529,7 @@
     <div class="block-head"><h2>🏆 累積破1.5萬星專案</h2>
       <span class="block-sub">曾達 15,000 ★ 即永久保留・星數以卡片核對日期為準</span>
       <span class="block-count" id="countLeg"></span></div>
-    <p>限目前追蹤關鍵字範圍，並非全 GitHub 清單。沿用已收錄資料，每週搜尋補入新發現的達標專案；搜尋中再次遇到才更新星數，不逐一重抓。與千星榜不重複；仍可出現在本週快速增長榜。</p>
+    <p>限目前追蹤關鍵字範圍，並非全 GitHub 清單。沿用已收錄資料，每週搜尋補入新發現的達標專案；搜尋中再次遇到才更新星數，不逐一重抓。已入永久榜的專案不再列入快速增長榜或千星榜。</p>
     <div class="grid" id="gridLeg"></div>
   </section>
 
@@ -545,7 +547,7 @@
       <summary>📖 資料說明（來源、篩選規則與限制）</summary>
       <table>
         <tr><th>分類</th><th>規則</th></tr>
-        <tr><td>🚀 本週爆紅</td><td>過去一週星星增加 ≥ 100，且近一個月內有維護（commit／push）</td></tr>
+        <tr><td>🚀 本週爆紅</td><td>過去一週星星增加 ≥ 100，且近一個月內有維護（commit／push），排除永久榜專案</td></tr>
         <tr><td>⭐ 千星專案</td><td>非本週爆紅、1,000 ≤ 累積星星 < 15,000（永久榜項目除外），且近三個月內有維護（2026-07 起放寬）</td></tr>
         <tr><td>🎯 關鍵字</td><td>專案名稱／描述／topics 至少命中一個追蹤關鍵字（不需同時具備；繁中／簡中／英文同義詞皆算命中，如 行銷=营销=marketing）</td></tr>
       </table>
@@ -653,12 +655,12 @@ window.RADAR_DATA = {
    }
   ],
   "counts": {
-   "fast": 80,
+   "fast": 59,
    "established": 947,
    "legends": 363
   },
   "totals": {
-   "fast": 80,
+   "fast": 59,
    "established": 947,
    "legends": 363
   },
@@ -676,85 +678,6 @@ window.RADAR_DATA = {
   "snapshot_policy": "exact_7_days"
  },
  "repos": [
-  {
-   "full_name": "stablyai/orca",
-   "url": "https://github.com/stablyai/orca",
-   "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-   "lang": "TypeScript",
-   "stars": 184152,
-   "gain": 20076,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T07:48:38Z",
-   "created_at": "2026-03-17T03:28:57Z",
-   "keywords": [
-    "AI",
-    "Codex",
-    "Claude"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "agent-ide",
-    "ai-agents",
-    "automation",
-    "bot",
-    "claude-code",
-    "codex"
-   ],
-   "section": "fast",
-   "desc_zh": "讓你用自己已訂閱的 AI 方案（如 Claude Code、Grok、Codex）同時派出一整群 AI 機器人幫忙工作的管理工具，可在電腦、手機與遠端環境使用，方便集中調度多個 AI 助手。"
-  },
-  {
-   "full_name": "Niko1221/Strata",
-   "url": "https://github.com/Niko1221/Strata",
-   "desc": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-   "lang": "C++",
-   "stars": 63759,
-   "gain": 7858,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-14T21:05:48Z",
-   "created_at": null,
-   "keywords": [
-    "AI"
-   ],
-   "category": "model",
-   "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
-   "topics": [],
-   "section": "fast",
-   "desc_zh": "想用家裡的電腦跑大型 AI 模型，可以看看 Strata。它提供 Windows、Linux 和 Mac 安裝方式，實際能跑多大的模型仍取決於硬體。"
-  },
-  {
-   "full_name": "DietrichGebert/ponytail",
-   "url": "https://github.com/DietrichGebert/ponytail",
-   "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-   "lang": "JavaScript",
-   "stars": 213383,
-   "gain": 6790,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-14T17:44:57Z",
-   "created_at": "2026-06-12T00:52:37Z",
-   "keywords": [
-    "Skill",
-    "AI",
-    "Claude",
-    "Plugin"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "claude",
-    "claude-code",
-    "claude-code-plugin",
-    "cursor-rules"
-   ],
-   "section": "fast",
-   "desc_zh": "讓你的 AI 代理學會像「最懶惰的資深工程師」一樣思考：能不寫的程式碼就不寫，用最少的改動解決問題。"
-  },
   {
    "full_name": "51bodila/all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
@@ -783,129 +706,6 @@ window.RADAR_DATA = {
    "desc_zh": "依電腦或手機的硬體條件挑選 AI 模型，並協助在 Ollama 設定模型，適合想嘗試離線執行的人。"
   },
   {
-   "full_name": "heygen-com/hyperframes",
-   "url": "https://github.com/heygen-com/hyperframes",
-   "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-   "lang": "TypeScript",
-   "stars": 105198,
-   "gain": 6098,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T07:49:46Z",
-   "created_at": "2026-03-10T01:51:06Z",
-   "keywords": [
-    "Skill",
-    "AI",
-    "Codex",
-    "Claude",
-    "MCP"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "agent-skills",
-    "ai",
-    "ai-agents",
-    "ai-video",
-    "ai-video-editor",
-    "animation"
-   ],
-   "section": "fast",
-   "desc_zh": "HeyGen 推出的開源 AI 影片編輯器：可剪輯自己的素材，或搭配 Claude Code、Codex 或免費的 Studio App 製作、翻拍影片；做法是撰寫 HTML 後輸出成 MP4。"
-  },
-  {
-   "full_name": "tt-a1i/archify",
-   "url": "https://github.com/tt-a1i/archify",
-   "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-   "lang": "JavaScript",
-   "stars": 110533,
-   "gain": 5274,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T00:11:07Z",
-   "created_at": "2026-04-15T05:27:37Z",
-   "keywords": [
-    "Skill",
-    "AI",
-    "Codex",
-    "Claude",
-    "Plugin",
-    "分析"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "architecture-diagram",
-    "claude-code",
-    "claude-skills",
-    "code-analysis"
-   ],
-   "section": "fast",
-   "desc_zh": "AI 助手技能（Claude Code、Codex、Cursor 等可用）：能把任何想法、計畫或程式碼轉成互動式圖表或一頁式答案，提供 10 種圖表類型、架構診斷、故事影片與 PR 逐步導覽。"
-  },
-  {
-   "full_name": "langbot-app/LangBot",
-   "url": "https://github.com/langbot-app/LangBot",
-   "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, Silicon",
-   "lang": "Python",
-   "stars": 24875,
-   "gain": 5089,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T07:10:39Z",
-   "created_at": "2022-12-07T08:48:02Z",
-   "keywords": [
-    "AI",
-    "Claude",
-    "Plugin"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "agent",
-    "coze",
-    "deepseek",
-    "dify",
-    "dingtalk",
-    "discord"
-   ],
-   "section": "fast",
-   "desc_zh": "讓 AI 助理直接在聊天軟體中處理工作，可搭配知識庫回答問題，或透過外掛與工作流程串接其他任務。"
-  },
-  {
-   "full_name": "mksglu/context-mode",
-   "url": "https://github.com/mksglu/context-mode",
-   "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-   "lang": "JavaScript",
-   "stars": 40629,
-   "gain": 4998,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T03:32:47Z",
-   "created_at": "2026-02-23T05:56:28Z",
-   "keywords": [
-    "Skill",
-    "Codex",
-    "Claude",
-    "Plugin",
-    "MCP"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "antigravity",
-    "claude",
-    "claude-code",
-    "claude-code-hooks",
-    "claude-code-plugins",
-    "claude-code-skill"
-   ],
-   "section": "fast",
-   "desc_zh": "協助程式代理減少上下文負擔的本地插件，將工具輸出留在沙箱與 SQLite 搜尋中，避免全部塞進模型上下文。原文列出支援多種代理，並宣稱可大幅減少傳入內容；實際節省幅度依情境而異。"
-  },
-  {
    "full_name": "BitterSecurity/Decepticon",
    "url": "https://github.com/BitterSecurity/Decepticon",
    "desc": "Autonomous Hacking Agent for Red Team",
@@ -931,37 +731,6 @@ window.RADAR_DATA = {
    ],
    "section": "fast",
    "desc_zh": "Decepticon 是面向紅隊演練的自動化資安代理專案。原始簡介沒有交代支援的測試環境與限制。"
-  },
-  {
-   "full_name": "affaan-m/ECC",
-   "url": "https://github.com/affaan-m/ECC",
-   "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-   "lang": "JavaScript",
-   "stars": 323042,
-   "gain": 4746,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T06:24:41Z",
-   "created_at": "2026-01-18T00:51:51Z",
-   "keywords": [
-    "Skill",
-    "AI",
-    "Codex",
-    "Claude",
-    "MCP"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "ai-agents",
-    "anthropic",
-    "claude",
-    "claude-code",
-    "developer-tools",
-    "llm"
-   ],
-   "section": "fast",
-   "desc_zh": "一套幫 AI 代理「跑得更好」的效能優化系統，涵蓋技能、直覺判斷、記憶、安全性與研究優先的開發流程，適用於 Claude Code、Codex、Cursor 等工具。"
   },
   {
    "full_name": "RitOnchain/awesome-claude-trading",
@@ -1006,63 +775,6 @@ window.RADAR_DATA = {
    "topics": [],
    "section": "fast",
    "desc_zh": "在 Windows 或 Linux 桌面上用同一套本機工具聊天、生成圖片和影片，也能交給程式助理處理寫程式的工作。"
-  },
-  {
-   "full_name": "NousResearch/hermes-agent",
-   "url": "https://github.com/NousResearch/hermes-agent",
-   "desc": "The agent that grows with you",
-   "lang": "Python",
-   "stars": 272467,
-   "gain": 3465,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T07:46:56Z",
-   "created_at": "2025-07-22T22:22:28Z",
-   "keywords": [
-    "AI",
-    "Codex",
-    "Claude"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "ai",
-    "ai-agent",
-    "ai-agents",
-    "anthropic",
-    "chatgpt",
-    "claude"
-   ],
-   "section": "fast",
-   "desc_zh": "一款「會跟著你一起成長」的 AI 代理，隨著使用時間累積更了解你的習慣與需求。"
-  },
-  {
-   "full_name": "koala73/worldmonitor",
-   "url": "https://github.com/koala73/worldmonitor",
-   "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-   "lang": "TypeScript",
-   "stars": 94850,
-   "gain": 3140,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T07:18:02Z",
-   "created_at": "2026-01-08T17:26:06Z",
-   "keywords": [
-    "AI",
-    "MCP"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "agent",
-    "ai",
-    "dashboard",
-    "gemini-cli-extension",
-    "geopolitics",
-    "mcp"
-   ],
-   "section": "fast",
-   "desc_zh": "提供即時全球情勢看板、程式介面與 MCP 伺服器，整理地緣政治、衝突、航運瓶頸、市場與國家風險，適合作為研究線索；涉及市場資訊不構成投資建議。"
   },
   {
    "full_name": "RitOnchain/awesome-free-ai-apis",
@@ -1116,33 +828,6 @@ window.RADAR_DATA = {
    ],
    "section": "fast",
    "desc_zh": "替業務人員整理開發客戶的前置工作，從找公司及決策者到檢查電子郵件地址，可搭配 Claude 或 ChatGPT 使用。"
-  },
-  {
-   "full_name": "avelino/awesome-go",
-   "url": "https://github.com/avelino/awesome-go",
-   "desc": "A curated list of awesome Go frameworks, libraries and software",
-   "lang": "Go",
-   "stars": 199657,
-   "gain": 1632,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T07:10:56Z",
-   "created_at": "2014-07-06T13:42:15Z",
-   "keywords": [
-    "awesome"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "awesome",
-    "awesome-list",
-    "go",
-    "golang",
-    "golang-library",
-    "hacktoberfest"
-   ],
-   "section": "fast",
-   "desc_zh": "一份精選的 Go 語言框架、函式庫與相關軟體清單，適合 Go 開發者查找現成工具。"
   },
   {
    "full_name": "erkamyaman/sleepytoken",
@@ -1204,172 +889,6 @@ window.RADAR_DATA = {
    "desc_zh": "包含文件、試算表、簡報及多種格式編輯器的開源 AI 辦公套件，另有命令列工具與代理技能。原文列出可在本機編輯 Office 檔案，AI 功能需自備服務金鑰。"
   },
   {
-   "full_name": "coreyhaines31/marketingskills",
-   "url": "https://github.com/coreyhaines31/marketingskills",
-   "desc": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-   "lang": "JavaScript",
-   "stars": 66395,
-   "gain": 1371,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-14T19:10:48Z",
-   "created_at": "2026-01-15T19:45:23Z",
-   "keywords": [
-    "Skill",
-    "AI",
-    "Codex",
-    "Claude",
-    "Plugin",
-    "行銷",
-    "內容行銷",
-    "SEO",
-    "分析"
-   ],
-   "category": "mkt",
-   "usage": "把專案連結貼給 Claude Code 請它安裝技能檔即可使用；內含 CRO、SEO、文案、廣告等數十個行銷技能，以 product-marketing 技能為共同基礎，行銷人可直接受益。",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "ai-seo",
-    "claude",
-    "claude-code",
-    "claude-code-plugin"
-   ],
-   "section": "fast",
-   "desc_zh": "一套給 Claude Code 與 AI 代理使用的行銷技能包，涵蓋轉換率優化（CRO）、文案寫作、SEO、數據分析與成長工程。"
-  },
-  {
-   "full_name": "ayghri/i-have-adhd",
-   "url": "https://github.com/ayghri/i-have-adhd",
-   "desc": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-   "lang": "Python",
-   "stars": 66522,
-   "gain": 1341,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-10T06:09:59Z",
-   "created_at": "2026-05-13T20:42:06Z",
-   "keywords": [
-    "Skill",
-    "Claude",
-    "Plugin"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "adhd",
-    "claude-",
-    "claude-code-plugin",
-    "claude-skills",
-    "developer-tools",
-    "productivity"
-   ],
-   "section": "fast",
-   "desc_zh": "一款讓編碼 AI 代理（agent）別再把重點答案藏在長篇說明裡的技能（skill），輸出格式對注意力不集中（ADHD）的使用者更友善、更快看到結論。"
-  },
-  {
-   "full_name": "ruvnet/ruflo",
-   "url": "https://github.com/ruvnet/ruflo",
-   "desc": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-   "lang": "TypeScript",
-   "stars": 84370,
-   "gain": 1323,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T07:44:07Z",
-   "created_at": "2025-06-02T21:24:20Z",
-   "keywords": [
-    "AI",
-    "Codex",
-    "Claude",
-    "Plugin",
-    "MCP"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "agent-memory",
-    "agent-orchestration",
-    "agentic-ai",
-    "agentic-workflow",
-    "ai-agents",
-    "autonomous-agents"
-   ],
-   "section": "fast",
-   "desc_zh": "供開發者部署與協調多個 AI 代理的執行框架，描述包含記憶、工作流程、向量檢索與多種程式助手整合；功能範圍較廣，需由工程人員依文件評估。"
-  },
-  {
-   "full_name": "jackwener/OpenCLI",
-   "url": "https://github.com/jackwener/OpenCLI",
-   "desc": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-   "lang": "JavaScript",
-   "stars": 33475,
-   "gain": 1321,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-14T01:16:39Z",
-   "created_at": null,
-   "keywords": [
-    "AI",
-    "Claude",
-    "MCP"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [],
-   "section": "fast",
-   "desc_zh": "讓 AI 助理透過命令列操作已登入的 Chrome，處理跨網站的重複工作。它能接觸登入中的帳號，使用前要確認授權範圍。"
-  },
-  {
-   "full_name": "garrytan/gstack",
-   "url": "https://github.com/garrytan/gstack",
-   "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-   "lang": "TypeScript",
-   "stars": 144076,
-   "gain": 1282,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T07:48:39Z",
-   "created_at": "2026-03-11T21:22:45Z",
-   "keywords": [
-    "Skill",
-    "AI",
-    "Codex",
-    "Claude"
-   ],
-   "category": "eco",
-   "usage": "複製專案連結貼給 Codex 等 AI 助手，請它安裝使用",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "claude-code",
-    "code-review",
-    "codex"
-   ],
-   "section": "fast",
-   "desc_zh": "替 Claude Code 等程式代理補上程式審查、品質檢查、破壞性指令防護與帶有驗證紀錄的變更提案流程，協助工程團隊檢查 AI 產出的程式。"
-  },
-  {
-   "full_name": "Infisical/infisical",
-   "url": "https://github.com/Infisical/infisical",
-   "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "lang": "TypeScript",
-   "stars": 34132,
-   "gain": 1271,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T01:22:48Z",
-   "created_at": null,
-   "keywords": [
-    "AI"
-   ],
-   "category": "agent",
-   "usage": "工程開發用——需寫程式或安裝執行環境（可請工程師評估）",
-   "topics": [],
-   "section": "fast",
-   "desc_zh": "Infisical 是管理與保護密鑰、憑證、存取權及 AI 代理相關資源的開源平台。適合需要集中管理敏感設定的團隊，部署方式與功能範圍需查看官方文件。"
-  },
-  {
    "full_name": "maobao-ai/banana3-25d-parallax",
    "url": "https://github.com/maobao-ai/banana3-25d-parallax",
    "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
@@ -1428,26 +947,6 @@ window.RADAR_DATA = {
    "desc_zh": "協助研究者評估論文與 AI 會議的契合度，提供投稿定位與錄取機率估計，實際結果仍由審稿決定。"
   },
   {
-   "full_name": "KeygraphHQ/shannon",
-   "url": "https://github.com/KeygraphHQ/shannon",
-   "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-   "lang": "TypeScript",
-   "stars": 54269,
-   "gain": 1113,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-02T08:47:22Z",
-   "created_at": null,
-   "keywords": [
-    "AI"
-   ],
-   "category": "app",
-   "usage": "開啟 GitHub 專案頁，照 README 說明操作",
-   "topics": [],
-   "section": "fast",
-   "desc_zh": "Shannon 是針對網站和 API 的 AI 資安測試專案，會分析原始碼並驗證潛在風險，適合資安團隊評估測試需求。"
-  },
-  {
    "full_name": "51bodila/awesome-chatgpt-trading",
    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
    "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
@@ -1475,37 +974,6 @@ window.RADAR_DATA = {
    ],
    "section": "fast",
    "desc_zh": "收錄量化交易入門材料與 AI 交易代理工具，方便了解從基本概念到多個模型分工的做法。不構成投資建議。"
-  },
-  {
-   "full_name": "KKKKhazix/khazix-skills",
-   "url": "https://github.com/KKKKhazix/khazix-skills",
-   "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-   "lang": "Python",
-   "stars": 23840,
-   "gain": 988,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-09T21:52:01Z",
-   "created_at": "2026-04-06T07:37:02Z",
-   "keywords": [
-    "Skill",
-    "AI",
-    "Codex",
-    "Claude",
-    "分析"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "agent-skills",
-    "ai-agents",
-    "claude",
-    "claude-code",
-    "codex",
-    "developer-tools"
-   ],
-   "section": "fast",
-   "desc_zh": "整理多種 AI 助理技能，包含讓不同模型協作、分析儲存空間和整理 AI 熱門消息，可依工作需要挑選。"
   },
   {
    "full_name": "ArnasDon/wacrm",
@@ -1562,26 +1030,6 @@ window.RADAR_DATA = {
    ],
    "section": "fast",
    "desc_zh": "Android 的 LSPosed 模組，聚焦裝置地區與環境設定。簡介列出 API 102，未詳述支援的機型或版本。"
-  },
-  {
-   "full_name": "jamiepine/voicebox",
-   "url": "https://github.com/jamiepine/voicebox",
-   "desc": "The open-source AI voice studio. Clone, dictate, create.",
-   "lang": "Python",
-   "stars": 62881,
-   "gain": 908,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T01:06:33Z",
-   "created_at": null,
-   "keywords": [
-    "AI"
-   ],
-   "category": "other",
-   "usage": "可先到 voicebox.sh 看示範，再從 README 的 Download 表格選版本。Mac 要先確認是 Apple 晶片還是 Intel，Windows 則選 MSI 安裝檔。",
-   "topics": [],
-   "section": "fast",
-   "desc_zh": "把語音複製、口述輸入和聲音創作放在同一個工作台，方便需要錄製旁白或把口述內容整理成文字的人使用。"
   },
   {
    "full_name": "Jaksenc/icon-design",
@@ -1664,33 +1112,6 @@ window.RADAR_DATA = {
    ],
    "section": "fast",
    "desc_zh": "讓 Mac 上的 Gemini 應用程式在背景接收工作，供 Codex、Claude Code 等工具透過命令列或 MCP 呼叫。"
-  },
-  {
-   "full_name": "serhii-londar/open-source-mac-os-apps",
-   "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
-   "desc": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
-   "lang": "JavaScript",
-   "stars": 52342,
-   "gain": 645,
-   "gain_days": 7,
-   "gain_source": "trending",
-   "pushed_at": "2026-12-15T06:27:15Z",
-   "created_at": "2017-11-03T02:35:33Z",
-   "keywords": [
-    "awesome"
-   ],
-   "category": "list",
-   "usage": "點開 GitHub 網頁直接閱讀，免安裝",
-   "topics": [
-    "applications",
-    "apps",
-    "awesome",
-    "awesome-list",
-    "c",
-    "c-plus-plus"
-   ],
-   "section": "fast",
-   "desc_zh": "整理 macOS 開源應用程式的資源清單。適合使用 Mac、想尋找現成工具或替代軟體的人，依分類探索專案並查看各工具自己的功能及使用說明。"
   },
   {
    "full_name": "MervinPraison/PraisonAI",
@@ -38577,13 +37998,14 @@ window.__radarInit = function () {
     var rankHtml = rank
       ? '<span class="rank' + (rank <= 3 ? " top3" : "") + '" title="目前排序／篩選條件下的名次">' + rank + "</span>"
       : "";
-    var badge = (r.section === "fast") ? gainBadge(r) : '<span class="badge stars">★ ' + nf.format(r.stars) + "</span>";
+    var badge = (r.section === "fast")
+      ? '<div class="star-pair">' + gainBadge(r) + '<span class="badge stars" title="星數擷取日 ' + esc(M.window_to) + '">累積 ' + nf.format(r.stars) + ' ★</span></div>'
+      : '<span class="badge stars">★ ' + nf.format(r.stars) + "</span>";
     var langDot = r.lang
       ? '<span><span class="dot" style="background:' + (LANG_COLORS[r.lang] || "#898781") + '"></span>' + esc(r.lang) + "</span>"
       : "";
-    var extra = (r.section === "fast")
-      ? "<span>★ " + nf.format(r.stars) + "</span>"
-      : (r.gain != null && r.gain > 0 ? '<span>本週 +' + nf.format(r.gain) + "</span>" : "");
+    var extra = r.section !== "fast" && r.gain > 0
+      ? '<span>本週 +' + nf.format(r.gain) + "</span>" : "";
     var tags = '<span class="tag cat">' + esc(catLabel(r.category)) + "</span>";
     tags += r.keywords.map(function (k) { return '<span class="tag">' + esc(k) + "</span>"; }).join("");
     (r.topics || []).forEach(function (t, i) {
